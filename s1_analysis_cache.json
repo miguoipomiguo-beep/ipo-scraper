@@ -6828,9 +6828,9 @@
     "Business operations conducted entirely in Hong Kong subject to local regulatory risks"
    ],
    "key_risks_de": [
-    "Duale Aktienklassenstruktur konzentriert Stimmrechte bei bestehenden Aktionären",
-    "Anleger halten Anteile an einer kaimanischen Holdinggesellschaft, nicht an der Hongkonger Betriebstochter",
-    "Geschäftstätigkeit vollständig in Hongkong mit lokalen regulatorischen Risiken"
+    "Duale Aktienstruktur konzentriert Stimmrechte bei bestehenden Aktionären",
+    "Anleger halten Anteile an der Holdinggesellschaft auf den Kaimaninseln, nicht an der operativen Tochtergesellschaft in H",
+    "Geschäftsbetrieb vollständig in Hongkong und damit lokalen regulatorischen Risiken ausgesetzt"
    ],
    "key_risks_ja": [
     "デュアルクラス構造により既存株主に議決権が集中する",
@@ -6838,9 +6838,9 @@
     "全事業が香港で行われ、現地の規制リスクにさらされる"
    ],
    "key_risks_ko": [
-    "이중 의결권 구조로 기존 주주에게 议결권이 집중됨",
-    "투자자는 홍콩 운영 자회사가 아닌 케이맨 홀딩컴퍼니의 주식을 보유",
-    "사업 운영이 전적으로 홍콩에서 이루어져 현지 규제 위험에 노출됨"
+    "이중 의결권 구조로 기존 주주에게 의결권 집중",
+    "투자자는 홍콩 운영 자회사가 아닌 케이맨 제도 지주회사의 주식 보유",
+    "모든 사업 운영이 홍콩에서 이루어져 현지 규제 위험에 노출"
    ],
    "lockup_days": 183,
    "net_income": 8693648,
@@ -6855,9 +6855,9 @@
     "Recruitment of highly skilled professionals (about 20%)"
    ],
    "use_of_proceeds_de": [
-    "Potenzielle Investitionen und/oder Übernahmen von Anbietern von Bauleistungen (ca. 40 %)",
-    "Beschaffung von Lackierausrüstung und/oder moderner Maschinen (ca. 30 %)",
-    "Einstellung hochqualifizierter Fachkräfte (ca. 20 %)"
+    "Mögliche Investitionen und/oder Übernahmen von Anbietern von Bauleistungen (etwa 40 %)",
+    "Beschaffung von Lackierausrüstung und/oder moderner Maschinen (etwa 30 %)",
+    "Einstellung hochqualifizierter Fachkräfte (etwa 20 %)"
    ],
    "use_of_proceeds_ja": [
     "建設工事サービス提供者への潜在的な投資・買収（約40%）",
@@ -6865,9 +6865,9 @@
     "高度技能人材の採用（約20%）"
    ],
    "use_of_proceeds_ko": [
-    "건축 공사 서비스 제공업체 투자 및/또는 인수(약 40%)",
-    "도장 장비 및/또는 첨단 기계 구매(약 30%)",
-    "고숙련 전문 인력 채용(약 20%)"
+    "건축 공사 서비스 제공업체 투자 및/또는 인수 (약 40%)",
+    "도장 장비 및/또는 첨단 기계 구매 (약 30%)",
+    "고숙련 전문 인력 채용 (약 20%)"
    ],
    "v": 3
   },
