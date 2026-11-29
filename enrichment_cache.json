@@ -4856,7 +4856,9 @@
     "description_de": "General Fusion ist ein kanadisches privates Unternehmen für Kernfusionsenergie mit Sitz in Richmond, British Columbia, das eine Technologie für magnetisierte Target-Fusion entwickelt, um saubere, kohlenstofffreie Elektrizität zu erzeugen. Das Unternehmen verfolgt den Bau kommerzieller Fusionskraftwerke und hat auf einen Börsengang hingearbeitet, der über eine geplante Fusion mit einer Special Purpose Acquisition Company erfolgen soll.",
     "products_services_de": "Technologie für magnetisierte Target-Fusionskraftwerke, Fusionsenergiesysteme und -komponenten sowie damit verbundene Forschungs- und Entwicklungsleistungen für die Erzeugung von sauberem Grundlaststrom.",
     "ko_src": "816542ecf99d",
-    "de_src": "816542ecf99d"
+    "de_src": "816542ecf99d",
+    "proposed_price_low": 10.2,
+    "proposed_price_high": 10.2
   },
   "BOGD": {
     "shares_outstanding": 60112750,
