@@ -2752,16 +2752,16 @@
     "shares_outstanding": 11975525,
     "proposed_price_low": 13.0,
     "proposed_price_high": 15.0,
-    "description_ja": "Ticketplus Ltd.は、世界中のイベント、コンサート、体験へのスムーズなアクセスを提供する大手チケッティングプラットフォーム。使いやすい技術と顧客満足度を重視し、チケット業界の変革を目指す。",
-    "products_services_ja": "オンラインチケット販売、イベント管理ソリューション、モバイルチケットサービス。",
-    "ja_src": "7f46093602d8",
+    "description_ja": "Ticketplus Ltd.は、消費者と主催者の双方にとって、イベントチケットの購入と管理を簡素化する革新的なチケッティングプラットフォームです。ユーザー体験と先進技術に注力し、ライブイベントへのアクセスの在り方を変えることを目指しています。",
+    "products_services_ja": "コンサート、スポーツイベント、フェスティバル向けのチケッティングソリューション。モバイルチケット、イベント管理ツール、顧客エンゲージメント機能を含みます。",
+    "ja_src": "daa74bc6bd7c",
     "ads_checked": true,
-    "description_ko": "Ticketplus Ltd.는 전 세계의 행사, 콘서트, 각종 체험에 대한 접근을 간편하게 제공하는 선도적인 티켓 플랫폼이다. 사용자 친화적인 기술과 고객 만족에 중점을 두고 티켓 산업을 혁신하는 것을 목표로 한다.",
-    "products_services_ko": "온라인 티켓 판매, 행사 관리 솔루션, 모바일 티켓 서비스.",
-    "description_de": "Ticketplus Ltd. ist eine führende Ticketing-Plattform, die weltweit einen unkomplizierten Zugang zu Veranstaltungen, Konzerten und Erlebnissen bietet. Mit Fokus auf nutzerfreundliche Technologie und Kundenzufriedenheit will das Unternehmen die Ticketbranche revolutionieren.",
-    "products_services_de": "Online-Ticketverkauf, Lösungen für das Veranstaltungsmanagement und mobile Ticketing-Dienste.",
-    "ko_src": "7f46093602d8",
-    "de_src": "7f46093602d8"
+    "description_ko": "Ticketplus Ltd.은 소비자와 주최자 모두를 위해 행사 티켓의 구매와 관리 과정을 간소화하는 혁신적인 티켓팅 플랫폼이다. 사용자 경험과 첨단 기술에 중점을 두고, 사람들이 라이브 행사에 접근하는 방식을 혁신하는 것을 목표로 한다.",
+    "products_services_ko": "콘서트, 스포츠 행사, 페스티벌을 위한 티켓팅 솔루션이며, 모바일 티켓, 행사 관리 도구, 고객 참여 기능을 포함한다.",
+    "description_de": "Ticketplus Ltd. ist eine innovative Ticketing-Plattform, die den Kauf und die Verwaltung von Eintrittskarten für Veranstaltungen sowohl für Verbraucher als auch für Veranstalter vereinfacht. Mit Fokus auf Nutzererlebnis und fortschrittliche Technologie will das Unternehmen die Art und Weise revolutionieren, wie Menschen Zugang zu Live-Veranstaltungen erhalten.",
+    "products_services_de": "Ticketing-Lösungen für Konzerte, Sportveranstaltungen und Festivals, einschließlich Mobile Ticketing, Tools für das Veranstaltungsmanagement und Funktionen zur Kundenbindung.",
+    "ko_src": "daa74bc6bd7c",
+    "de_src": "daa74bc6bd7c"
   },
   "TVIVU": {
     "description": "Texas Ventures Acquisition IV Corp. is a special purpose acquisition company (SPAC) focused on identifying and merging with innovative companies in the technology and consumer sectors. The company aims to leverage its management team's expertise to drive growth and create value for shareholders.",
@@ -5839,7 +5839,13 @@
     "proposed_price_high": 10.0,
     "description_ja": "TCGX Acquisition Corp. II는 하나 이상의 영업 기업과 합병, 주식 교환, 자산 인수 또는 이와 유사한 사업 결합을 목적으로 설립된 특수목적회사(SPAC)다. 자체 운영이 없는 블랭크체크 회사로, 기업공개(IPO)를 통해 자본을 조달해 향후 인수 대상 기업에 투자할 계획이다.",
     "products_services_ja": "없음. 블랭크체크 회사로서 제품이나 서비스를 제공하지 않으며, 영업 기업과의 사업 결합을 추진할 계획이다.",
-    "ja_src": "c2416f180664"
+    "ja_src": "c2416f180664",
+    "description_ko": "TCGX Acquisition Corp. II는 하나 이상의 운영 사업체와 합병, 주식교환, 자산 인수 또는 이와 유사한 기업결합을 추진하기 위해 설립된 기업인수목적회사(SPAC)다. 백지수표 회사(blank check company)로서 자체 영업활동은 없으며, 기업공개(IPO)를 통해 조달한 자금으로 향후 인수 대상을 찾는다.",
+    "products_services_ko": "없음. 백지수표 회사인 TCGX Acquisition Corp. II는 제품이나 서비스를 제공하지 않으며, 운영 기업과의 기업결합을 추진할 계획이다.",
+    "description_de": "TCGX Acquisition Corp. II ist eine Special Purpose Acquisition Company (SPAC), die einen Unternehmenszusammenschluss, Aktientausch, Vermögenserwerb oder eine ähnliche Transaktion mit einem oder mehreren operativen Unternehmen anstrebt. Als Blankoscheck-Gesellschaft verfügt sie selbst über keinen operativen Geschäftsbetrieb. Das Kapital wird im Rahmen des Börsengangs (IPO) eingeworben, um eine künftige Akquisition zu finanzieren.",
+    "products_services_de": "Keine; als Blankoscheck-Gesellschaft bietet TCGX Acquisition Corp. II keine Produkte oder Dienstleistungen an und strebt einen Unternehmenszusammenschluss mit einem operativen Unternehmen an.",
+    "ko_src": "c2416f180664",
+    "de_src": "c2416f180664"
   },
   "0002075786": {
     "description": "Seahawk Recycling Holdings, Inc. is a company focused on recycling and resource recovery operations. It aims to provide sustainable waste processing solutions for commercial and industrial clients.",
@@ -6073,7 +6079,10 @@
     "description_de": "Thunder Bridge Capital Partners V, Ltd. ist eine Special Purpose Acquisition Company (SPAC), die zur Durchführung einer Fusion, eines Anteilstauschs oder einer ähnlichen Unternehmenszusammenführung mit einem oder mehreren operativen Unternehmen gegründet wurde. Laut ihren öffentlichen Unterlagen und Angebotsdokumenten handelt es sich um einen Blankoscheck-Mantel, der vorrangig Zielunternehmen im Bereich Financial Technology und Finanzdienstleistungen anstrebt.",
     "products_services_de": "Das Unternehmen bietet derzeit keine Produkte oder Dienstleistungen an; als Blankoscheck-Gesellschaft besteht seine Tätigkeit darin, ein Zielunternehmen zu identifizieren, zu bewerten und eine Unternehmenszusammenführung abzuschließen.",
     "ko_src": "7d19ffd2d9b3",
-    "de_src": "7d19ffd2d9b3"
+    "de_src": "7d19ffd2d9b3",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "ads_checked": true
   },
   "NSTR": {
     "description": "NorthStar Earth & Space Enterprises, Inc. is a data analytics company building dedicated infrastructure for space-based Space Situational and Domain Awareness, using optical sensors on third-party host satellites fused with ground-based radar, optical, and RF data to detect, track, and analyze resident space objects in real time. It serves defense, civil-space, and commercial operators with early detection of deliberate space threats and space traffic management analytics.",
@@ -6765,5 +6774,47 @@
     "description_de": "Spirit SPAC Europa Acquisition Corp ist eine Blankoscheck-Gesellschaft auf den Cayman-Inseln, die gegründet wurde, um einen Fusions-, Anteilstausch-, Vermögenserwerbs- oder ähnlichen Unternehmenszusammenschluss mit einem oder mehreren Unternehmen zu vollziehen. Ein Zielunternehmen wurde noch nicht ausgewählt. Sie kann ein Ziel in jeder Branche und an jedem geografischen Standort verfolgen.",
     "ko_src": "d1da645d31dc",
     "de_src": "d1da645d31dc"
+  },
+  "RNAQ": {
+    "description": "Rainier Acquisition Corp is a blank check company incorporated in the Cayman Islands on February 2, 2023, formed to effect a merger, share exchange, asset acquisition, or similar business combination with one or more businesses. It intends to target a company with an enterprise value of roughly $500 million to $2 billion and is not limited to any particular industry or geographic region.",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Rainier Acquisition Corp.は2023年2月2日にケイマン諸島で設立された blank check company（SPAC）である。1つ以上の事業との合併、株式交換、資産取得その他これに類する企業結合を行うことを目的とする。企業価値約5億ドルから20億ドルの対象企業を想定しており、業種や地域に制限はない。",
+    "ja_src": "851017d70e26",
+    "ads_checked": true,
+    "description_ko": "Rainier Acquisition Corp은 2023년 2월 2일 케이맨 제도에서 설립된 기업인수목적회사(SPAC)로, 하나 이상의 사업체와 합병, 주식교환, 자산 인수 또는 이와 유사한 기업결합을 추진하기 위해 만들어졌다. 기업가치 약 5억 달러에서 20억 달러 규모의 기업을 인수 대상으로 삼을 계획이며, 특정 산업이나 지역에 한정되지 않는다.",
+    "description_de": "Rainier Acquisition Corp ist eine Blankoscheck-Gesellschaft (Special Purpose Acquisition Company, SPAC), die am 2. Februar 2023 auf den Cayman-Inseln gegründet wurde. Ziel ist eine Fusion, ein Aktientausch, ein Vermögenserwerb oder eine ähnliche Unternehmenszusammenführung mit einem oder mehreren Unternehmen. Angestrebt wird ein Zielunternehmen mit einem Unternehmenswert von etwa 500 Mio. bis 2 Mrd. USD. Die Gesellschaft ist weder auf eine bestimmte Branche noch auf eine bestimmte Region festgelegt.",
+    "ko_src": "851017d70e26",
+    "de_src": "851017d70e26"
+  },
+  "XTER": {
+    "description": "Karman Line Acquisition Corp. is a special purpose acquisition company (SPAC) focused on identifying and merging with innovative companies in the aerospace and technology sectors. The company aims to leverage its expertise and network to drive growth and create value for shareholders.",
+    "products_services": "As a SPAC, Karman Line Acquisition Corp. does not offer traditional products or services but seeks to acquire and support companies within the aerospace and technology industries.",
+    "industry": "Aerospace and Technology",
+    "shares_outstanding": 7666667,
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Karman Line Acquisition Corp.は、航空宇宙およびテクノロジー分野の革新的企業との合併に注力する特別目的買収会社(SPAC)。専門性とネットワークを活用し、株主の成長と価値創造を目指す。",
+    "products_services_ja": "SPACのため従来型の製品・サービスは提供しない。航空宇宙・テクノロジー分野の企業の買収とその支援を目指す。",
+    "ja_src": "9d9d0e6dee17",
+    "description_ko": "Karman Line Acquisition Corp.는 항공우주 및 기술 분야의 혁신 기업과 합병하는 것을 목표로 하는 기업인수목적회사(SPAC)이다. 자사의 전문성과 네트워크를 활용해 성장을 이끌고 주주를 위한 가치를 창출하는 것을 목표로 한다.",
+    "products_services_ko": "SPAC으로서 Karman Line Acquisition Corp.는 전통적인 제품이나 서비스를 제공하지 않으며, 항공우주 및 기술 산업 내 기업을 인수하고 지원하는 것을 목표로 한다.",
+    "description_de": "Karman Line Acquisition Corp. ist eine Special Purpose Acquisition Company (SPAC), die sich darauf konzentriert, innovative Unternehmen in den Sektoren Luft- und Raumfahrt sowie Technologie zu identifizieren und mit ihnen zu fusionieren. Das Unternehmen will seine Expertise und sein Netzwerk nutzen, um Wachstum zu fördern und Werte für seine Aktionäre zu schaffen.",
+    "products_services_de": "Als SPAC bietet Karman Line Acquisition Corp. keine klassischen Produkte oder Dienstleistungen an, sondern strebt die Übernahme und Unterstützung von Unternehmen aus den Branchen Luft- und Raumfahrt sowie Technologie an.",
+    "ko_src": "9d9d0e6dee17",
+    "de_src": "9d9d0e6dee17"
+  },
+  "IPHX": {
+    "description": "Inflection Point Acquisition Corp. VIII is a Cayman Islands special purpose acquisition company incorporated in May 2026 to effect a business combination with one or more businesses, and it has not yet selected a target. It intends to focus initially on North American and European businesses in disruptive growth sectors, though it may pursue targets in any industry or region.",
+    "industry": "Special purpose acquisition companies (blank check / SPAC shell entities)",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Inflection Point Acquisition Corp. VIIIは2026年5月にケイマン諸島で設立されたSPAC（特別目的買収会社）であり、1つ以上の事業との企業結合を目的とする。現時点で対象企業は未選定である。当初は北米および欧州の破壊的成長分野の企業に注力する予定だが、いかなる業種や地域の企業も対象となり得る。",
+    "ja_src": "e89fa5ce2cc7",
+    "ads_checked": true,
+    "description_ko": "Inflection Point Acquisition Corp. VIII은 2026년 5월 케이맨 제도에서 설립된 특수목적회사(SPAC)로, 하나 이상의 사업체와 기업결합을 추진하기 위해 만들어졌으며 아직 인수 대상을 선정하지 않았다. 초기에는 북미와 유럽의 파괴적 성장 산업 기업에 집중할 계획이지만, 어떤 산업이나 지역의 기업도 대상이 될 수 있다.",
+    "description_de": "Inflection Point Acquisition Corp. VIII ist eine Special Purpose Acquisition Company (SPAC) mit Sitz auf den Cayman-Inseln, gegründet im Mai 2026. Ziel ist ein Unternehmenszusammenschluss mit einem oder mehreren Unternehmen. Ein Zielunternehmen wurde noch nicht ausgewählt. Der anfängliche Fokus liegt auf nordamerikanischen und europäischen Unternehmen in disruptiven Wachstumsbranchen, wobei auch Zielunternehmen in anderen Branchen und Regionen infrage kommen.",
+    "ko_src": "e89fa5ce2cc7",
+    "de_src": "e89fa5ce2cc7"
   }
 }
