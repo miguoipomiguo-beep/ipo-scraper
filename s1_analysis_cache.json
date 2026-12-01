@@ -1435,6 +1435,43 @@
   "ipo_id": "KACQ",
   "pushed_to": []
  },
+ "0001104659-26-132765": {
+  "analyzed_at": "2026-12-01T13:37:33+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": "September 30, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "No operating history and no revenues",
+    "Ability to select an appropriate target business",
+    "Officers and directors have conflicts of interest with other businesses"
+   ],
+   "key_risks_ja": [
+    "営業実績と売上がない",
+    "適切な買収対象企業を選定できるか",
+    "役員が他社との利益相反を抱える"
+   ],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "D. Boral Capital"
+   ],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "FBLLU",
+  "pushed_to": [
+   "FBLLU"
+  ]
+ },
  "0001140361-26-022717": {
   "analyzed_at": "2026-11-28T06:00:13+00:00",
   "data": {
