@@ -1,1 +1,15 @@
-{}
+{
+ "batch_id": "msgbatch_01CreV5EtACTMUAExrnxc5RL",
+ "items": {
+  "s1-0001104659-26-132765": {
+   "accession": "0001104659-26-132765",
+   "hints": {
+    "currency": null,
+    "lockup_days": null,
+    "unit": "units"
+   },
+   "ipo_id": "FBLLU"
+  }
+ },
+ "submitted_at": "2026-12-01T01:12:57+00:00"
+}
