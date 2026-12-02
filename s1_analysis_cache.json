@@ -1448,10 +1448,20 @@
     "Ability to select an appropriate target business",
     "Officers and directors have conflicts of interest with other businesses"
    ],
+   "key_risks_de": [
+    "Keine Betriebshistorie und keine Umsätze",
+    "Fähigkeit, ein geeignetes Zielunternehmen auszuwählen",
+    "Interessenkonflikte von Vorständen und Direktoren mit anderen Geschäften"
+   ],
    "key_risks_ja": [
     "営業実績と売上がない",
     "適切な買収対象企業を選定できるか",
     "役員が他社との利益相反を抱える"
+   ],
+   "key_risks_ko": [
+    "운영 이력 및 매출 없음",
+    "적합한 대상 사업 선정 역량",
+    "임원 및 이사의 타 사업 이해 상충"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -1463,13 +1473,15 @@
     "D. Boral Capital"
    ],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
+   "use_of_proceeds_ko": [],
    "v": 3
   },
   "empty": false,
   "ipo_id": "FBLLU",
   "pushed_to": [
-   "FBLLU"
+   "FBLL"
   ]
  },
  "0001140361-26-022717": {

@@ -6816,5 +6816,22 @@
     "description_de": "Inflection Point Acquisition Corp. VIII ist eine Special Purpose Acquisition Company (SPAC) mit Sitz auf den Cayman-Inseln, gegründet im Mai 2026. Ziel ist ein Unternehmenszusammenschluss mit einem oder mehreren Unternehmen. Ein Zielunternehmen wurde noch nicht ausgewählt. Der anfängliche Fokus liegt auf nordamerikanischen und europäischen Unternehmen in disruptiven Wachstumsbranchen, wobei auch Zielunternehmen in anderen Branchen und Regionen infrage kommen.",
     "ko_src": "e89fa5ce2cc7",
     "de_src": "e89fa5ce2cc7"
+  },
+  "0002098969": {
+    "description": "OUS HK is a Hong Kong-based technology-enabled solutions provider offering integrated IT systems (cloud-based enterprise software for ERP, customer and employee management, project execution, and business intelligence) and digital marketing services (social media management, KOL/influencer marketing, advertising, events, SEO, and e-commerce) to help businesses digitally transform. The company began as a marketing business and expanded into IT solutions consulting in early 2023, with a limited operating history in its integrated offering.",
+    "products_services": "Cloud-based IT solutions consulting and enterprise software (ERP, customer and employee management, accounting and inventory management, contract and reporting systems, task management, business intelligence dashboards) and marketing services (social media management, KOL and influencer marketing, traditional advertising, event and roadshow management, SEO, and e-commerce solutions).",
+    "industry": "Information technology services and digital marketing services",
+    "proposed_price_low": 4.0,
+    "proposed_price_high": 4.0,
+    "description_ja": "香港を拠点とするテクノロジー活用型ソリューション提供企業。クラウド型の統合ITシステム（ERP、顧客・従業員管理、プロジェクト実行、ビジネスインテリジェンス）と、デジタルマーケティングサービス（SNS運用、KOL・インフルエンサーマーケティング、広告、イベント、SEO、Eコマース）を提供し、企業のデジタルトランスフォーメーションを支援。マーケティング事業として出発し、2023年初頭にITソリューションのコンサルティングへ事業を拡大。統合型サービスとしての営業実績は限定的。",
+    "products_services_ja": "クラウド型ITソリューションのコンサルティングおよびエンタープライズソフトウェア（ERP、顧客・従業員管理、会計・在庫管理、契約・レポーティングシステム、タスク管理、ビジネスインテリジェンスダッシュボード）、ならびにマーケティングサービス（SNS運用、KOL・インフルエンサーマーケティング、伝統的広告、イベント・ロードショー運営、SEO、Eコマースソリューション）。",
+    "ja_src": "5b41711021fa",
+    "ads_checked": true,
+    "description_ko": "OUS HK는 홍콩에 기반을 둔 기술 기반 솔루션 제공업체이다. 기업의 디지털 전환을 돕기 위해 통합 IT 시스템(ERP, 고객 및 직원 관리, 프로젝트 실행, 비즈니스 인텔리전스를 위한 클라우드 기반 기업용 소프트웨어)과 디지털 마케팅 서비스(소셜 미디어 관리, KOL/인플루언서 마케팅, 광고, 이벤트, SEO, 전자상거래)를 제공한다. 이 회사는 마케팅 사업으로 출발하여 2023년 초 IT 솔루션 컨설팅으로 사업을 확장하였다. 통합 서비스의 영업 이력은 아직 짧다.",
+    "products_services_ko": "클라우드 기반 IT 솔루션 컨설팅 및 기업용 소프트웨어(ERP, 고객 및 직원 관리, 회계 및 재고 관리, 계약 및 보고 시스템, 업무 관리, 비즈니스 인텔리전스 대시보드)와 마케팅 서비스(소셜 미디어 관리, KOL 및 인플루언서 마케팅, 전통 광고, 이벤트 및 로드쇼 관리, SEO, 전자상거래 솔루션).",
+    "description_de": "OUS HK ist ein in Hongkong ansässiger Anbieter technologiegestützter Lösungen. Das Unternehmen bietet integrierte IT-Systeme (cloudbasierte Unternehmenssoftware für ERP, Kunden- und Mitarbeiterverwaltung, Projektdurchführung und Business Intelligence) sowie digitale Marketingdienstleistungen (Social-Media-Management, KOL- und Influencer-Marketing, Werbung, Eventmanagement, SEO und E-Commerce), um Unternehmen bei der digitalen Transformation zu unterstützen. Das Unternehmen begann als Marketingunternehmen und erweiterte sein Geschäft Anfang 2023 um IT-Beratungslösungen. Die betriebliche Historie des integrierten Angebots ist begrenzt.",
+    "products_services_de": "Cloudbasierte IT-Lösungsberatung und Unternehmenssoftware (ERP, Kunden- und Mitarbeiterverwaltung, Buchhaltung und Bestandsverwaltung, Vertrags- und Berichtssysteme, Aufgabenverwaltung, Business-Intelligence-Dashboards) sowie Marketingdienstleistungen (Social-Media-Management, KOL- und Influencer-Marketing, klassische Werbung, Event- und Roadshow-Management, SEO und E-Commerce-Lösungen).",
+    "ko_src": "5b41711021fa",
+    "de_src": "5b41711021fa"
   }
 }
