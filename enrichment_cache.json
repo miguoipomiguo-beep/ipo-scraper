@@ -6832,6 +6832,18 @@
     "description_de": "OUS HK ist ein in Hongkong ansässiger Anbieter technologiegestützter Lösungen. Das Unternehmen bietet integrierte IT-Systeme (cloudbasierte Unternehmenssoftware für ERP, Kunden- und Mitarbeiterverwaltung, Projektdurchführung und Business Intelligence) sowie digitale Marketingdienstleistungen (Social-Media-Management, KOL- und Influencer-Marketing, Werbung, Eventmanagement, SEO und E-Commerce), um Unternehmen bei der digitalen Transformation zu unterstützen. Das Unternehmen begann als Marketingunternehmen und erweiterte sein Geschäft Anfang 2023 um IT-Beratungslösungen. Die betriebliche Historie des integrierten Angebots ist begrenzt.",
     "products_services_de": "Cloudbasierte IT-Lösungsberatung und Unternehmenssoftware (ERP, Kunden- und Mitarbeiterverwaltung, Buchhaltung und Bestandsverwaltung, Vertrags- und Berichtssysteme, Aufgabenverwaltung, Business-Intelligence-Dashboards) sowie Marketingdienstleistungen (Social-Media-Management, KOL- und Influencer-Marketing, klassische Werbung, Event- und Roadshow-Management, SEO und E-Commerce-Lösungen).",
     "ko_src": "5b41711021fa",
-    "de_src": "5b41711021fa"
+    "de_src": "5b41711021fa",
+    "shares_outstanding": 17500000
+  },
+  "RACV": {
+    "description": "Research Alliance Corporation V is a Cayman Islands company registered under SIC code 6770, which is the classification for blank check companies, and it is planning an IPO. The excerpt does not describe any operating business, products, or services.",
+    "industry": "Blank check company (SIC 6770)",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Research Alliance Corporation Vはケイマン諸島の会社で、SICコード6770（ブランクチェック会社＝SPAC向け分類）に登録されており、IPOを計画中。抜粋には事業内容、製品、サービスの記載はない。",
+    "ja_src": "3ca83ff445bc",
+    "ads_checked": true,
+    "description_de": "Research Alliance Corporation V ist eine auf den Cayman-Inseln eingetragene Gesellschaft mit der SIC-Klassifikation 6770, der Einstufung für Blank-Check-Gesellschaften (Zweckgesellschaften ohne operatives Geschäft), und plant einen Börsengang. Der Auszug beschreibt kein operatives Geschäft, keine Produkte und keine Dienstleistungen.",
+    "de_src": "3ca83ff445bc"
   }
 }

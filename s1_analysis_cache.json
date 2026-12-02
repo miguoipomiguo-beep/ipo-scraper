@@ -1481,7 +1481,8 @@
   "empty": false,
   "ipo_id": "FBLLU",
   "pushed_to": [
-   "FBLL"
+   "FBLL",
+   "FBLLU"
   ]
  },
  "0001140361-26-022717": {
@@ -7785,6 +7786,49 @@
   "ipo_id": "NSAIU",
   "pushed_to": [
    "NSAIU"
+  ]
+ },
+ "0001213900-26-090907": {
+  "analyzed_at": "2026-12-02T19:48:06+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Growth may not be sustained; ineffective growth management could harm business",
+    "Reliance on a few customers each exceeding 10% of total sales",
+    "Dependence on securing new large projects amid significant customer turnover"
+   ],
+   "key_risks_ja": [
+    "成長の持続が不確実で、成長管理の失敗は事業に悪影響を及ぼす可能性",
+    "売上高の10%超を占める少数の顧客への依存",
+    "大型案件の獲得への依存と顧客の大幅な入れ替わり"
+   ],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 22218000,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [
+    "Strategic acquisitions for the Company's expansion",
+    "Market development in Asia-Pacific, including Southeast Asia",
+    "Enhancing operations and service capabilities"
+   ],
+   "use_of_proceeds_ja": [
+    "戦略的買収による事業拡大",
+    "東南アジアを含むアジア太平洋地域での市場開拓",
+    "事業運営およびサービス能力の強化"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0002098969",
+  "pushed_to": [
+   "0002098969"
   ]
  },
  "0001213900-26-092454": {
