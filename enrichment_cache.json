@@ -6773,7 +6773,8 @@
     "description_ko": "Spirit SPAC Europa Acquisition Corp은 하나 이상의 기업과 합병, 주식 교환, 자산 인수 또는 이와 유사한 사업 결합을 추진하기 위해 설립된 케이맨제도 blank check 회사이며, 아직 인수 대상을 선정하지 않았다. 어떤 산업이나 지역의 대상이든 추진할 수 있다.",
     "description_de": "Spirit SPAC Europa Acquisition Corp ist eine Blankoscheck-Gesellschaft auf den Cayman-Inseln, die gegründet wurde, um einen Fusions-, Anteilstausch-, Vermögenserwerbs- oder ähnlichen Unternehmenszusammenschluss mit einem oder mehreren Unternehmen zu vollziehen. Ein Zielunternehmen wurde noch nicht ausgewählt. Sie kann ein Ziel in jeder Branche und an jedem geografischen Standort verfolgen.",
     "ko_src": "d1da645d31dc",
-    "de_src": "d1da645d31dc"
+    "de_src": "d1da645d31dc",
+    "shares_outstanding": 23097266
   },
   "RNAQ": {
     "description": "Rainier Acquisition Corp is a blank check company incorporated in the Cayman Islands on February 2, 2023, formed to effect a merger, share exchange, asset acquisition, or similar business combination with one or more businesses. It intends to target a company with an enterprise value of roughly $500 million to $2 billion and is not limited to any particular industry or geographic region.",
@@ -6860,5 +6861,30 @@
     "description_de": "Fairmount Biotech Opportunities Corp. (FFM) ist eine neu gegründete Blank-Check-Zweckgesellschaft (SPAC) mit Sitz auf den Cayman Islands. Ihr alleiniger Zweck ist die Durchführung einer Fusion, eines Anteilstauschs, eines Vermögenserwerbs oder einer ähnlichen Unternehmenszusammenführung mit einem oder mehreren Unternehmen; der angegebene Schwerpunkt liegt auf der Biopharmaindustrie. Ein Zielunternehmen wurde bisher nicht ausgewählt, und die Gesellschaft selbst verkauft keine Produkte oder Dienstleistungen.",
     "ko_src": "e38a605cca02",
     "de_src": "e38a605cca02"
+  },
+  "0002149773": {
+    "description": "The excerpt is an SEC registration statement fee table and signature page for Xiasan Dynasty Company, a registrant with its signing CEO/Owner located in Big Spring, Texas, and registering common stock. It does not describe the company's business, products, or industry.",
+    "description_ja": "Xiasan Dynasty Companyに関するSEC登録届出書の手数料表および署名ページの抜粋。署名者であるCEO兼オーナーはテキサス州Big Springに所在し、普通株式の登録を行う。事業内容、製品、業界については記載なし。",
+    "ja_src": "f3ec1414fbd1",
+    "ads_checked": true,
+    "description_ko": "이 자료는 Xiasan Dynasty Company의 SEC 등록신고서 수수료표 및 서명 페이지이며, 등록인의 서명 대표이사(CEO/소유주)는 텍사스주 Big Spring에 위치하고 있고 보통주를 등록한다. 회사의 사업, 제품 또는 산업에 대해서는 설명하지 않는다.",
+    "description_de": "Der Auszug ist eine Gebührentabelle und Unterschriftenseite einer SEC-Registrierungserklärung der Xiasan Dynasty Company, deren unterzeichnender CEO/Eigentümer seinen Sitz in Big Spring, Texas, hat und die Stammaktien registriert. Er beschreibt weder das Geschäftsmodell, die Produkte noch die Branche des Unternehmens.",
+    "ko_src": "f3ec1414fbd1",
+    "de_src": "f3ec1414fbd1"
+  },
+  "VCIG": {
+    "description": "VCI Global Ltd is a multi-disciplinary consulting group, operating primarily in Malaysia since 2013, with advisory practices in business and technology, serving clients from SMEs and government-linked agencies to publicly traded conglomerates. Its business strategy segment includes technology consultancy services such as cybersecurity, artificial intelligence, fintech, and digital transformation solutions.",
+    "products_services": "Consulting and advisory services in business strategy (corporate finance, capital markets, legal, investor relations) and technology consultancy, including cybersecurity solutions (managed security, risk and compliance, endpoint/network security), AI solutions (custom AI models, AI infrastructure, model training, NLP), and fintech and digital transformation solutions.",
+    "industry": "Professional consulting services (business and technology advisory)",
+    "description_ja": "VCI Global Ltdは2013年よりマレーシアを中心に事業を展開する多分野のコンサルティンググループ。ビジネスと技術のアドバイザリー部門を持ち、中小企業から政府関連機関、上場コングロマリットまで幅広い顧客にサービスを提供。ビジネス戦略セグメントには、サイバーセキュリティ、人工知能、フィンテック、デジタルトランスフォーメーション・ソリューションなどのテクノロジーコンサルティングが含まれる。",
+    "products_services_ja": "ビジネス戦略（企業財務、資本市場、法務、IR）およびテクノロジーコンサルティングのコンサルティング・アドバイザリー業務。サイバーセキュリティ・ソリューション（マネージドセキュリティ、リスク・コンプライアンス、エンドポイント/ネットワークセキュリティ）、AIソリューション（カスタムAIモデル、AIインフラ、モデル学習、NLP）、フィンテックおよびデジタルトランスフォーメーション・ソリューション。",
+    "ja_src": "6ab5604bb5fa",
+    "ads_checked": true,
+    "description_ko": "VCI Global Ltd는 2013년부터 주로 말레이시아에서 운영되는 다분야 컨설팅 그룹으로, 비즈니스 및 기술 분야의 자문 사업을 한다. 중소기업부터 정부 연계 기관, 상장 대기업에 이르기까지 고객에게 서비스를 제공한다. 사업 전략 부문에는 사이버보안, 인공지능, 핀테크, 디지털 전환 솔루션 등의 기술 컨설팅 서비스가 포함된다.",
+    "products_services_ko": "사업 전략(기업 금융, 자본 시장, 법률, 투자자 관계) 및 기술 컨설팅 분야의 컨설팅·자문 서비스. 사이버보안 솔루션(관리형 보안, 위험 및 컴플라이언스, 엔드포인트/네트워크 보안), AI 솔루션(맞춤형 AI 모델, AI 인프라, 모델 학습, NLP), 핀테크 및 디지털 전환 솔루션을 포함한다.",
+    "description_de": "Die VCI Global Ltd ist eine multidisziplinäre Beratungsgruppe mit Schwerpunkt Malaysia, tätig seit 2013, mit Beratungsbereichen in Unternehmensführung und Technologie. Zu ihren Kunden zählen KMU, regierungsnahe Behörden und börsennotierte Konglomerate. Das Segment Geschäftsstrategie umfasst Technologieberatung, etwa in den Bereichen Cybersicherheit, künstliche Intelligenz, Fintech und digitale Transformation.",
+    "products_services_de": "Beratungs- und Advisory-Dienstleistungen in der Geschäftsstrategie (Unternehmensfinanzierung, Kapitalmärkte, Recht, Investor Relations) sowie Technologieberatung, einschließlich Cybersicherheitslösungen (Managed Security, Risiko- und Compliance-Management, Endpoint- und Netzwerksicherheit), KI-Lösungen (maßgeschneiderte KI-Modelle, KI-Infrastruktur, Modelltraining, NLP) sowie Fintech- und Lösungen für digitale Transformation.",
+    "ko_src": "6ab5604bb5fa",
+    "de_src": "6ab5604bb5fa"
   }
 }

@@ -1485,6 +1485,31 @@
    "FBLLU"
   ]
  },
+ "0001104659-26-133855": {
+  "analyzed_at": "2026-12-03T23:17:14+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": true,
+  "ipo_id": "0002160342",
+  "pushed_to": []
+ },
  "0001140361-26-022717": {
   "analyzed_at": "2026-11-28T06:00:13+00:00",
   "data": {
@@ -5056,10 +5081,20 @@
     "Public shareholders may not vote on initial business combination; sponsor shares participate",
     "Sponsor and management agreed to vote in favor regardless of public shareholder vote"
    ],
+   "key_risks_de": [
+    "Blankoscheck-Gesellschaft ohne Betriebshistorie und ohne Umsatzerlöse",
+    "Öffentliche Aktionäre können über den anfänglichen Unternehmenszusammenschluss möglicherweise nicht abstimmen; Gründerak",
+    "Sponsor und Management haben zugestimmt, unabhängig vom Votum der öffentlichen Aktionäre für den Zusammenschluss zu stim"
+   ],
    "key_risks_ja": [
     "オペレーティング実績や収益がないブランクチェック会社である",
     "公開株主が business combination について投票できない場合がある",
     "スポンサーと経営陣は公開株主の投票に関係なく賛成することに合意している"
+   ],
+   "key_risks_ko": [
+    "운영 이력과 매출이 없는 특수목적법인",
+    "공모주주는 초기 기업결합에 투표하지 않을 수 있으며 발기인 주식은 참여함",
+    "발기인과 경영진은 공모주주 투표와 무관하게 찬성 투표하기로 합의함"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -5069,7 +5104,9 @@
    "revenue_prior_year": null,
    "underwriters": [],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
+   "use_of_proceeds_ko": [],
    "v": 3
   },
   "empty": false,
