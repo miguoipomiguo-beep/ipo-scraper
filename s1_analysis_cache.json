@@ -5043,6 +5043,41 @@
    "ASPE"
   ]
  },
+ "0001193125-26-452284": {
+  "analyzed_at": "2026-12-03T14:40:34+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": "September 30, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Blank check company with no operating history and no revenues",
+    "Public shareholders may not vote on initial business combination; sponsor shares participate",
+    "Sponsor and management agreed to vote in favor regardless of public shareholder vote"
+   ],
+   "key_risks_ja": [
+    "オペレーティング実績や収益がないブランクチェック会社である",
+    "公開株主が business combination について投票できない場合がある",
+    "スポンサーと経営陣は公開株主の投票に関係なく賛成することに合意している"
+   ],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 59520000,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "RACV",
+  "pushed_to": [
+   "RACV"
+  ]
+ },
  "0001193125-26-452536": {
   "analyzed_at": "2026-11-11T17:24:12+00:00",
   "data": {
@@ -7801,10 +7836,20 @@
     "Reliance on a few customers each exceeding 10% of total sales",
     "Dependence on securing new large projects amid significant customer turnover"
    ],
+   "key_risks_de": [
+    "Das Wachstum könnte nicht nachhaltig sein; ineffektives Wachstumsmanagement könnte dem Geschäft schaden",
+    "Abhängigkeit von wenigen Kunden, die jeweils mehr als 10 % des Gesamtumsatzes ausmachen",
+    "Abhängigkeit von der Gewinnung neuer Großprojekte angesichts erheblicher Kundenfluktuation"
+   ],
    "key_risks_ja": [
     "成長の持続が不確実で、成長管理の失敗は事業に悪影響を及ぼす可能性",
     "売上高の10%超を占める少数の顧客への依存",
     "大型案件の獲得への依存と顧客の大幅な入れ替わり"
+   ],
+   "key_risks_ko": [
+    "성장이 지속되지 않을 수 있으며, 성장 관리 실패는 사업에 피해를 줄 수 있음",
+    "각각 총매출의 10%를 초과하는 소수 고객에 대한 의존",
+    "고객 교체가 빈번한 상황에서 신규 대형 프로젝트 확보에 대한 의존"
    ],
    "lockup_days": 180,
    "net_income": null,
@@ -7818,10 +7863,20 @@
     "Market development in Asia-Pacific, including Southeast Asia",
     "Enhancing operations and service capabilities"
    ],
+   "use_of_proceeds_de": [
+    "Strategische Übernahmen zur Expansion des Unternehmens",
+    "Marktentwicklung im asiatisch-pazifischen Raum, einschließlich Südostasien",
+    "Ausbau der Betriebs- und Serviceleistungen"
+   ],
    "use_of_proceeds_ja": [
     "戦略的買収による事業拡大",
     "東南アジアを含むアジア太平洋地域での市場開拓",
     "事業運営およびサービス能力の強化"
+   ],
+   "use_of_proceeds_ko": [
+    "회사 확장을 위한 전략적 인수합병",
+    "동남아시아를 포함한 아시아·태평양 시장 개발",
+    "운영 및 서비스 역량 강화"
    ],
    "v": 3
   },

@@ -1,15 +1,15 @@
 {
- "batch_id": "msgbatch_0189Cfc958feWuELB4sp5FMw",
+ "batch_id": "msgbatch_01JFrW6pmGYGyYxdA3GJg2CF",
  "items": {
-  "s1-0001193125-26-452284": {
-   "accession": "0001193125-26-452284",
+  "s1-0001104659-26-133855": {
+   "accession": "0001104659-26-133855",
    "hints": {
     "currency": null,
     "lockup_days": null,
     "unit": "units"
    },
-   "ipo_id": "RACV"
+   "ipo_id": "0002160342"
   }
  },
- "submitted_at": "2026-12-02T19:48:13+00:00"
+ "submitted_at": "2026-12-03T14:40:41+00:00"
 }

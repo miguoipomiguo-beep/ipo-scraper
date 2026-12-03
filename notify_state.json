@@ -1,5 +1,7 @@
 {
- "day_before": {},
+ "day_before": {
+  "FBLLU": "2026-12-04"
+ },
  "lockup": {},
  "ranges": {}
 }

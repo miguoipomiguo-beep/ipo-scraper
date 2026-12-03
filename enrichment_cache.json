@@ -6844,6 +6844,21 @@
     "ja_src": "3ca83ff445bc",
     "ads_checked": true,
     "description_de": "Research Alliance Corporation V ist eine auf den Cayman-Inseln eingetragene Gesellschaft mit der SIC-Klassifikation 6770, der Einstufung für Blank-Check-Gesellschaften (Zweckgesellschaften ohne operatives Geschäft), und plant einen Börsengang. Der Auszug beschreibt kein operatives Geschäft, keine Produkte und keine Dienstleistungen.",
-    "de_src": "3ca83ff445bc"
+    "de_src": "3ca83ff445bc",
+    "description_ko": "Research Alliance Corporation V는 케이맨 제도에 설립된 회사로, SIC 코드 6770(blank check 회사 분류)에 등록되어 있으며 IPO를 계획하고 있다. 해당 발췌문에는 운영 중인 사업, 제품 또는 서비스가 설명되어 있지 않다.",
+    "ko_src": "3ca83ff445bc"
+  },
+  "0002160342": {
+    "description": "Fairmount Biotech Opportunities Corp. (FFM) is a newly formed Cayman Islands blank-check special purpose acquisition company whose sole purpose is to effect a merger, share exchange, asset acquisition or similar business combination with one or more businesses, with a stated focus on the biopharmaceutical industry. It has not yet selected a target, and it does not itself sell any products or services.",
+    "industry": "Special purpose acquisition company (blank-check finance), with a stated focus on biopharmaceuticals",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Fairmount Biotech Opportunities Corp. (FFM)は、ケイマン諸島で新設されたブランクチェック型の特別買収目的会社(SPAC)。唯一の目的は、1社以上の事業との合併、株式交換、資産取得その他これに類する企業結合を行うことで、バイオ医薬品業界を重点分野とする。まだ買収対象は決まっておらず、自ら製品やサービスを販売してはいない。",
+    "ja_src": "e38a605cca02",
+    "ads_checked": true,
+    "description_ko": "Fairmount Biotech Opportunities Corp. (FFM)는 케이맨 제도에 새로 설립된 blank-check 방식의 특수목적회사(SPAC)이다. 목적은 하나 이상의 기업과 합병, 주식교환, 자산 인수 또는 이와 유사한 사업결합을 추진하는 것이며, 바이오의약품 산업에 중점을 두고 있다. 아직 인수 대상을 선정하지 않았으며, 이 회사 자체가 제품이나 서비스를 판매하지는 않는다.",
+    "description_de": "Fairmount Biotech Opportunities Corp. (FFM) ist eine neu gegründete Blank-Check-Zweckgesellschaft (SPAC) mit Sitz auf den Cayman Islands. Ihr alleiniger Zweck ist die Durchführung einer Fusion, eines Anteilstauschs, eines Vermögenserwerbs oder einer ähnlichen Unternehmenszusammenführung mit einem oder mehreren Unternehmen; der angegebene Schwerpunkt liegt auf der Biopharmaindustrie. Ein Zielunternehmen wurde bisher nicht ausgewählt, und die Gesellschaft selbst verkauft keine Produkte oder Dienstleistungen.",
+    "ko_src": "e38a605cca02",
+    "de_src": "e38a605cca02"
   }
 }
