@@ -6886,5 +6886,23 @@
     "products_services_de": "Beratungs- und Advisory-Dienstleistungen in der Geschäftsstrategie (Unternehmensfinanzierung, Kapitalmärkte, Recht, Investor Relations) sowie Technologieberatung, einschließlich Cybersicherheitslösungen (Managed Security, Risiko- und Compliance-Management, Endpoint- und Netzwerksicherheit), KI-Lösungen (maßgeschneiderte KI-Modelle, KI-Infrastruktur, Modelltraining, NLP) sowie Fintech- und Lösungen für digitale Transformation.",
     "ko_src": "6ab5604bb5fa",
     "de_src": "6ab5604bb5fa"
+  },
+  "BENE": {
+    "ads_checked": true,
+    "description": "BEHNEH Ltd is a Singapore-based financial technology company operating as a MAS-licensed money payment institution through its Singapore operating subsidiary, principally providing cross-border payment services including collection on behalf, payment on behalf, brokerage, and foreign exchange conversion. The company has also expanded into advisory, operational, and technology support services for clients establishing regulated financial services businesses.",
+    "products_services": "Cross-border payment services (collection on behalf, payment on behalf, brokerage), international fund transfers and remittance, foreign exchange conversion, and advisory/operational/technology support for regulated financial services businesses.",
+    "industry": "Financial technology (fintech) — cross-border payments and remittance",
+    "shares_outstanding": 25000000,
+    "proposed_price_low": 3.0,
+    "proposed_price_high": 5.0,
+    "description_ja": "BEHNEH Ltd.はシンガポールを拠点とするフィンテック企業で、現地子会社を通じてMAS（シンガポール金融管理局）のマネーペイメント事業者（Money Payment Institution）ライセンスを保有する。主にクロスボーダー決済サービス（代理受取、代理支払、ブローカレッジ、外国為替換算）を提供する。近年は規制対象の金融サービス事業の立ち上げを行う顧客向けに、アドバイザリー、オペレーション、技術支援サービスにも事業を拡大している。",
+    "products_services_ja": "クロスボーダー決済サービス（代理受取、代理支払、ブローカレッジ）、国際送金、外国為替換算、規制対象金融事業向けのアドバイザリー・オペレーション・技術支援。",
+    "ja_src": "1613c1141666",
+    "description_ko": "BEHNEH Ltd는 싱가포르에 기반을 둔 핀테크 기업으로, 싱가포르 운영 자회사를 통해 MAS 라이선스를 보유한 자금이체업(money payment institution)으로 영업한다. 주로 대리 수금, 대리 지급, 중개, 외환 환전을 포함한 국경 간 결제 서비스를 제공한다. 또한 규제 대상 금융서비스 사업을 설립하려는 고객을 대상으로 자문, 운영 및 기술 지원 서비스로도 영역을 넓혔다.",
+    "products_services_ko": "국경 간 결제 서비스(대리 수금, 대리 지급, 중개), 국제 송금, 외환 환전, 규제 금융서비스 사업을 위한 자문·운영·기술 지원.",
+    "description_de": "BEHNEH Ltd ist ein in Singapur ansässiges Finanztechnologieunternehmen, das über seine operative Tochtergesellschaft in Singapur als von der MAS lizenziertes Zahlungsinstitut tätig ist. Es erbringt vor allem grenzüberschreitende Zahlungsdienste, darunter Inkasso im Auftrag, Zahlungen im Auftrag, Vermittlung und Devisenumtausch. Zudem hat das Unternehmen sein Angebot um Beratungs-, Betriebs- und technische Unterstützungsleistungen für Kunden erweitert, die regulierte Finanzdienstleistungen aufbauen.",
+    "products_services_de": "Grenzüberschreitende Zahlungsdienste (Inkasso im Auftrag, Zahlungen im Auftrag, Vermittlung), internationale Geldtransfers und Finanztransfers, Devisenumtausch sowie Beratungs-, Betriebs- und technische Unterstützung für regulierte Finanzdienstleister.",
+    "ko_src": "1613c1141666",
+    "de_src": "1613c1141666"
   }
 }
