@@ -1,15 +1,1 @@
-{
- "batch_id": "msgbatch_01E2LJsPpdsD5Txazt6mjdTB",
- "items": {
-  "s1-0001213900-26-126787": {
-   "accession": "0001213900-26-126787",
-   "hints": {
-    "currency": null,
-    "lockup_days": 180,
-    "unit": "units"
-   },
-   "ipo_id": "BENE"
-  }
- },
- "submitted_at": "2026-12-04T20:31:05+00:00"
-}
+{}

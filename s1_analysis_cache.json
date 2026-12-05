@@ -9623,6 +9623,39 @@
    "RZAI"
   ]
  },
+ "0001213900-26-126787": {
+  "analyzed_at": "2026-12-05T05:43:10+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 17872982,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "Sutter Securities"
+   ],
+   "use_of_proceeds": [
+    "Approximately 35% for expansion into new geographical markets and jurisdictions"
+   ],
+   "use_of_proceeds_ja": [
+    "新たな地域市場・法域への事業拡大に約35%を充当"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "BENE",
+  "pushed_to": [
+   "BENE"
+  ]
+ },
  "0001477932-26-005904": {
   "analyzed_at": "2026-11-11T16:30:35+00:00",
   "data": {
