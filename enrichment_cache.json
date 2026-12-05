@@ -6630,7 +6630,8 @@
     "description_ko": "Football Manager SPAC Inc.는 2026년 4월 20일에 설립된 케이맨제도 blank check 회사로, 하나 이상의 기업과 사업 결합을 추진하기 위해 설립되었으며 아직 인수 대상을 선정하지 않았다. 목표 기업 가치 총액을 약 $200 million으로 잡고, 유럽의 중위권 프로 축구 구단을 중심으로 탐색할 계획이다.",
     "description_de": "Football Manager SPAC Inc. ist eine neu gegründete Blankoscheck-Gesellschaft auf den Cayman-Inseln, die am 20. April 2026 gegründet wurde, um einen Unternehmenszusammenschluss mit einem oder mehreren Unternehmen zu vollziehen. Ein Zielunternehmen wurde noch nicht ausgewählt. Die Suche soll sich auf einen professionellen europäischen Fußballverein der mittleren Liga richten, mit einem angestrebten Gesamtunternehmenswert von etwa 200 Mio. US-Dollar.",
     "ko_src": "da4d60bb89ce",
-    "de_src": "da4d60bb89ce"
+    "de_src": "da4d60bb89ce",
+    "shares_outstanding": 14000000
   },
   "EUEV": {
     "description": "EUROEV Holdings Ltd is a British Virgin Islands company that, upon closing of a pending business combination, will own Aiways Automobile Europe GmbH, which imports, distributes, and supports battery electric vehicles sourced from Chinese manufacturer Aiways Shangrao across 16 European countries. The company's distribution operations are currently largely shut down due to suspended manufacturing by its supplier, and it is planning to restart through European assembly and new suppliers.",
@@ -6650,8 +6651,8 @@
   "0002095898": {
     "description": "Tongda International Group Co., Ltd is a Cayman Islands holding company that conducts its business through operating subsidiaries in Mainland China, which it wholly owns without a VIE structure. The excerpt describes the company as a membership-based e-commerce platform, but does not detail the specific products or services it sells.",
     "industry": "E-commerce (membership-based e-commerce platform)",
-    "proposed_price_low": 5.0,
-    "proposed_price_high": 6.0,
+    "proposed_price_low": 5,
+    "proposed_price_high": 6,
     "description_ja": "Tongda International Group Co., Ltd。ケイマン諸島の持株会社で、中国本土の完全子会社である事業子会社を通じて事業を行う。VIE構造は採用していない。会員制のEコマースプラットフォームとして説明されているが、具体的な販売商品・サービスの詳細は記載されていない。",
     "ja_src": "2eed959d7052",
     "ads_checked": true,
