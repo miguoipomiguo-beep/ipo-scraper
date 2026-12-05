@@ -9632,7 +9632,9 @@
    "interim_period": null,
    "interim_revenue": null,
    "key_risks": [],
+   "key_risks_de": [],
    "key_risks_ja": [],
+   "key_risks_ko": [],
    "lockup_days": 180,
    "net_income": null,
    "net_income_prior_year": null,
@@ -9645,8 +9647,14 @@
    "use_of_proceeds": [
     "Approximately 35% for expansion into new geographical markets and jurisdictions"
    ],
+   "use_of_proceeds_de": [
+    "Ca. 35 % für die Expansion in neue geografische Märkte und Rechtsräume"
+   ],
    "use_of_proceeds_ja": [
     "新たな地域市場・法域への事業拡大に約35%を充当"
+   ],
+   "use_of_proceeds_ko": [
+    "신규 지역 시장 및 관할권 확장에 약 35% 사용"
    ],
    "v": 3
   },
