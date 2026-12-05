@@ -144,6 +144,7 @@ async def update_lockups(httpx, headers, worker_url, admin_token):
     items = [v for v in cache.values() if v.get("lockup_date") and v.get("ticker")
              and not _is_spac({"companyName": v.get("company_name"), "proposedTickerSymbol": v.get("ticker"),
                                "proposedSharePrice": str(v.get("offer_price") or "")})]
+    items += _staged_releases(cache, cutoff)
     _last_lockups = items
     print(f"  priced deals {len(priced)}, new overviews {new}, with lockup date {len(items)}")
     if not worker_url or not admin_token or not items:
@@ -166,6 +167,39 @@ async def update_lockups(httpx, headers, worker_url, admin_token):
         except Exception as e:
             print(f"  lockup id lookup error: {type(e).__name__}")
     return items
+
+
+LOCKUP_RELEASES = "lockup_releases.json"
+
+
+def _staged_releases(cache, cutoff):
+    """段階的な解除日を、元の銘柄の行を写して別の行として足す（deal_id は「元の id~日付」）。
+
+    NASDAQ の IPO 詳細は解除日を1つ（多くは180日目）しか持たない。Anthropic（ANT）のように
+    数回に分けて解除される銘柄は、目論見書の表から lockup_releases.json に手で書く。
+    Worker・D1・アプリは deal_id ごとの1行なので、そのまま一覧に日付ごとに並ぶ。"""
+    try:
+        with open(LOCKUP_RELEASES, encoding="utf-8") as f:
+            table = json.load(f)
+    except (OSError, ValueError):
+        return []
+    out = []
+    for ticker, spec in table.items():
+        if ticker.startswith("_") or not isinstance(spec, dict):
+            continue
+        base = cache.get(spec.get("deal_id") or "")
+        if not base or base.get("ticker") != ticker:
+            print(f"  staged lockup {ticker}: base deal not in cache, skipped")
+            continue
+        for r in spec.get("releases") or []:
+            d = r.get("date") or ""
+            if d < cutoff or d == base.get("lockup_date"):
+                continue
+            out.append({**base, "deal_id": f"{base['deal_id']}~{d}", "lockup_date": d,
+                        "lockup_days": r.get("days")})
+    if out:
+        print(f"  staged lockup releases: {len(out)}")
+    return out
 
 
 # ------------------------------------------------------------------ 2. lockup notice
@@ -200,6 +234,16 @@ def lockup_notices(ipos, sent_state):
             "title_de": f"{t} - Lock-up endet am {d}",
             "body_de": f"Die Lock-up-Frist von {name} endet am {d} (US-Zeit). Danach dürfen Altaktionäre verkaufen.",
         })
+        if "~" in x.get("deal_id", ""):
+            # 段階的な解除の1回分。「ロックアップが明ける」と書くと全部が解けたように読めるので言い分ける
+            out[-1].update({
+                "title": f"{t} - Lockup release {d}",
+                "body": f"Part of {name}'s IPO lockup is scheduled to be released on {d} (US time). More shares may become sellable.",
+                "body_ja": f"{name} のロックアップの一部が {d}（米国時間）に解除される予定です。売却できる株が増えます。",
+                "body_ko": f"{name}의 보호예수 일부가 {d}(미국 시간)에 해제될 예정입니다. 매도 가능한 주식이 늘어납니다.",
+                "title_de": f"{t} - Lock-up-Teilfreigabe {d}",
+                "body_de": f"Ein Teil der Lock-up-Frist von {name} wird am {d} (US-Zeit) aufgehoben. Mehr Aktien werden handelbar.",
+            })
     sent_state["lockup"] = {k: v for k, v in sent.items() if v >= today.isoformat()}
     if out:
         print(f"  lockup notices: {len(out)}")

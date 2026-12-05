@@ -1,0 +1,13 @@
+{
+  "_note": "段階的なロックアップ解除（NASDAQ は最後の1日しか返さない）。目論見書 424B4 の「Shares Eligible for Future Sale」の表から手で書く。days は目論見書の日付から何日目か。決算発表で決まる段は、発表日が分かってから足す。",
+  "ANT": {
+    "deal_id": "1407642-119728",
+    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "releases": [
+      {"date": "2026-12-15", "days": 27},
+      {"date": "2027-01-05", "days": 48},
+      {"date": "2027-01-19", "days": 62},
+      {"date": "2027-02-02", "days": 76}
+    ]
+  }
+}
