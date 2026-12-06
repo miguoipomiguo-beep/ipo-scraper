@@ -6905,5 +6905,18 @@
     "products_services_de": "Grenzüberschreitende Zahlungsdienste (Inkasso im Auftrag, Zahlungen im Auftrag, Vermittlung), internationale Geldtransfers und Finanztransfers, Devisenumtausch sowie Beratungs-, Betriebs- und technische Unterstützung für regulierte Finanzdienstleister.",
     "ko_src": "1613c1141666",
     "de_src": "1613c1141666"
+  },
+  "0002094710": {
+    "description": "ARC Group Securities Acquisition II is a blank check company incorporated in the Cayman Islands on October 9, 2025, formed to effect a merger, share exchange, asset acquisition, or similar business combination with one or more businesses. It has not yet selected a target and intends to focus on industries complementing its management team's background, seeking an aggregate enterprise value of about $700 million.",
+    "industry": "Special purpose acquisition companies (blank check companies); no specific target industry selected",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "ARC Group Securities Acquisition IIは、2025年10月9日にケイマン諸島で設立されたブランクチェック会社（SPAC）です。1つ以上の事業体との合併、株式交換、資産取得、またはそれに類する企業結合を実行することを目的としています。買収対象はまだ選定しておらず、経営陣の経歴を活かせる業界に注力する方針で、約7億ドルの企業価値総額を目指しています。",
+    "ja_src": "8f4afbc5cd5a",
+    "ads_checked": true,
+    "description_ko": "ARC Group Securities Acquisition II는 2025년 10월 9일 케이맨 제도에 설립된 기업인수목적회사(SPAC)이다. 하나 이상의 기업과 합병, 주식 교환, 자산 인수 또는 이와 유사한 기업결합을 추진할 목적으로 설립되었다. 아직 인수 대상을 선정하지 않았으며, 경영진의 배경과 상호 보완되는 산업에 집중할 계획이다. 목표 기업가치(aggregate enterprise value)는 약 7억 달러이다.",
+    "description_de": "ARC Group Securities Acquisition II ist eine Blankoscheck-Gesellschaft (Special Purpose Acquisition Company), die am 9. Oktober 2025 auf den Cayman-Inseln gegründet wurde. Sie wurde gebildet, um eine Fusion, einen Anteilstausch, einen Vermögenserwerb oder einen ähnlichen Unternehmenszusammenschluss mit einem oder mehreren Unternehmen durchzuführen. Ein Zielunternehmen wurde noch nicht ausgewählt. Die Gesellschaft beabsichtigt, sich auf Branchen zu konzentrieren, die zum Hintergrund ihres Managementteams passen, und strebt einen Gesamtunternehmenswert von etwa 700 Mio. USD an.",
+    "ko_src": "8f4afbc5cd5a",
+    "de_src": "8f4afbc5cd5a"
   }
 }
