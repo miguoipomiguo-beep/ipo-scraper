@@ -1,1 +1,15 @@
-{}
+{
+ "batch_id": "msgbatch_01LqntXB1SbeYoNNBeC4z5D4",
+ "items": {
+  "s1-0001185185-26-005845": {
+   "accession": "0001185185-26-005845",
+   "hints": {
+    "currency": null,
+    "lockup_days": null,
+    "unit": "units"
+   },
+   "ipo_id": "TIWD"
+  }
+ },
+ "submitted_at": "2026-12-08T23:18:18+00:00"
+}

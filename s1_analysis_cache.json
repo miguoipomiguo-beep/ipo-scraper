@@ -1524,10 +1524,20 @@
     "Going concern doubt expressed by independent auditor",
     "Public shareholders may not vote; founder shares participate in vote"
    ],
+   "key_risks_de": [
+    "Blankoscheck-Gesellschaft ohne operative Historie oder Umsätze",
+    "Vom unabhängigen Wirtschaftsprüfer geäußerte Zweifel an der Unternehmensfortführung",
+    "Öffentliche Aktionäre stimmen möglicherweise nicht ab; Gründeraktien nehmen an der Abstimmung teil"
+   ],
    "key_risks_ja": [
     "営業実績・売上がないブランクチェック会社",
     "独立監査人が継続企業の前提に疑義を示している",
     "公開株主が投票できない可能性、創業者株式は投票に参加"
+   ],
+   "key_risks_ko": [
+    "운영 이력과 매출이 없는 블랭크 체크 회사",
+    "독립 감사인이 표명한 계속기업 가정 의문",
+    "공모 주주는 투표하지 않을 수 있으며, 창립자 주식은 투표에 참여함"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -1542,9 +1552,17 @@
     "Cash held in trust account",
     "Cash held outside trust account for working capital"
    ],
+   "use_of_proceeds_de": [
+    "Auf einem Treuhandkonto gehaltene liquide Mittel",
+    "Außerhalb des Treuhandkontos für Betriebskapital gehaltene liquide Mittel"
+   ],
    "use_of_proceeds_ja": [
     "信託口座に保有される現金",
     "信託口座外に保有される運転資金"
+   ],
+   "use_of_proceeds_ko": [
+    "신탁 계좌에 보유된 현금",
+    "운전자본을 위해 신탁 계좌 외부에 보유된 현금"
    ],
    "v": 3
   },
