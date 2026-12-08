@@ -1511,6 +1511,49 @@
   "ipo_id": "0002160342",
   "pushed_to": []
  },
+ "0001104659-26-135046": {
+  "analyzed_at": "2026-12-08T09:27:15+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": "September 30, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Blank check company with no operating history or revenues",
+    "Going concern doubt expressed by independent auditor",
+    "Public shareholders may not vote; founder shares participate in vote"
+   ],
+   "key_risks_ja": [
+    "営業実績・売上がないブランクチェック会社",
+    "独立監査人が継続企業の前提に疑義を示している",
+    "公開株主が投票できない可能性、創業者株式は投票に参加"
+   ],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 116150000,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "E.F. Hutton"
+   ],
+   "use_of_proceeds": [
+    "Cash held in trust account",
+    "Cash held outside trust account for working capital"
+   ],
+   "use_of_proceeds_ja": [
+    "信託口座に保有される現金",
+    "信託口座外に保有される運転資金"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "KACQ",
+  "pushed_to": [
+   "KACQ"
+  ]
+ },
  "0001140361-26-022717": {
   "analyzed_at": "2026-11-28T06:00:13+00:00",
   "data": {

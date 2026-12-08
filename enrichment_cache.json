@@ -5029,7 +5029,9 @@
     "description_de": "IQM Quantum Computers Oyj ist ein finnisches Unternehmen, das supraleitende Quantencomputer für Forschungseinrichtungen, Regierungen und Unternehmen entwickelt und herstellt. Das Unternehmen strebt einen Börsengang an, während es sein Geschäft mit Quantenhardware in Europa und weltweit ausbaut.",
     "products_services_de": "Supraleitende Quantencomputer, Quantenprozessoren, Quantensteuerungssysteme sowie zugehörige Software und Cloud-Zugang für Quantencomputing-Anwendungen.",
     "ko_src": "7cb8dacd3389",
-    "de_src": "7cb8dacd3389"
+    "de_src": "7cb8dacd3389",
+    "proposed_price_low": 10.44,
+    "proposed_price_high": 10.44
   },
   "BMB": {
     "description": "Bamboo Insurance Services, Inc. is a company operating in the insurance services sector, offering insurance-related solutions to consumers and businesses. Its public offering positions it to raise capital for growth, technology investment, and expansion of its insurance distribution and service capabilities.",
@@ -6923,8 +6925,8 @@
   "TDHG": {
     "description": "Tongda International Group Co., Ltd is a Cayman Islands holding company that conducts its business through operating subsidiaries in Mainland China, which it wholly owns without a VIE structure. The excerpt describes the company as a membership-based e-commerce platform, but does not detail the specific products or services it sells.",
     "industry": "E-commerce (membership-based e-commerce platform)",
-    "proposed_price_low": 5,
-    "proposed_price_high": 6,
+    "proposed_price_low": 5.0,
+    "proposed_price_high": 5.0,
     "description_ja": "Tongda International Group Co., Ltd。ケイマン諸島の持株会社で、中国本土の完全子会社である事業子会社を通じて事業を行う。VIE構造は採用していない。会員制のEコマースプラットフォームとして説明されているが、具体的な販売商品・サービスの詳細は記載されていない。",
     "ja_src": "2eed959d7052",
     "ads_checked": true,
