@@ -6222,7 +6222,9 @@
     "description_de": "Air Water Ventures Ltd ist ein Unternehmen für nachhaltige Wasserlösungen, das hochwertiges Trinkwasser durch die Gewinnung von Luftfeuchtigkeit herstellt und es in Aluminiumdosen, Flaschen und Glasflaschen vertreibt. Zudem produziert das Unternehmen atmosphärische Wassergeneratoren (AWGs) von Tischgeräten für Endverbraucher bis zu industriellen Anlagen mit 3.000 Litern pro Tag und errichtet sowie betreibt Wasserfarmen und Abfüllanlagen.",
     "products_services_de": "Abgefülltes Premium-Trinkwasser (Aluminiumdosen, Glas- und kunststofffreie Flaschen); atmosphärische Wassergeneratoren (AWGs) von Tischgeräten bis zu industriellen Systemen mit 3.000 Litern pro Tag; Errichtung und Betrieb von Wasserfarmen und Abfüllanlagen.",
     "ko_src": "e88392d3cc30",
-    "de_src": "e88392d3cc30"
+    "de_src": "e88392d3cc30",
+    "proposed_price_low": 1.85,
+    "proposed_price_high": 1.85
   },
   "ADBT": {
     "description": "Advasa Holdings, Inc. is a Delaware holding company for Advasa Co., Ltd. (Tokyo, Japan), a financial technology company focused on improving how employees access and manage their earned income. Its core FUKUPE platform is a patented Earned Wage Access solution that lets employees access earned wages in real time, delivered as a hosted cloud service integrated with employers' HR and payroll systems.",
@@ -6934,5 +6936,17 @@
     "description_de": "Tongda International Group Co., Ltd ist eine Holdinggesellschaft mit Sitz auf den Cayman-Inseln, die ihre Geschäfte über operative Tochtergesellschaften in der Volksrepublik China betreibt, die sie vollständig und ohne VIE-Struktur hält. Der Auszug beschreibt das Unternehmen als mitgliedschaftsbasierte E-Commerce-Plattform, nennt jedoch keine konkreten Produkte oder Dienstleistungen, die verkauft werden.",
     "ko_src": "2eed959d7052",
     "de_src": "2eed959d7052"
+  },
+  "OSAC": {
+    "description": "Orange Street Acquisition Corporation is a Cayman Islands blank check company incorporated in June 2026 to effect a business combination with one or more businesses. It has not yet selected a target and is not limited to any particular industry or geographic region.",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Orange Street Acquisition Corporationは2026年6月に設立されたケイマン諸島の blank check company（特別目的買収会社）で、1社以上の事業会社との企業結合を目的とする。買収対象は未選定であり、特定の業種や地域に限定されない。",
+    "ja_src": "7ab0d2593bbe",
+    "ads_checked": true,
+    "description_ko": "Orange Street Acquisition Corporation은 2026년 6월에 설립된 케이맨 제도 소재 블랭크 체크 회사(SPAC)로, 하나 이상의 기업과 기업결합을 추진하는 것을 목적으로 한다. 아직 인수 대상을 선정하지 않았으며, 특정 산업이나 지역으로 투자 대상을 제한하지 않는다.",
+    "description_de": "Die Orange Street Acquisition Corporation ist eine im Juni 2026 auf den Cayman-Inseln gegründete Blankoscheck-Gesellschaft (Special Purpose Acquisition Company), die einen Unternehmenszusammenschluss mit einem oder mehreren Unternehmen anstrebt. Ein Zielunternehmen wurde noch nicht ausgewählt; die Gesellschaft ist nicht auf eine bestimmte Branche oder geografische Region beschränkt.",
+    "ko_src": "7ab0d2593bbe",
+    "de_src": "7ab0d2593bbe"
   }
 }

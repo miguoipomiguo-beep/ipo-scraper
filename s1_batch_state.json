@@ -1,15 +1,15 @@
 {
- "batch_id": "msgbatch_01LqntXB1SbeYoNNBeC4z5D4",
+ "batch_id": "msgbatch_01YaYd2hXG1X6F1ZCDhGB9cr",
  "items": {
-  "s1-0001185185-26-005845": {
-   "accession": "0001185185-26-005845",
+  "s1-0001493152-26-044503": {
+   "accession": "0001493152-26-044503",
    "hints": {
     "currency": null,
     "lockup_days": null,
     "unit": "units"
    },
-   "ipo_id": "TIWD"
+   "ipo_id": "OSAC"
   }
  },
- "submitted_at": "2026-12-08T23:18:18+00:00"
+ "submitted_at": "2026-12-09T09:04:04+00:00"
 }

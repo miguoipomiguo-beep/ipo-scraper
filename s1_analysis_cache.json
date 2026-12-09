@@ -3003,6 +3003,49 @@
    "0002152050"
   ]
  },
+ "0001185185-26-005845": {
+  "analyzed_at": "2026-12-09T09:03:57+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Reliance on dividends from Hong Kong Operating Subsidiary to fund cash requirements",
+    "Exposure to PRC government oversight and intervention affecting operations and share value",
+    "Possible Nasdaq listing approval failure would prevent completion of the offering"
+   ],
+   "key_risks_ja": [
+    "資金需要を賄うための香港の運営子会社からの配当への依存",
+    "中国政府の監督・介入により事業と株式価値が影響を受けるリスク",
+    "ナスダックの上場承認が得られず公募が完了しないリスク"
+   ],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 27510000,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [
+    "Leveraging technology to improve operational efficiency",
+    "Enhancing industry talent team and expanding operating scale",
+    "Enhancing brand in the aviation industry"
+   ],
+   "use_of_proceeds_ja": [
+    "技術活用による業務効率の向上",
+    "業界人材チームの強化と事業規模の拡大",
+    "航空業界におけるブランドの強化"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "TIWD",
+  "pushed_to": [
+   "TIWD"
+  ]
+ },
  "0001193125-26-216625": {
   "analyzed_at": "2026-11-11T16:30:35+00:00",
   "data": {
