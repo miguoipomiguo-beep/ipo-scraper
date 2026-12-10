@@ -6948,5 +6948,18 @@
     "description_de": "Die Orange Street Acquisition Corporation ist eine im Juni 2026 auf den Cayman-Inseln gegründete Blankoscheck-Gesellschaft (Special Purpose Acquisition Company), die einen Unternehmenszusammenschluss mit einem oder mehreren Unternehmen anstrebt. Ein Zielunternehmen wurde noch nicht ausgewählt; die Gesellschaft ist nicht auf eine bestimmte Branche oder geografische Region beschränkt.",
     "ko_src": "7ab0d2593bbe",
     "de_src": "7ab0d2593bbe"
+  },
+  "NIAA": {
+    "description": "New Iceland Arctic Acquisition Corp. is a newly organized blank check company (special purpose acquisition company) incorporated in the Cayman Islands on April 21, 2026, formed to effect a business combination with one or more businesses. It has not selected a target, intends to focus on opportunities in or connected to Iceland and the broader Arctic region, but may pursue any industry or geography.",
+    "industry": "Blank check / special purpose acquisition company (shell company seeking an initial business combination)",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "New Iceland Arctic Acquisition Corp.は、2026年4月21日にケイマン諸島で設立された新設の白紙小切手会社（特別目的買収会社／SPAC）であり、1社以上の事業との企業結合を目的とする。対象企業は未選定。アイスランドおよび広義の北極圏に関連する機会に注力する意向だが、業種や地域は問わない。",
+    "ja_src": "d2814daf6c6e",
+    "ads_checked": true,
+    "description_ko": "New Iceland Arctic Acquisition Corp.은 2026년 4월 21일 케이맨제도에 설립된 신규 설립 블랭크 체크 회사(기업인수목적회사, SPAC)다. 하나 이상의 사업체와 기업결합을 추진할 목적으로 설립되었다. 아직 인수 대상을 선정하지 않았으며, 아이슬란드 및 북극권 전반과 관련된 기회에 중점을 둘 계획이지만 어떤 산업이나 지역도 추진할 수 있다.",
+    "description_de": "New Iceland Arctic Acquisition Corp. ist eine neu gegründete Blank-Check-Gesellschaft (Special Purpose Acquisition Company, SPAC), die am 21. April 2026 auf den Cayman-Inseln gegründet wurde, um einen Unternehmenszusammenschluss mit einem oder mehreren Unternehmen herbeizuführen. Ein Zielunternehmen wurde noch nicht ausgewählt. Der Fokus liegt auf Chancen in oder im Zusammenhang mit Island und der weiteren Arktisregion, wobei auch Investitionen in jeder anderen Branche und Region möglich sind.",
+    "ko_src": "d2814daf6c6e",
+    "de_src": "d2814daf6c6e"
   }
 }

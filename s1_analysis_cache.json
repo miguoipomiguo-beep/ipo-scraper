@@ -3016,10 +3016,20 @@
     "Exposure to PRC government oversight and intervention affecting operations and share value",
     "Possible Nasdaq listing approval failure would prevent completion of the offering"
    ],
+   "key_risks_de": [
+    "Abhängigkeit von Dividenden der Hongkonger Betriebstochter zur Deckung des Liquiditätsbedarfs",
+    "Ausgesetztsein gegenüber Aufsicht und Eingriffen der chinesischen Regierung, die Geschäftstätigkeit und Aktienwert beein",
+    "Ein möglicher Fehlschlag der Nasdaq-Börsenzulassung würde den Abschluss des Angebots verhindern"
+   ],
    "key_risks_ja": [
     "資金需要を賄うための香港の運営子会社からの配当への依存",
     "中国政府の監督・介入により事業と株式価値が影響を受けるリスク",
     "ナスダックの上場承認が得られず公募が完了しないリスク"
+   ],
+   "key_risks_ko": [
+    "현금 수요 충당을 위한 홍콩 운영 자회사 배당금 의존",
+    "운영 및 주식 가치에 영향을 미치는 중국 정부의 감독 및 개입 노출",
+    "나스닥 상장 승인 실패 시 공모 완료 불가"
    ],
    "lockup_days": 180,
    "net_income": null,
@@ -3033,10 +3043,20 @@
     "Enhancing industry talent team and expanding operating scale",
     "Enhancing brand in the aviation industry"
    ],
+   "use_of_proceeds_de": [
+    "Verbesserung der betrieblichen Effizienz durch Nutzung von Technologie",
+    "Stärkung des Branchen-Talententeams und Ausbau des Geschäftsumfangs",
+    "Stärkung der Marke in der Luftfahrtbranche"
+   ],
    "use_of_proceeds_ja": [
     "技術活用による業務効率の向上",
     "業界人材チームの強化と事業規模の拡大",
     "航空業界におけるブランドの強化"
+   ],
+   "use_of_proceeds_ko": [
+    "기술 활용을 통한 운영 효율 개선",
+    "업계 인재팀 강화 및 운영 규모 확대",
+    "항공 업계 내 브랜드 강화"
    ],
    "v": 3
   },
@@ -11120,6 +11140,44 @@
   "ipo_id": "0001875655",
   "pushed_to": [
    "0001875655"
+  ]
+ },
+ "0001493152-26-044503": {
+  "analyzed_at": "2026-12-10T02:35:07+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": "August 31, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Newly incorporated company with no operating history, revenues, or identified target business",
+    "Public shareholders may not vote on business combination; founder shares participate in vote",
+    "Shareholder approval process may allow completion despite majority public opposition"
+   ],
+   "key_risks_ja": [
+    "設立直後で運営実績・収益・特定の買収対象がない",
+    "公的株主が合併に投票できない可能性があり、創業者株式も投票に参加する",
+    "公的株主の過半数が反対しても business combination が成立しうる"
+   ],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 65325000,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "Polaris",
+    "Kingswood Capital Partners"
+   ],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "OSAC",
+  "pushed_to": [
+   "OSAC"
   ]
  },
  "0001493152-26-044699": {
