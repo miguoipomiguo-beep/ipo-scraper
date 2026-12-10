@@ -11155,10 +11155,20 @@
     "Public shareholders may not vote on business combination; founder shares participate in vote",
     "Shareholder approval process may allow completion despite majority public opposition"
    ],
+   "key_risks_de": [
+    "Neu gegründetes Unternehmen ohne Geschäftshistorie, Umsätze oder identifiziertes Zielunternehmen",
+    "Öffentliche Aktionäre dürfen möglicherweise nicht über den Unternehmenszusammenschluss abstimmen; Gründeraktien nehmen a",
+    "Das Genehmigungsverfahren der Aktionäre kann den Abschluss trotz Widerspruchs der Mehrheit der öffentlichen Aktionäre er"
+   ],
    "key_risks_ja": [
     "設立直後で運営実績・収益・特定の買収対象がない",
     "公的株主が合併に投票できない可能性があり、創業者株式も投票に参加する",
     "公的株主の過半数が反対しても business combination が成立しうる"
+   ],
+   "key_risks_ko": [
+    "설립된 지 얼마 되지 않아 운영 이력, 매출 및 식별된 목표 기업이 없음",
+    "공모주주는 기업결합에 대해 투표하지 못할 수 있으며 창립자 주식은 투표에 참여함",
+    "주주 승인 절차는 공모주주 다수의 반대에도 거래 완료를 허용할 수 있음"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -11171,7 +11181,9 @@
     "Kingswood Capital Partners"
    ],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
+   "use_of_proceeds_ko": [],
    "v": 3
   },
   "empty": false,
@@ -11489,6 +11501,51 @@
     "EBMC-710GO의 1상 임상시험 진행 및 주요 결과 도출 자금 지원",
     "운전자본 및 기타 일반 기업 목적",
     "공유 서비스 계약에 따라 Endevica Bio에 지급해야 할 금액 상환"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0002135148",
+  "pushed_to": [
+   "0002135148"
+  ]
+ },
+ "0001493152-26-056063": {
+  "analyzed_at": "2026-12-10T12:33:23+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Clinical-stage company with no commercialization history and significant ongoing losses",
+    "Substantial doubt about ability to continue as a going concern",
+    "Material weaknesses in internal control over financial reporting"
+   ],
+   "key_risks_ja": [
+    "商業化実績がなく継続的な損失を計上している臨床段階企業",
+    "継続企業としての前提に重大な疑義が存在すること",
+    "内部統制over財務報告における重要な不備"
+   ],
+   "lockup_days": 182,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "Aegis Capital Corp."
+   ],
+   "use_of_proceeds": [
+    "Fund ongoing Phase 1 clinical trial of EBMC-710GO through top-line results",
+    "Working capital and other general corporate purposes",
+    "Reimbursement of amounts due to Endevica Bio under shared services agreement"
+   ],
+   "use_of_proceeds_ja": [
+    "EBMC-710GO第1相臨床試験のトップライン結果までの資金充当",
+    "運転資金および一般的な企業運営目的",
+    "シェアードサービス契約に基づくEndevica Bioへの支払償還"
    ],
    "v": 3
   },
