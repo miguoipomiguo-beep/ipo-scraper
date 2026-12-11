@@ -6961,5 +6961,22 @@
     "description_de": "New Iceland Arctic Acquisition Corp. ist eine neu gegründete Blank-Check-Gesellschaft (Special Purpose Acquisition Company, SPAC), die am 21. April 2026 auf den Cayman-Inseln gegründet wurde, um einen Unternehmenszusammenschluss mit einem oder mehreren Unternehmen herbeizuführen. Ein Zielunternehmen wurde noch nicht ausgewählt. Der Fokus liegt auf Chancen in oder im Zusammenhang mit Island und der weiteren Arktisregion, wobei auch Investitionen in jeder anderen Branche und Region möglich sind.",
     "ko_src": "d2814daf6c6e",
     "de_src": "d2814daf6c6e"
+  },
+  "0002057930": {
+    "description": "Citylife Creator is a holding company whose operating subsidiary, Beijing Shilian, develops, sells, and installs unattended retail equipment in China, including unattended vending machines such as refrigerators, freezers, and helix-based vending machines. The company outsources manufacturing of these terminals to third parties and is building an integrated unattended retail terminal ecosystem.",
+    "products_services": "Unattended vending machines (refrigerators, freezers, helix-based vending machines) sold mainly to business customers, plus related final physical installation services.",
+    "industry": "Unattended retail (automated/self-service retail equipment), a sub-sector of retail",
+    "proposed_price_low": 1.0,
+    "proposed_price_high": 1.0,
+    "description_ja": "Citylife Creator は持株会社で、運営子会社の北京世聯（Beijing Shilian）が中国で無人販売端末の開発・販売・設置を手がける。冷蔵庫、冷凍庫、ヘリックス式自動販売機などの無人販売機を含む。端末の製造は第三者に委託しており、統合型の無人小売端末エコシステムの構築を進めている。",
+    "products_services_ja": "無人販売機（冷蔵庫、冷凍庫、ヘリックス式自動販売機）。主に法人顧客向けに販売し、あわせて最終的な現地設置サービスを提供。",
+    "ja_src": "18e05e849c12",
+    "ads_checked": true,
+    "description_ko": "Citylife Creator는 지주회사이며, 운영 자회사인 Beijing Shilian은 중국에서 무인 소매 장비를 개발, 판매, 설치한다. 여기에는 냉장고, 냉동고, helix 기반 자판기 등 무인 자판기가 포함된다. 회사는 이러한 단말기의 제조를 제3자에게 위탁하고 있으며, 통합 무인 소매 단말기 생태계를 구축하고 있다.",
+    "products_services_ko": "냉장고, 냉동고, helix 기반 자판기 등 무인 자판기를 주로 기업 고객에게 판매한다. 아울러 관련 최종 설치 서비스를 제공한다.",
+    "description_de": "Citylife Creator ist eine Holdinggesellschaft, deren operative Tochtergesellschaft Beijing Shilian unbemannte Einzelhandelsgeräte in China entwickelt, verkauft und installiert, darunter unbemannte Verkaufsautomaten wie Kühlschränke, Gefriergeräte und Verkaufsautomaten auf Helix-Basis. Die Fertigung dieser Terminals wird an Dritte ausgelagert, und das Unternehmen baut ein integriertes Ökosystem unbemannter Einzelhandelsterminals auf.",
+    "products_services_de": "Unbemannte Verkaufsautomaten (Kühlschränke, Gefriergeräte, Verkaufsautomaten auf Helix-Basis), die hauptsächlich an gewerbliche Kunden verkauft werden, sowie die damit verbundenen physischen Installationsdienstleistungen.",
+    "ko_src": "18e05e849c12",
+    "de_src": "18e05e849c12"
   }
 }

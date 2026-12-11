@@ -11523,10 +11523,20 @@
     "Substantial doubt about ability to continue as a going concern",
     "Material weaknesses in internal control over financial reporting"
    ],
+   "key_risks_de": [
+    "Unternehmen in klinischer Phase ohne Kommerzialisierungshistorie und mit erheblichen laufenden Verlusten",
+    "Erhebliche Zweifel an der Fähigkeit zur Fortführung der Geschäftstätigkeit (Going Concern)",
+    "Wesentliche Schwächen im internen Kontrollsystem der Finanzberichterstattung"
+   ],
    "key_risks_ja": [
     "商業化実績がなく継続的な損失を計上している臨床段階企業",
     "継続企業としての前提に重大な疑義が存在すること",
     "内部統制over財務報告における重要な不備"
+   ],
+   "key_risks_ko": [
+    "상업화 이력이 없고 지속적인 대규모 손실이 발생하는 임상 단계 기업",
+    "계속기업으로서의 존속 능력에 대한 중대한 의문",
+    "재무보고 내부통제의 중대한 취약점"
    ],
    "lockup_days": 182,
    "net_income": null,
@@ -11542,10 +11552,20 @@
     "Working capital and other general corporate purposes",
     "Reimbursement of amounts due to Endevica Bio under shared services agreement"
    ],
+   "use_of_proceeds_de": [
+    "Finanzierung der laufenden Phase-1-Studie zu EBMC-710GO bis zu den Top-line-Ergebnissen",
+    "Betriebskapital und sonstige allgemeine Unternehmenszwecke",
+    "Rückerstattung von Beträgen an Endevica Bio gemäß Shared-Services-Vereinbarung"
+   ],
    "use_of_proceeds_ja": [
     "EBMC-710GO第1相臨床試験のトップライン結果までの資金充当",
     "運転資金および一般的な企業運営目的",
     "シェアードサービス契約に基づくEndevica Bioへの支払償還"
+   ],
+   "use_of_proceeds_ko": [
+    "EBMC-710GO 1상 임상시험 최종 결과 발표까지 자금 지원",
+    "운전자본 및 기타 일반 기업 목적",
+    "공유 서비스 계약에 따른 Endevica Bio 미지급금 상환"
    ],
    "v": 3
   },

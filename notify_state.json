@@ -1,6 +1,8 @@
 {
  "day_before": {},
- "lockup": {},
+ "lockup": {
+  "CAES": "2026-12-14"
+ },
  "ranges": {
   "TDHG": [
    "5-6",

@@ -1,1 +1,24 @@
-{}
+{
+ "batch_id": "msgbatch_017bDt1ZG9tnhiTcKy9gQ6cC",
+ "items": {
+  "s1-0001493152-26-056126": {
+   "accession": "0001493152-26-056126",
+   "hints": {
+    "currency": null,
+    "lockup_days": null,
+    "unit": "units"
+   },
+   "ipo_id": "KOEI"
+  },
+  "s1-0001683168-26-009399": {
+   "accession": "0001683168-26-009399",
+   "hints": {
+    "currency": null,
+    "lockup_days": null,
+    "unit": "units"
+   },
+   "ipo_id": "0002057930"
+  }
+ },
+ "submitted_at": "2026-12-11T05:28:26+00:00"
+}
