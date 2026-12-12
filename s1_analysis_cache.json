@@ -9802,10 +9802,20 @@
     "Public shareholders may not vote on initial business combination",
     "Sponsor controls board appointments and holds substantial interest"
    ],
+   "key_risks_de": [
+    "Blankoscheck-Gesellschaft ohne Geschäftshistorie und ohne Umsätze",
+    "Öffentliche Aktionäre können über den ersten Unternehmenszusammenschluss möglicherweise nicht abstimmen",
+    "Der Sponsor kontrolliert die Bestellung des Vorstands und hält eine erhebliche Beteiligung"
+   ],
    "key_risks_ja": [
     "運営実績も収益もないブランクチェック会社である",
     "公開株主が business combination に投票できない場合がある",
     "スポンサーが取締役任命を支配し大きな持分を保有する"
+   ],
+   "key_risks_ko": [
+    "운영 이력과 매출이 없는 블랭크 체크 회사",
+    "공개 주주는 최초 기업결합에 대해 투표하지 못할 수 있음",
+    "스폰서가 이사 선임을 통제하며 상당한 지분을 보유함"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -9817,7 +9827,9 @@
     "BTIG"
    ],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
+   "use_of_proceeds_ko": [],
    "v": 3
   },
   "empty": false,
