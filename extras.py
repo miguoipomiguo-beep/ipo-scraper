@@ -250,6 +250,46 @@ def lockup_notices(ipos, sent_state):
     return out
 
 
+def quiet_notices(ipos, sent_state, today=None):
+    """1.4 クワイエット期間の終了（アナリストの評価が出始める日）。前日（米国東部の日付）に 1 回だけ。
+    日付は Nasdaq の QuietPeriodExpirationDate（lockups.quiet_period_date）。
+    段階的なロックアップで同じ銘柄の行が複数あるので、ipo_id ごとに 1 通にまとめる。
+    受け取るのは subscriptions.quiet_period = 1 の端末だけ（1.3.1 以前のアプリの人には届かない）"""
+    today = today or datetime.now(ZoneInfo("America/New_York")).date()
+    tomorrow = (today + timedelta(days=1)).isoformat()
+    by_ticker = {}
+    for ipo in ipos:
+        if ipo.get("ticker") and ipo.get("id"):
+            by_ticker.setdefault(ipo["ticker"], ipo["id"])
+    sent = sent_state.get("quiet", {})
+    out, done = [], set()
+    for x in _last_lockups:
+        d = x.get("quiet_period_date")
+        if not d or d != tomorrow:
+            continue
+        ipo_id = x.get("ipo_id") or by_ticker.get(x["ticker"]) or x["ticker"]
+        if ipo_id in done or sent.get(ipo_id) == d:
+            continue
+        done.add(ipo_id)
+        sent[ipo_id] = d
+        t, name = x["ticker"], x.get("company_name") or x["ticker"]
+        out.append({
+            "ipo_id": ipo_id, "type": "quiet_period",
+            "title": f"{t} - Quiet period ends {d}",
+            "body": f"The quiet period for {name} ends on {d} (per Nasdaq). Underwriters' analysts may start publishing ratings.",
+            "title_ja": f"{t} - クワイエット期間の終了 {d}",
+            "body_ja": f"{name} のクワイエット期間が {d}（米国時間、Nasdaq の発表による）に終わります。引受証券会社のアナリストが評価を出し始める時期です。",
+            "title_ko": f"{t} - 조용한 기간 종료 {d}",
+            "body_ko": f"{name}의 조용한 기간(Quiet Period)이 {d}(미국 시간, Nasdaq 발표 기준)에 끝납니다. 주관사 애널리스트들이 평가를 내기 시작하는 시기입니다.",
+            "title_de": f"{t} - Quiet Period endet am {d}",
+            "body_de": f"Die Quiet Period von {name} endet am {d} (US-Zeit, laut Nasdaq). Analysten der Konsortialbanken können dann Einstufungen veröffentlichen.",
+        })
+    sent_state["quiet"] = {k: v for k, v in sent.items() if v >= today.isoformat()}
+    if out:
+        print(f"  quiet period notices: {len(out)}")
+    return out
+
+
 # ------------------------------------------------------------------ 3. translations
 
 def src_hash(ipo):

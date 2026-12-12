@@ -1,0 +1,252 @@
+[
+ {
+  "id": "openai",
+  "name": "OpenAI",
+  "aliases": [
+   "OpenAI Group",
+   "OpenAI Global"
+  ]
+ },
+ {
+  "id": "xai",
+  "name": "xAI",
+  "aliases": [
+   "X.AI",
+   "xAI Holdings"
+  ]
+ },
+ {
+  "id": "stripe",
+  "name": "Stripe",
+  "cik": "1691342",
+  "aliases": []
+ },
+ {
+  "id": "databricks",
+  "name": "Databricks",
+  "cik": "1587468",
+  "aliases": []
+ },
+ {
+  "id": "anduril",
+  "name": "Anduril Industries",
+  "aliases": [
+   "Anduril"
+  ]
+ },
+ {
+  "id": "revolut",
+  "name": "Revolut",
+  "aliases": [
+   "Revolut Group"
+  ]
+ },
+ {
+  "id": "canva",
+  "name": "Canva",
+  "cik": "1556314",
+  "aliases": []
+ },
+ {
+  "id": "plaid",
+  "name": "Plaid",
+  "aliases": []
+ },
+ {
+  "id": "ramp",
+  "name": "Ramp",
+  "cik": "1803782",
+  "aliases": [
+   "Ramp Business"
+  ]
+ },
+ {
+  "id": "rippling",
+  "name": "Rippling",
+  "aliases": [
+   "People Center"
+  ]
+ },
+ {
+  "id": "shein",
+  "name": "Shein",
+  "aliases": [
+   "Roadget Business"
+  ]
+ },
+ {
+  "id": "epic-games",
+  "name": "Epic Games",
+  "aliases": []
+ },
+ {
+  "id": "perplexity",
+  "name": "Perplexity AI",
+  "cik": "1972171",
+  "aliases": []
+ },
+ {
+  "id": "scale-ai",
+  "name": "Scale AI",
+  "aliases": []
+ },
+ {
+  "id": "brex",
+  "name": "Brex",
+  "aliases": []
+ },
+ {
+  "id": "kraken",
+  "name": "Kraken",
+  "aliases": [
+   "Payward"
+  ]
+ },
+ {
+  "id": "ripple",
+  "name": "Ripple Labs",
+  "cik": "1685012",
+  "aliases": []
+ },
+ {
+  "id": "discord",
+  "name": "Discord",
+  "cik": "1763840",
+  "aliases": []
+ },
+ {
+  "id": "notion",
+  "name": "Notion Labs",
+  "cik": "1781814",
+  "aliases": [
+   "Notion"
+  ]
+ },
+ {
+  "id": "grammarly",
+  "name": "Grammarly",
+  "aliases": [
+   "Superhuman Platform"
+  ]
+ },
+ {
+  "id": "flexport",
+  "name": "Flexport",
+  "cik": "1775070",
+  "aliases": []
+ },
+ {
+  "id": "fanatics",
+  "name": "Fanatics",
+  "cik": "1547955",
+  "aliases": []
+ },
+ {
+  "id": "deel",
+  "name": "Deel",
+  "cik": "1813695",
+  "aliases": []
+ },
+ {
+  "id": "gusto",
+  "name": "Gusto",
+  "cik": "1639415",
+  "aliases": []
+ },
+ {
+  "id": "checkout",
+  "name": "Checkout.com",
+  "aliases": []
+ },
+ {
+  "id": "chainalysis",
+  "name": "Chainalysis",
+  "cik": "1666923",
+  "aliases": []
+ },
+ {
+  "id": "consensys",
+  "name": "Consensys",
+  "aliases": []
+ },
+ {
+  "id": "lambda",
+  "name": "Lambda",
+  "aliases": [
+   "Lambda Labs"
+  ]
+ },
+ {
+  "id": "crusoe",
+  "name": "Crusoe Energy Systems",
+  "cik": "1770688",
+  "aliases": [
+   "Crusoe"
+  ]
+ },
+ {
+  "id": "glean",
+  "name": "Glean Technologies",
+  "aliases": [
+   "Glean"
+  ]
+ },
+ {
+  "id": "harvey",
+  "name": "Harvey AI",
+  "aliases": []
+ },
+ {
+  "id": "anysphere",
+  "name": "Anysphere (Cursor)",
+  "aliases": [
+   "Anysphere"
+  ]
+ },
+ {
+  "id": "mercor",
+  "name": "Mercor",
+  "aliases": []
+ },
+ {
+  "id": "sambanova",
+  "name": "SambaNova Systems",
+  "cik": "1733073",
+  "aliases": []
+ },
+ {
+  "id": "groq",
+  "name": "Groq",
+  "cik": "1686725",
+  "aliases": []
+ },
+ {
+  "id": "monzo",
+  "name": "Monzo",
+  "aliases": [
+   "Monzo Bank"
+  ]
+ },
+ {
+  "id": "cohere",
+  "name": "Cohere",
+  "cik": "1798355",
+  "aliases": []
+ },
+ {
+  "id": "ssi",
+  "name": "Safe Superintelligence",
+  "aliases": []
+ },
+ {
+  "id": "thinking-machines",
+  "name": "Thinking Machines Lab",
+  "aliases": []
+ },
+ {
+  "id": "vercel",
+  "name": "Vercel",
+  "cik": "1893137",
+  "aliases": []
+ }
+]

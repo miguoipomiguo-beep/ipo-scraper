@@ -742,6 +742,10 @@ async def detect_and_notify(ipos: list):
         changes += extras.lockup_notices(ipos, sent_state)      # ロックアップ解除の3日前（ウォッチリスト）
     except Exception as e:
         print(f"  ! lockup notices failed: {type(e).__name__}: {str(e)[:150]}")
+    try:
+        changes += extras.quiet_notices(ipos, sent_state)       # 1.4 クワイエット期間の終了の前日（ウォッチリスト）
+    except Exception as e:
+        print(f"  ! quiet notices failed: {type(e).__name__}: {str(e)[:150]}")
     _save_json(NOTIFY_STATE, sent_state)
 
     # 7. 新規IPO追加通知（全ユーザー向け、無料）
@@ -1700,6 +1704,19 @@ async def main():
                                   ANTHROPIC_KEY, WORKER_URL, ADMIN_TOKEN)
     except Exception as e:
         print(f"  S-1 analysis error: {type(e).__name__}: {str(e)[:200]}")
+
+    # 1.4 内部者の売り・上場前ウォッチ。どちらも最後に単独で動かし、失敗してもほかに影響させない
+    dry = os.environ.get("V14_DRY_RUN") == "1"
+    try:
+        import insiders
+        await insiders.run(httpx, enriched + lockup_extra, WORKER_URL, ADMIN_TOKEN, dry_run=dry)
+    except Exception as e:
+        print(f"  ! insiders failed: {type(e).__name__}: {str(e)[:200]}")
+    try:
+        import insiders, preipo
+        await preipo.run(httpx, enriched, WORKER_URL, ADMIN_TOKEN, insiders.send_changes, dry_run=dry)
+    except Exception as e:
+        print(f"  ! pre-IPO watch failed: {type(e).__name__}: {str(e)[:200]}")
     print(f"\nDone: {len(merged)} IPOs")
 
 if __name__ == "__main__":

@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/ownership" xmlns:ns2="http://www.sec.gov/edgar/common">
+    <headerData>
+        <submissionType>144</submissionType>
+        <filerInfo>
+            <filer>
+                <filerCredentials>
+                    <cik>0002058038</cik>
+                    <ccc>XXXXXXXX</ccc>
+                </filerCredentials>
+            </filer>
+            <liveTestFlag>LIVE</liveTestFlag>
+
+
+
+        </filerInfo>
+    </headerData>
+    <formData>
+        <issuerInfo>
+            <issuerCik>0001769628</issuerCik>
+            <issuerName>COREWEAVE, INC.</issuerName>
+            <secFileNumber>001-42563</secFileNumber>
+            <issuerAddress>
+                <ns2:street1>290 W. MT. PLEASANT AVENUE, SUITE 4100</ns2:street1>
+                <ns2:city>LIVINGSTON</ns2:city>
+                <ns2:stateOrCountry>NJ</ns2:stateOrCountry>
+                <ns2:zipCode>07039</ns2:zipCode>
+            </issuerAddress>
+            <issuerContactPhone>(973) 270-9737</issuerContactPhone>
+            <nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>NITIN AGRAWAL</nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>
+            <relationshipsToIssuer>
+                <relationshipToIssuer>Officer</relationshipToIssuer>
+            </relationshipsToIssuer>
+        </issuerInfo>
+        <securitiesInformation>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <brokerOrMarketmakerDetails>
+                <name>Morgan Stanley Smith Barney LLC Executive Financial Services</name>
+                <address>
+                    <ns2:street1>1 New York Plaza</ns2:street1>
+                    <ns2:street2>8th Floor</ns2:street2>
+                    <ns2:city>New York</ns2:city>
+                    <ns2:stateOrCountry>NY</ns2:stateOrCountry>
+                    <ns2:zipCode>10004</ns2:zipCode>
+                </address>
+            </brokerOrMarketmakerDetails>
+            <noOfUnitsSold>64857</noOfUnitsSold>
+            <aggregateMarketValue>2741274.76</aggregateMarketValue>
+            <noOfUnitsOutstanding>465847732</noOfUnitsOutstanding>
+            <approxSaleDate>12/11/2026</approxSaleDate>
+            <securitiesExchangeName>NASDAQ</securitiesExchangeName>
+        </securitiesInformation>
+        <securitiesToBeSold>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <acquiredDate>12/11/2026</acquiredDate>
+            <natureOfAcquisitionTransaction>Restricted Stock</natureOfAcquisitionTransaction>
+            <nameOfPersonfromWhomAcquired>Issuer</nameOfPersonfromWhomAcquired>
+            <isGiftTransaction>N</isGiftTransaction>
+            <amountOfSecuritiesAcquired>64857</amountOfSecuritiesAcquired>
+            <paymentDate>12/11/2026</paymentDate>
+            <natureOfPayment>Not Applicable</natureOfPayment>
+        </securitiesToBeSold>
+        <nothingToReportFlagOnSecuritiesSoldInPast3Months>N</nothingToReportFlagOnSecuritiesSoldInPast3Months>
+        <securitiesSoldInPast3Months>
+            <sellerDetails>
+                <name>10b5-1 Sales for NITIN AGRAWAL</name>
+                <address>
+                    <ns2:street1>290 W Mt. Pleasant Ave</ns2:street1>
+                    <ns2:street2>Suite 4100</ns2:street2>
+                    <ns2:city>Livingston</ns2:city>
+                    <ns2:stateOrCountry>NJ</ns2:stateOrCountry>
+                    <ns2:zipCode>07039</ns2:zipCode>
+                </address>
+            </sellerDetails>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <saleDate>12/01/2026</saleDate>
+            <amountOfSecuritiesSold>5221</amountOfSecuritiesSold>
+            <grossProceeds>267679.10</grossProceeds>
+        </securitiesSoldInPast3Months>
+        <securitiesSoldInPast3Months>
+            <sellerDetails>
+                <name>NITIN AGRAWAL</name>
+                <address>
+                    <ns2:street1>290 W Mt. Pleasant Ave</ns2:street1>
+                    <ns2:street2>Suite 4100</ns2:street2>
+                    <ns2:city>Livingston</ns2:city>
+                    <ns2:stateOrCountry>NJ</ns2:stateOrCountry>
+                    <ns2:zipCode>07039</ns2:zipCode>
+                </address>
+            </sellerDetails>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <saleDate>11/20/2026</saleDate>
+            <amountOfSecuritiesSold>10550</amountOfSecuritiesSold>
+            <grossProceeds>446090.12</grossProceeds>
+        </securitiesSoldInPast3Months>
+        <securitiesSoldInPast3Months>
+            <sellerDetails>
+                <name>10b5-1 Sales for NITIN AGRAWAL</name>
+                <address>
+                    <ns2:street1>290 W Mt. Pleasant Ave</ns2:street1>
+                    <ns2:street2>Suite 4100</ns2:street2>
+                    <ns2:city>Livingston</ns2:city>
+                    <ns2:stateOrCountry>NJ</ns2:stateOrCountry>
+                    <ns2:zipCode>07039</ns2:zipCode>
+                </address>
+            </sellerDetails>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <saleDate>10/12/2026</saleDate>
+            <amountOfSecuritiesSold>22579</amountOfSecuritiesSold>
+            <grossProceeds>1809260.13</grossProceeds>
+        </securitiesSoldInPast3Months>
+        <securitiesSoldInPast3Months>
+            <sellerDetails>
+                <name>10b5-1 Sales for NITIN AGRAWAL</name>
+                <address>
+                    <ns2:street1>290 W Mt. Pleasant Ave</ns2:street1>
+                    <ns2:street2>Suite 4100</ns2:street2>
+                    <ns2:city>Livingston</ns2:city>
+                    <ns2:stateOrCountry>NJ</ns2:stateOrCountry>
+                    <ns2:zipCode>07039</ns2:zipCode>
+                </address>
+            </sellerDetails>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <saleDate>10/06/2026</saleDate>
+            <amountOfSecuritiesSold>3</amountOfSecuritiesSold>
+            <grossProceeds>265.80</grossProceeds>
+        </securitiesSoldInPast3Months>
+        <securitiesSoldInPast3Months>
+            <sellerDetails>
+                <name>NITIN AGRAWAL</name>
+                <address>
+                    <ns2:street1>290 W Mt. Pleasant Ave</ns2:street1>
+                    <ns2:street2>Suite 4100</ns2:street2>
+                    <ns2:city>Livingston</ns2:city>
+                    <ns2:stateOrCountry>NJ</ns2:stateOrCountry>
+                    <ns2:zipCode>07039</ns2:zipCode>
+                </address>
+            </sellerDetails>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <saleDate>09/30/2026</saleDate>
+            <amountOfSecuritiesSold>5</amountOfSecuritiesSold>
+            <grossProceeds>438.43</grossProceeds>
+        </securitiesSoldInPast3Months>
+        <securitiesSoldInPast3Months>
+            <sellerDetails>
+                <name>10b5-1 Sales for NITIN AGRAWAL</name>
+                <address>
+                    <ns2:street1>290 W Mt. Pleasant Ave</ns2:street1>
+                    <ns2:street2>Suite 4100</ns2:street2>
+                    <ns2:city>Livingston</ns2:city>
+                    <ns2:stateOrCountry>NJ</ns2:stateOrCountry>
+                    <ns2:zipCode>07039</ns2:zipCode>
+                </address>
+            </sellerDetails>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <saleDate>09/22/2026</saleDate>
+            <amountOfSecuritiesSold>55764</amountOfSecuritiesSold>
+            <grossProceeds>4841826.40</grossProceeds>
+        </securitiesSoldInPast3Months>
+        <securitiesSoldInPast3Months>
+            <sellerDetails>
+                <name>NITIN AGRAWAL</name>
+                <address>
+                    <ns2:street1>290 W Mt. Pleasant Ave</ns2:street1>
+                    <ns2:street2>Suite 4100</ns2:street2>
+                    <ns2:city>Livingston</ns2:city>
+                    <ns2:stateOrCountry>NJ</ns2:stateOrCountry>
+                    <ns2:zipCode>07039</ns2:zipCode>
+                </address>
+            </sellerDetails>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <saleDate>09/14/2026</saleDate>
+            <amountOfSecuritiesSold>66576</amountOfSecuritiesSold>
+            <grossProceeds>5572284.38</grossProceeds>
+        </securitiesSoldInPast3Months>
+        <remarks>The Shares covered by this Form 144 are being sold automatically pursuant to a mandatory, non-discretionary, sell-to-cover arrangement adopted by the Issuer for the purpose of satisfying tax withholding obligations incurred upon the vesting and settlement of equity awards</remarks>
+        <noticeSignature>
+            <noticeDate>12/11/2026</noticeDate>
+            <planAdoptionDates/>
+            <signature>/s/ Nitin Agrawal</signature>
+        </noticeSignature>
+    </formData>
+</edgarSubmission>
