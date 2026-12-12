@@ -11588,10 +11588,20 @@
     "Limited ability to raise future capital when needed for growth",
     "Risk of passive foreign investment company status with adverse U.S. tax consequences"
    ],
+   "key_risks_de": [
+    "Holdinggesellschaft, die für ihren Cashflow von operativen Tochtergesellschaften abhängt",
+    "Eingeschränkte Möglichkeit, künftig bei Bedarf für Wachstum Kapital aufzunehmen",
+    "Risiko eines passiven Auslandsinvestmentunternehmens (PFIC) mit nachteiligen US-steuerlichen Folgen"
+   ],
    "key_risks_ja": [
     "キャッシュフローを子会社に依存する持株会社である",
     "将来必要な際に資本を調達できない可能性",
     "PFICに該当し米国税務上不利な影響を受けるリスク"
+   ],
+   "key_risks_ko": [
+    "영업 자회사의 현금흐름에 의존하는 지주회사",
+    "성장에 필요한 시점에 추가 자본을 조달하는 능력의 제한",
+    "수동적 외국투자회사(PFIC) 지위에 따른 미국 세금상 불리한 결과 위험"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -11607,10 +11617,20 @@
     "Capital expenditures",
     "Working capital and general corporate purposes"
    ],
+   "use_of_proceeds_de": [
+    "Strategische Expansionsinitiativen, einschließlich möglicher Übernahmen in Japan und auf internationalen Märkten",
+    "Investitionsausgaben",
+    "Betriebskapital und allgemeine Unternehmenszwecke"
+   ],
    "use_of_proceeds_ja": [
     "国内外の補完的事業の買収を含む戦略的拡大",
     "設備投資",
     "運転資金および一般企業目的"
+   ],
+   "use_of_proceeds_ko": [
+    "일본 및 해외 시장의 잠재적 인수를 포함한 전략적 확장 계획",
+    "설비투자(CAPEX)",
+    "운전자본 및 일반 기업 목적"
    ],
    "v": 3
   },
@@ -12669,10 +12689,20 @@
     "Self-underwritten, best efforts, no minimum offering with fixed $1.00 price",
     "Operations conducted entirely in China through a single operating subsidiary"
    ],
+   "key_risks_de": [
+    "Emissionserlöse müssen vor der Verwendung nach China überwiesen werden, mit ungewissen behördlichen Genehmigungen",
+    "Selbstemission auf Best-Efforts-Basis, ohne Mindestemissionsvolumen, zum festen Preis von 1,00 USD",
+    "Geschäftstätigkeit ausschließlich in China über eine einzige operative Tochtergesellschaft"
+   ],
    "key_risks_ja": [
     "中国への送金に政府の承認・登録が必要で時期が不確実",
     "自己引受・最良努力型で最低募集数量なし",
     "全事業を中国の単一子会社で運営"
+   ],
+   "key_risks_ko": [
+    "공모 수익금은 사용 전 중국으로 송금해야 하며 정부 승인 불확실",
+    "자체 인수, 최선노력 방식, 최소 공모 한도 없음, 고정가 1.00달러",
+    "단일 영업 자회사를 통해 중국에서만 운영"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -12686,10 +12716,20 @@
     "Product research and development",
     "Talent acquisition and working capital"
    ],
+   "use_of_proceeds_de": [
+    "Marktausbau und Vertrieb",
+    "Produktforschung und -entwicklung",
+    "Personalgewinnung und Betriebskapital"
+   ],
    "use_of_proceeds_ja": [
     "市場拡大と販売",
     "製品研究開発",
     "人材採用と運転資金"
+   ],
+   "use_of_proceeds_ko": [
+    "시장 확장 및 영업",
+    "제품 연구개발",
+    "인재 확보 및 운전자본"
    ],
    "v": 3
   },

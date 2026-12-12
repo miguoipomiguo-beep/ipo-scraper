@@ -1,1 +1,15 @@
-{}
+{
+ "batch_id": "msgbatch_012QNTxqc21kxBzwYXRuo23U",
+ "items": {
+  "s1-0001213900-26-128951": {
+   "accession": "0001213900-26-128951",
+   "hints": {
+    "currency": null,
+    "lockup_days": null,
+    "unit": "units"
+   },
+   "ipo_id": "LARS"
+  }
+ },
+ "submitted_at": "2026-12-12T03:25:40+00:00"
+}

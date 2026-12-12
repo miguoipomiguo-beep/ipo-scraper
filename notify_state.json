@@ -3,6 +3,7 @@
  "lockup": {
   "CAES": "2026-12-14"
  },
+ "quiet": {},
  "ranges": {
   "TDHG": [
    "5-6",
