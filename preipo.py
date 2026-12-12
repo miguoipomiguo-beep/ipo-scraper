@@ -45,13 +45,13 @@ def notice(ipo):
     t = ipo.get("ticker") or name[:20]
     return {
         "title": f"{t} - Filed for IPO",
-        "body": f"{name}, on your Pre-IPO Watch, has publicly filed for an IPO with the SEC.",
+        "body": f"{name}, on your Pre-Filing Watch, has publicly filed for an IPO with the SEC.",
         "title_ja": f"{t} - IPO を申請",
-        "body_ja": f"上場前ウォッチの {name} が、SEC に IPO の申請書を公開しました。",
+        "body_ja": f"申請前ウォッチの {name} が、SEC に IPO の申請書を公開しました。",
         "title_ko": f"{t} - IPO 신청",
-        "body_ko": f"상장 전 관심 목록의 {name}이(가) SEC에 IPO 신청서를 공개했습니다.",
+        "body_ko": f"신청 전 관심 목록의 {name}이(가) SEC에 IPO 신청서를 공개했습니다.",
         "title_de": f"{t} - Börsengang beantragt",
-        "body_de": f"{name} von Ihrer Pre-IPO-Watchlist hat den Börsengang bei der SEC öffentlich beantragt.",
+        "body_de": f"{name} von Ihrer Watchlist vor dem Antrag hat den Börsengang bei der SEC öffentlich beantragt.",
     }
 
 
