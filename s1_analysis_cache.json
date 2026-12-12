@@ -9789,6 +9789,43 @@
    "BENE"
   ]
  },
+ "0001213900-26-128951": {
+  "analyzed_at": "2026-12-12T05:16:06+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": "September 30, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Blank check company with no operating history and no revenues",
+    "Public shareholders may not vote on initial business combination",
+    "Sponsor controls board appointments and holds substantial interest"
+   ],
+   "key_risks_ja": [
+    "運営実績も収益もないブランクチェック会社である",
+    "公開株主が business combination に投票できない場合がある",
+    "スポンサーが取締役任命を支配し大きな持分を保有する"
+   ],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 151500000,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "BTIG"
+   ],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "LARS",
+  "pushed_to": [
+   "LARS"
+  ]
+ },
  "0001477932-26-005904": {
   "analyzed_at": "2026-11-11T16:30:35+00:00",
   "data": {
