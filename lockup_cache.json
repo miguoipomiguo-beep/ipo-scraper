@@ -574,7 +574,7 @@
   "ticker": "AIAI"
  },
  "1367272-118447": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-13",
   "company_name": "Standard Nuclear, Inc.",
   "deal_id": "1367272-118447",
   "exchange": "NYSE",
@@ -614,20 +614,6 @@
   "shares_offered": 2850000.0,
   "shares_outstanding": 2850000.0,
   "ticker": "MWC"
- },
- "1371205-117288": {
-  "checked": "2026-11-28",
-  "company_name": "Madison Air Solutions Corp",
-  "deal_id": "1371205-117288",
-  "exchange": "NYSE",
-  "lockup_date": "2026-10-13",
-  "lockup_days": 180.0,
-  "offer_price": 27.0,
-  "priced_date": "2026-04-16",
-  "quiet_period_date": "2026-05-26",
-  "shares_offered": 82692308.0,
-  "shares_outstanding": 164484267.0,
-  "ticker": "MAIR"
  },
  "1371606-117318": {
   "checked": "2026-11-28",
@@ -698,20 +684,6 @@
   "shares_offered": 7500000.0,
   "shares_outstanding": 9098529.0,
   "ticker": "RACC"
- },
- "1376993-117445": {
-  "checked": "2026-11-28",
-  "company_name": "Arxis, Inc.",
-  "deal_id": "1376993-117445",
-  "exchange": "NASDAQ Global Select",
-  "lockup_date": "2026-10-13",
-  "lockup_days": 180.0,
-  "offer_price": 28.0,
-  "priced_date": "2026-04-16",
-  "quiet_period_date": "2026-05-26",
-  "shares_offered": 40500000.0,
-  "shares_outstanding": 63653980.0,
-  "ticker": "ARXS"
  },
  "1377954-117487": {
   "checked": "2026-11-28",
@@ -1078,7 +1050,7 @@
   "ticker": "GYGY"
  },
  "1390595-118406": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-13",
   "company_name": "Csquare, Inc.",
   "deal_id": "1390595-118406",
   "exchange": "NYSE",
