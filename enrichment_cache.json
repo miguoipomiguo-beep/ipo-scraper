@@ -5537,7 +5537,10 @@
     "description_de": "Amaero Inc. hat einen Börsengang angestrebt und positioniert sich für Anleger am öffentlichen Kapitalmarkt. Konkrete Geschäftsdetails konnten anhand der vorliegenden Informationen nicht verifiziert werden, daher beschränkt sich die Beschreibung auf diese allgemeine Einordnung.",
     "products_services_de": "Nicht verifiziert",
     "ko_src": "eba103adf6cc",
-    "de_src": "eba103adf6cc"
+    "de_src": "eba103adf6cc",
+    "proposed_price_low": 7.06,
+    "proposed_price_high": 7.06,
+    "ads_checked": true
   },
   "IAM": {
     "description": "Iambic Therapeutics is a San Diego-based clinical-stage biotechnology company developing small-molecule therapies for cancer and other serious diseases, using AI-driven drug discovery and generative chemistry platforms. The company focuses on accelerating the design and development of novel oncology candidates that aim to address unmet medical needs.",
@@ -5551,7 +5554,10 @@
     "description_de": "Iambic Therapeutics ist ein klinisch frühes Biotechnologieunternehmen mit Sitz in San Diego, das niedermolekulare Therapien für Krebs und andere schwere Erkrankungen entwickelt. Dabei setzt es auf KI-gestützte Wirkstoffforschung und generative Chemieplattformen. Schwerpunkt ist die beschleunigte Entwicklung neuartiger onkologischer Kandidaten, die bislang ungedeckte medizinische Bedürfnisse adressieren sollen.",
     "products_services_de": "Proprietäre KI-gestützte Wirkstoffforschungsplattform (u. a. die Technologien Enchant und Chemistry42) sowie klinisch frühe niedermolekulare Wirkstoffkandidaten für onkologische Indikationen",
     "ko_src": "1170484b1d01",
-    "de_src": "1170484b1d01"
+    "de_src": "1170484b1d01",
+    "proposed_price_low": 15.0,
+    "proposed_price_high": 17.0,
+    "ads_checked": true
   },
   "FLSC": {
     "description": "Frazier Life Sciences Acquisition Corp. II is a blank check company, also known as a special purpose acquisition company (SPAC), formed to effect a merger or similar business combination with an operating company in the life sciences sector. It raised capital through an initial public offering with the goal of identifying and acquiring a privately held biotechnology, pharmaceutical, or healthcare target.",
@@ -5565,7 +5571,8 @@
     "description_de": "Frazier Life Sciences Acquisition Corp. II ist eine Blankoscheck-Gesellschaft (Special Purpose Acquisition Company, SPAC), die gegründet wurde, um einen Zusammenschluss oder eine vergleichbare Unternehmenskombination mit einem operativen Unternehmen im Bereich Life Sciences durchzuführen. Sie hat über einen Börsengang Kapital aufgenommen, mit dem Ziel, ein privates Biotechnologie-, Pharma- oder Gesundheitsunternehmen als Zielgesellschaft zu identifizieren und zu erwerben.",
     "products_services_de": "Als SPAC bietet das Unternehmen keine eigenen Produkte oder Dienstleistungen an; sein Zweck ist der Abschluss einer Unternehmenskombination mit einer Zielgesellschaft im Life-Sciences-Bereich.",
     "ko_src": "5238dc363098",
-    "de_src": "5238dc363098"
+    "de_src": "5238dc363098",
+    "ads_checked": true
   },
   "PAXGU": {
     "description": "Pine Tree Acquisition Corp. is a blank check company incorporated as a Cayman Islands exempted company, formed to effect a merger, share exchange, asset acquisition, or similar business combination with one or more businesses or entities. This excerpt describes an initial public offering of 10,000,000 units at $10.00 each, with each unit consisting of one Class A ordinary share and one right to receive three-fourths of a Class A ordinary share.",
@@ -5574,7 +5581,10 @@
     "description_ko": "Pine Tree Acquisition Corp.는 케이맨 제도 법에 따라 설립된 blank check 회사로, 하나 이상의 사업체 또는 법인과 합병, 주식 교환, 자산 인수 또는 유사한 사업 결합을 추진하기 위해 설립되었다. 이 발췌문은 단위당 10.00달러에 10,000,000 단위를 공모하는 기업공개를 설명하며, 각 단위는 Class A 보통주 1주와 Class A 보통주 0.75주를 받을 권리로 구성된다.",
     "description_de": "Pine Tree Acquisition Corp. ist eine Blankoscheck-Gesellschaft, die als Exempted Company nach dem Recht der Cayman Islands gegründet wurde, um einen Zusammenschluss, Anteilstausch, Vermögenserwerb oder eine vergleichbare Unternehmenskombination mit einem oder mehreren Unternehmen durchzuführen. Der Auszug beschreibt ein Börsenangebot von 10.000.000 Units zu je 10,00 US-Dollar; jede Unit besteht aus einer Class-A-Stammaktie (Ordinary Share) und einem Recht auf den Erhalt von drei Vierteln einer Class-A-Stammaktie.",
     "ko_src": "f4e6457ba4ea",
-    "de_src": "f4e6457ba4ea"
+    "de_src": "f4e6457ba4ea",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "ads_checked": true
   },
   "CHWM": {
     "description": "Chilwa Minerals Ltd. is a mineral exploration and development company focused on the Chilwa Alkaline Complex in Malawi, which hosts significant deposits of rare earth elements and industrial minerals. The company is preparing for an initial public offering to raise capital for advancing its projects toward commercial production.",
@@ -5588,7 +5598,8 @@
     "description_de": "Chilwa Minerals Ltd. ist ein Unternehmen für Mineralexploration und -entwicklung mit Schwerpunkt auf dem Chilwa Alkaline Complex in Malawi, der bedeutende Lagerstätten Seltener Erden und Industriemineralien beherbergt. Das Unternehmen bereitet einen Börsengang vor, um Kapital für die Weiterentwicklung seiner Projekte bis zur kommerziellen Produktion einzuwerben.",
     "products_services_de": "Konzentrate Seltener Erden und Industriemineralien aus Explorations- und Entwicklungstätigkeiten im Bergbau",
     "ko_src": "e701a49f6c62",
-    "de_src": "e701a49f6c62"
+    "de_src": "e701a49f6c62",
+    "ads_checked": true
   },
   "PORTU": {
     "description": "Southport Acquisition Corp. II is a blank check company, also known as a special purpose acquisition company (SPAC), formed to effect a merger, share exchange, asset acquisition, or similar business combination with one or more operating businesses. It has no commercial operations of its own and intends to identify and combine with a target company, typically through a public listing process following its initial public offering.",
@@ -5602,7 +5613,10 @@
     "description_de": "Southport Acquisition Corp. II ist eine Blankoscheck-Gesellschaft (Special Purpose Acquisition Company, SPAC), die gegründet wurde, um einen Zusammenschluss, Anteilstausch, Vermögenserwerb oder eine vergleichbare Unternehmenskombination mit einem oder mehreren operativen Unternehmen durchzuführen. Sie hat keine eigene operative Geschäftstätigkeit und beabsichtigt, nach dem Börsengang ein Zielunternehmen zu identifizieren und sich mit ihm zusammenzuschließen, typischerweise über einen anschließenden Börsenzugang.",
     "products_services_de": "Als Blankoscheck-Gesellschaft bietet Southport Acquisition Corp. II keine Produkte oder Dienstleistungen an. Ihre einzige Tätigkeit besteht darin, Kapital über einen Börsengang einzuwerben und ein geeignetes Zielunternehmen für einen künftigen Zusammenschluss zu suchen.",
     "ko_src": "f0ada4f972ca",
-    "de_src": "f0ada4f972ca"
+    "de_src": "f0ada4f972ca",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "ads_checked": true
   },
   "NARA": {
     "description": "Narragansett Bancorp, Inc. is a bank holding company headquartered in Rhode Island, operating through its subsidiary bank serving individuals, families, and small businesses in its local communities. The company was formed in connection with a mutual-to-stock conversion and offers traditional deposit and lending services focused on community banking.",
@@ -6339,7 +6353,7 @@
     "products_services_de": "Bispezifische Antikörper-Wirkstoffkandidaten (z. B. BBT001, BBT002, BBT003, BBT004) für die hochkonzentrierte subkutane Verabreichung; keiner davon wird als kommerziell zugelassenes Produkt beschrieben.",
     "ko_src": "dcc0aae867cc",
     "de_src": "dcc0aae867cc",
-    "proposed_price_low": 15.0,
+    "proposed_price_low": 17.0,
     "proposed_price_high": 17.0,
     "ads_checked": true
   },
@@ -6387,7 +6401,11 @@
     "description_de": "Davion Healthcare Plc ist eine irische Public Limited Company, die nicht-invasive Heimtests zur frühzeitigen Erkennung möglicher Gesundheitsauffälligkeiten, einschließlich Krebserkrankungen, entwickelt und vermarktet. Die Produkte BreastCheck, FootFlow, Testic und ThermaDerm nutzen Thermografie mit Flüssigkristallfolie und KI-Auswertung von Smartphone-Aufnahmen, um Bereiche zu kennzeichnen, die einer weiteren klinischen Abklärung bedürfen. Die Tests sind nicht diagnostisch.",
     "products_services_de": "Vier nicht-invasive Heimtest-Kits: BreastCheck (Temperaturauffälligkeiten im Brustgewebe), FootFlow (Überwachung der Durchblutung von Füßen und Händen bei Diabetikern), Testic (Temperaturauffälligkeiten im Hodengewebe) und ThermaDerm (Überwachung der Hauttemperatur an verschiedenen Körperstellen).",
     "ko_src": "e8d272be30cd",
-    "de_src": "e8d272be30cd"
+    "de_src": "e8d272be30cd",
+    "ads_checked": true,
+    "shares_outstanding": 25000000,
+    "proposed_price_low": 12.0,
+    "proposed_price_high": 12.0
   },
   "CTY": {
     "description": "City Therapeutics, Inc. is a clinical-stage biotechnology company developing next-generation RNA interference (RNAi) therapeutics that silence disease-relevant proteins, with a pipeline focused on thromboembolic diseases, Stargardt disease type 1, and anemia of chronic disease. The company uses its proprietary City Platform to discover and advance its product candidates, with its lead candidate CITY-FXI in early clinical development.",
@@ -6401,7 +6419,8 @@
     "description_de": "City Therapeutics, Inc. ist ein klinisch frühes Biotechnologieunternehmen, das RNA-Interferenz-(RNAi-)Therapeutika der nächsten Generation entwickelt, die krankheitsrelevante Proteine stummschalten. Die Pipeline umfasst thromboembolische Erkrankungen, Stargardt-Krankheit Typ 1 und die Anämie chronischer Erkrankungen. Das Unternehmen setzt seine proprietäre City-Plattform zur Entdeckung und Weiterentwicklung seiner Kandidaten ein; der Leitkandidat CITY-FXI befindet sich in der frühen klinischen Entwicklung.",
     "products_services_de": "Prüfpräparate auf RNAi-Basis (Wirkstoffkandidaten; keine zugelassenen Produkte im Vertrieb), darunter der Leitkandidat CITY-FXI, entwickelt über die City-Plattform",
     "ko_src": "dd431fe4d2f6",
-    "de_src": "dd431fe4d2f6"
+    "de_src": "dd431fe4d2f6",
+    "ads_checked": true
   },
   "RTSN": {
     "description": "Retension Pharmaceuticals, Inc. is a company planning an initial public offering, as evidenced by its Form S-1 registration statement amendment filed solely to revise the filing fee exhibit. The excerpt does not describe the company's business, products, or operations.",
@@ -6410,7 +6429,8 @@
     "description_ko": "Retension Pharmaceuticals, Inc.는 기업공개를 준비 중인 회사이다. 이는 수수료 관련 증빙 서류만 수정하기 위해 제출된 Form S-1 등록신고서 수정본으로 확인된다. 발췌문에는 회사의 사업, 제품, 운영에 대한 내용이 없다.",
     "description_de": "Retension Pharmaceuticals, Inc. plant einen Börsengang, wie eine Änderung der Registrierungserklärung (Formular S-1) zeigt, die ausschließlich zur Anpassung der Anlage zur Gebührenzahlung eingereicht wurde. Der Auszug beschreibt weder das Geschäftsmodell, die Produkte noch die Geschäftstätigkeit des Unternehmens.",
     "ko_src": "f49b8f24cd23",
-    "de_src": "f49b8f24cd23"
+    "de_src": "f49b8f24cd23",
+    "ads_checked": true
   },
   "TRXB": {
     "description": "TRexBio is a clinical-stage biopharmaceutical company focused on tissue regulatory T cell (Treg) biology to discover and develop immunoregulatory medicines that restore immune balance and promote tissue repair in autoimmune and inflammatory diseases. Its lead candidates, TRB-061 (a TNFR2 agonist in a Phase 1a/b trial for atopic dermatitis) and TRB-071 (a CD30 agonist in IND-enabling studies for inflammatory bowel disease), are supported by its proprietary Deep Biology drug discovery platform.",
@@ -6424,7 +6444,10 @@
     "description_de": "TRexBio ist ein klinisch fortgeschrittenes Biopharmaunternehmen, das sich auf die Biologie gewebespezifischer regulatorischer T-Zellen (Tregs) konzentriert, um immunregulatorische Arzneimittel zu entdecken und zu entwickeln, die das immunologische Gleichgewicht wiederherstellen und die Geweberegeneration bei Autoimmun- und entzündlichen Erkrankungen fördern. Seine Leitkandidaten TRB-061 (ein TNFR2-Agonist, der in einer Phase-1a/b-Studie bei atopischer Dermatitis getestet wird) und TRB-071 (ein CD30-Agonist in präklinischen Studien vor dem IND-Antrag bei chronisch-entzündlichen Darmerkrankungen) werden von der firmeneigenen Deep-Biology-Wirkstoffforschungsplattform unterstützt.",
     "products_services_de": "Prüfpräparate mit immunregulatorischer Wirkung: TRB-061 (TNFR2-Agonist) und TRB-071 (CD30/TNFRSF8-Agonist) sowie präklinische Programme mit Fokus auf Tregs; im Auszug werden keine kommerziellen Produkte oder Dienstleistungen beschrieben.",
     "ko_src": "4bf4a2256205",
-    "de_src": "4bf4a2256205"
+    "de_src": "4bf4a2256205",
+    "proposed_price_low": 14.0,
+    "proposed_price_high": 16.0,
+    "ads_checked": true
   },
   "0002030771": {
     "description": "QMSK Technology Co., Ltd is a Cayman Islands holding company that, through its PRC operating entities, provides business solutions to insurance industry enterprise customers, mainly auto insurance third-party service providers and insurers in China. It specializes in auto insurance aftermarket services, including insurance risk assessment and value-added services such as vehicle safety inspection and maintenance, supported by its proprietary Qingmin Service Platform (QMSP).",
