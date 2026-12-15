@@ -1,1 +1,33 @@
-{}
+{
+ "batch_id": "msgbatch_01NbmqizcUhnMRrkvgSxzLC8",
+ "items": {
+  "s1-0001104659-26-136906": {
+   "accession": "0001104659-26-136906",
+   "hints": {
+    "currency": null,
+    "lockup_days": null,
+    "unit": "units"
+   },
+   "ipo_id": "FFM"
+  },
+  "s1-0001213900-26-129209": {
+   "accession": "0001213900-26-129209",
+   "hints": {
+    "currency": null,
+    "lockup_days": null,
+    "unit": "units"
+   },
+   "ipo_id": "0002144445"
+  },
+  "s1-0001477932-26-007542": {
+   "accession": "0001477932-26-007542",
+   "hints": {
+    "currency": null,
+    "lockup_days": 180,
+    "unit": "units"
+   },
+   "ipo_id": "0002108275"
+  }
+ },
+ "submitted_at": "2026-12-15T09:41:40+00:00"
+}

@@ -7001,5 +7001,48 @@
     "products_services_de": "Unbemannte Verkaufsautomaten (Kühlschränke, Gefriergeräte, Verkaufsautomaten auf Helix-Basis), die hauptsächlich an gewerbliche Kunden verkauft werden, sowie die damit verbundenen physischen Installationsdienstleistungen.",
     "ko_src": "18e05e849c12",
     "de_src": "18e05e849c12"
+  },
+  "KACQU": {
+    "description": "Kartoon Studios Acquisition Corp. is a special purpose acquisition company formed to pursue a business combination with an operating company in the media and entertainment sector. The vehicle raises capital through an initial public offering with the goal of acquiring or merging with a target business that can benefit from public market access.",
+    "products_services": "As a blank check company, Kartoon Studios Acquisition Corp. does not offer products or services of its own; its purpose is to identify and complete a business combination with a privately held target company.",
+    "industry": "Financial Services – Special Purpose Acquisition Company (SPAC), with a focus on media and entertainment targets",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Kartoon Studios Acquisition Corp.は、メディア・エンターテインメント分野の事業会社との企業結合を目的として設立された特別目的買収会社。新規株式公開（IPO）で資金を調達し、公開市場へのアクセスから恩恵を受ける対象事業の買収または合併を目指す。",
+    "products_services_ja": "ブランクチェック（白紙会社）であるため、自社の製品・サービスは持たない。非公開の対象企業との企業結合を特定し、完了させることが目的。",
+    "ja_src": "a4c75fadb581",
+    "ads_checked": true,
+    "description_ko": "Kartoon Studios Acquisition Corp.는 미디어 및 엔터테인먼트 분야의 운영 기업과 사업결합을 추진하기 위해 설립된 기업인수목적회사(SPAC)이다. 기업공개(IPO)를 통해 자본을 조달하며, 공개시장 접근의 혜택을 누릴 수 있는 대상 기업을 인수하거나 합병하는 것을 목표로 한다.",
+    "products_services_ko": "블랭크체크 회사로서 자체 제품이나 서비스는 제공하지 않으며, 비상장 대상 기업과의 사업결합을 추진하고 완료하는 것이 목적이다.",
+    "description_de": "Kartoon Studios Acquisition Corp. ist eine Zweckgesellschaft (SPAC), die gegründet wurde, um einen Unternehmenszusammenschluss mit einem operativen Unternehmen aus dem Medien- und Unterhaltungssektor anzustreben. Die Gesellschaft sammelt Kapital über einen Börsengang, mit dem Ziel, ein Zielunternehmen zu übernehmen oder mit ihm zu fusionieren, das vom Zugang zum öffentlichen Kapitalmarkt profitieren kann.",
+    "products_services_de": "Als Blankoscheck-Gesellschaft bietet Kartoon Studios Acquisition Corp. keine eigenen Produkte oder Dienstleistungen an; ihr Zweck ist die Identifizierung und der Abschluss eines Unternehmenszusammenschlusses mit einem privaten Zielunternehmen.",
+    "ko_src": "a4c75fadb581",
+    "de_src": "a4c75fadb581"
+  },
+  "FFM": {
+    "description": "Fairmount Biotech Opportunities Corp. (FFM) is a newly formed Cayman Islands blank-check special purpose acquisition company whose sole purpose is to effect a merger, share exchange, asset acquisition or similar business combination with one or more businesses, with a stated focus on the biopharmaceutical industry. It has not yet selected a target, and it does not itself sell any products or services.",
+    "industry": "Special purpose acquisition company (blank-check finance), with a stated focus on biopharmaceuticals",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Fairmount Biotech Opportunities Corp. (FFM)は、ケイマン諸島で新設されたブランクチェック型の特別買収目的会社(SPAC)。唯一の目的は、1社以上の事業との合併、株式交換、資産取得その他これに類する企業結合を行うことで、バイオ医薬品業界を重点分野とする。まだ買収対象は決まっておらず、自ら製品やサービスを販売してはいない。",
+    "ja_src": "e38a605cca02",
+    "ads_checked": true,
+    "description_ko": "Fairmount Biotech Opportunities Corp. (FFM)는 케이맨 제도에 새로 설립된 blank-check 방식의 특수목적회사(SPAC)이다. 목적은 하나 이상의 기업과 합병, 주식교환, 자산 인수 또는 이와 유사한 사업결합을 추진하는 것이며, 바이오의약품 산업에 중점을 두고 있다. 아직 인수 대상을 선정하지 않았으며, 이 회사 자체가 제품이나 서비스를 판매하지는 않는다.",
+    "description_de": "Fairmount Biotech Opportunities Corp. (FFM) ist eine neu gegründete Blank-Check-Zweckgesellschaft (SPAC) mit Sitz auf den Cayman Islands. Ihr alleiniger Zweck ist die Durchführung einer Fusion, eines Anteilstauschs, eines Vermögenserwerbs oder einer ähnlichen Unternehmenszusammenführung mit einem oder mehreren Unternehmen; der angegebene Schwerpunkt liegt auf der Biopharmaindustrie. Ein Zielunternehmen wurde bisher nicht ausgewählt, und die Gesellschaft selbst verkauft keine Produkte oder Dienstleistungen.",
+    "ko_src": "e38a605cca02",
+    "de_src": "e38a605cca02"
+  },
+  "0002108275": {
+    "description": "Energia Acquisition Corp is a newly formed blank check company with no operating history or revenues, whose business objective is to acquire an operating business through a future business combination. It has no identified acquisition candidates and will not generate revenue until after completing such a combination.",
+    "shares_outstanding": 15008551,
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Energia Acquisition Corp は、営業実績や売上がない新設の blank check company(特別目的買収会社)である。事業目的は、将来の business combination(企業結合)を通じて営業中の事業を買収することにある。買収候補は特定されておらず、当該企業結合を完了するまで売上は発生しない。",
+    "ja_src": "2630408f140f",
+    "ads_checked": true,
+    "description_ko": "Energia Acquisition Corp은 신설된 기업인수목적회사(SPAC)로, 영업 이력과 매출이 없다. 향후 기업결합을 통해 영업 중인 사업체를 인수하는 것을 목적으로 한다. 현재 특정된 인수 대상은 없으며, 해당 기업결합을 완료하기 전까지는 매출이 발생하지 않는다.",
+    "description_de": "Energia Acquisition Corp ist eine neu gegründete Blank-Check-Gesellschaft (Special Purpose Acquisition Company) ohne operative Historie und ohne Umsätze. Ziel des Unternehmens ist es, durch einen künftigen Unternehmenszusammenschluss ein operatives Geschäft zu erwerben. Es wurden bislang keine konkreten Übernahmekandidaten identifiziert, und vor Abschluss eines solchen Zusammenschlusses werden keine Umsätze erzielt.",
+    "ko_src": "2630408f140f",
+    "de_src": "2630408f140f"
   }
 }
