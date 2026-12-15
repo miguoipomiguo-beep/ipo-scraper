@@ -7044,5 +7044,20 @@
     "description_de": "Energia Acquisition Corp ist eine neu gegründete Blank-Check-Gesellschaft (Special Purpose Acquisition Company) ohne operative Historie und ohne Umsätze. Ziel des Unternehmens ist es, durch einen künftigen Unternehmenszusammenschluss ein operatives Geschäft zu erwerben. Es wurden bislang keine konkreten Übernahmekandidaten identifiziert, und vor Abschluss eines solchen Zusammenschlusses werden keine Umsätze erzielt.",
     "ko_src": "2630408f140f",
     "de_src": "2630408f140f"
+  },
+  "EARS": {
+    "description": "Earlens Corp is a medical-device company that markets hearing aid products through a national network of company-owned hearing-loss centers (the Virsono network) located within independent ENT physician practices. Its core offering is the FDA-cleared Earlens system, a non-surgical hearing device that amplifies sound by directly vibrating the eardrum, alongside a full line of conventional air-conduction hearing aids.",
+    "products_services": "Earlens system (non-surgical, prescription hearing device that vibrates the eardrum); conventional air-conduction hearing aids across multiple technology tiers; audiology services, screening, and diagnosis delivered through Virsono hearing-loss centers",
+    "industry": "Medical devices / hearing health care (hearing aids and audiology services)",
+    "description_ja": "Earlens Corp。独立系ENT（耳鼻咽喉科）医院内に設置された直営の補聴器センター（Virsonoネットワーク）を全国で運営する医療機器企業。中核製品はFDA認可のEarlensシステムで、鼓膜を直接振動させて音を増幅する非外科的補聴器。加えて従来型の気導補聴器も幅広くラインアップする。",
+    "products_services_ja": "Earlensシステム（非外科的な処方型補聴器、鼓膜を振動させる方式）；複数の技術グレードにわたる従来型気導補聴器；Virsonoセンターを通じて提供される聴力検査・スクリーニング・診断などのオーディオロジー（聴覚医療）サービス",
+    "ja_src": "782336982f8f",
+    "ads_checked": true,
+    "description_ko": "Earlens Corp.는 Virsono 네트워크라는 회사 소유 청력 손실 센터의 전국 네트워크를 통해 보청기 제품을 판매하는 의료기기 기업이다. 이 센터들은 독립된 이비인후과 의원 내에 위치한다. 핵심 제품은 FDA 승인을 받은 Earlens 시스템으로, 고막을 직접 진동시켜 소리를 증폭하는 비수술형 보청기이며, 기존 공기전도 방식 보청기 라인업도 함께 제공한다.",
+    "products_services_ko": "Earlens 시스템(고막을 진동시키는 비수술형 처방 청력 보조기기), 여러 기술 등급에 걸친 기존 공기전도 방식 보청기, Virsono 청력 손실 센터를 통한 청력 검사, 선별검사 및 진단 서비스.",
+    "description_de": "Earlens Corp ist ein Medizinprodukteunternehmen, das Hörgeräte über ein landesweites Netzwerk unternehmenseigener Hörverlustzentren (das Virsono-Netzwerk) vertreibt, die sich in unabhängigen HNO-Arztpraxen befinden. Kernangebot ist das von der FDA zugelassene Earlens-System, ein nicht-chirurgisches Hörgerät, das den Schall durch direkte Vibration des Trommelfells verstärkt, ergänzt durch eine vollständige Palette konventioneller Luftleitungs-Hörgeräte.",
+    "products_services_de": "Earlens-System (nicht-chirurgisches, verschreibungspflichtiges Hörgerät, das das Trommelfell in Schwingung versetzt); konventionelle Luftleitungs-Hörgeräte in mehreren Technologiestufen; Audiologie-Dienstleistungen, Screening und Diagnostik über die Virsono-Hörverlustzentren",
+    "ko_src": "782336982f8f",
+    "de_src": "782336982f8f"
   }
 }

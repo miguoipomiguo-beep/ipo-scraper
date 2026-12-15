@@ -1573,6 +1573,31 @@
    "KACQU"
   ]
  },
+ "0001104659-26-136906": {
+  "analyzed_at": "2026-12-15T18:05:20+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": true,
+  "ipo_id": "FFM",
+  "pushed_to": []
+ },
  "0001140361-26-022717": {
   "analyzed_at": "2026-11-28T06:00:13+00:00",
   "data": {
@@ -9839,6 +9864,47 @@
    "LARS"
   ]
  },
+ "0001213900-26-129209": {
+  "analyzed_at": "2026-12-15T18:05:20+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Failure to provide differentiated and superior customer experience could harm business",
+    "Dependence on acquiring desirable used vehicles at competitive prices",
+    "Identified material weaknesses in internal control over financial reporting"
+   ],
+   "key_risks_ja": [
+    "差別化された優れた顧客体験を提供できない場合のリスク",
+    "競争力のある価格で望ましい中古車を調達する必要性",
+    "財務報告に関する内部統制の重大な不備"
+   ],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "Kingswood Capital Partners"
+   ],
+   "use_of_proceeds": [
+    "Expanding vehicle inventory and supporting working capital requirements"
+   ],
+   "use_of_proceeds_ja": [
+    "在庫車両の拡充および運転資金への充当"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0002144445",
+  "pushed_to": [
+   "0002144445"
+  ]
+ },
  "0001477932-26-005904": {
   "analyzed_at": "2026-11-11T16:30:35+00:00",
   "data": {
@@ -9867,6 +9933,31 @@
   "pushed_to": [
    "PAXGU"
   ]
+ },
+ "0001477932-26-007542": {
+  "analyzed_at": "2026-12-15T18:05:20+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": true,
+  "ipo_id": "0002108275",
+  "pushed_to": []
  },
  "0001493152-26-002311": {
   "analyzed_at": "2026-11-11T16:30:35+00:00",
