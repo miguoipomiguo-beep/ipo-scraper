@@ -5381,6 +5381,43 @@
    "0001490171"
   ]
  },
+ "0001193125-26-496491": {
+  "analyzed_at": "2026-12-16T05:47:08+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": "FY2025",
+   "interim_net_income": -19472000,
+   "interim_period": "Nine months ended September 30, 2026",
+   "interim_revenue": 8440000,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": 180,
+   "net_income": -20184000,
+   "net_income_prior_year": -4141000,
+   "net_proceeds": null,
+   "revenue": 7888000,
+   "revenue_prior_year": 6712000,
+   "underwriters": [
+    "Lake Street Capital Markets",
+    "StoneX",
+    "Laidlaw & Company (UK)"
+   ],
+   "use_of_proceeds": [
+    "Expansion of commercial operations, including partner-practice network and sales and marketing",
+    "Continued research and development"
+   ],
+   "use_of_proceeds_ja": [
+    "商業活動の拡大（パートナー診療所ネットワークと営業・マーケティング）",
+    "継続的な研究開発"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "EARS",
+  "pushed_to": [
+   "EARS"
+  ]
+ },
  "0001213900-24-013022": {
   "analyzed_at": "2026-11-17T06:08:25+00:00",
   "data": {
@@ -9877,10 +9914,20 @@
     "Dependence on acquiring desirable used vehicles at competitive prices",
     "Identified material weaknesses in internal control over financial reporting"
    ],
+   "key_risks_de": [
+    "Unfähigkeit, ein differenziertes und überlegenes Kundenerlebnis zu bieten, könnte das Geschäft schädigen",
+    "Abhängigkeit von der Beschaffung gefragter Gebrauchtwagen zu wettbewerbsfähigen Preisen",
+    "Festgestellte wesentliche Schwächen im internen Kontrollsystem der Finanzberichterstattung"
+   ],
    "key_risks_ja": [
     "差別化された優れた顧客体験を提供できない場合のリスク",
     "競争力のある価格で望ましい中古車を調達する必要性",
     "財務報告に関する内部統制の重大な不備"
+   ],
+   "key_risks_ko": [
+    "차별화되고 우수한 고객 경험 제공 실패 시 사업에 피해 우려",
+    "경쟁력 있는 가격에 선호 중고차를 확보하는 데 대한 의존",
+    "재무보고 내부통제의 중대한 취약점 확인"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -9894,8 +9941,14 @@
    "use_of_proceeds": [
     "Expanding vehicle inventory and supporting working capital requirements"
    ],
+   "use_of_proceeds_de": [
+    "Erweiterung des Fahrzeugbestands und Deckung des Betriebskapitalbedarfs"
+   ],
    "use_of_proceeds_ja": [
     "在庫車両の拡充および運転資金への充当"
+   ],
+   "use_of_proceeds_ko": [
+    "차량 재고 확대 및 운전자본 소요 지원"
    ],
    "v": 3
   },

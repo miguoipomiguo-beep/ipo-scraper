@@ -1,15 +1,1 @@
-{
- "batch_id": "msgbatch_012j9nbGaMeSmaDYPddotQtg",
- "items": {
-  "s1-0001193125-26-496491": {
-   "accession": "0001193125-26-496491",
-   "hints": {
-    "currency": null,
-    "lockup_days": 180,
-    "unit": "thousands"
-   },
-   "ipo_id": "EARS"
-  }
- },
- "submitted_at": "2026-12-15T18:05:28+00:00"
-}
+{}
