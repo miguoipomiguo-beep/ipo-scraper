@@ -5390,7 +5390,9 @@
    "interim_period": "Nine months ended September 30, 2026",
    "interim_revenue": 8440000,
    "key_risks": [],
+   "key_risks_de": [],
    "key_risks_ja": [],
+   "key_risks_ko": [],
    "lockup_days": 180,
    "net_income": -20184000,
    "net_income_prior_year": -4141000,
@@ -5406,9 +5408,17 @@
     "Expansion of commercial operations, including partner-practice network and sales and marketing",
     "Continued research and development"
    ],
+   "use_of_proceeds_de": [
+    "Ausbau des kommerziellen Geschäfts, einschließlich Partner-Praxisnetzwerk sowie Vertrieb und Marketing",
+    "Fortgesetzte Forschung und Entwicklung"
+   ],
    "use_of_proceeds_ja": [
     "商業活動の拡大（パートナー診療所ネットワークと営業・マーケティング）",
     "継続的な研究開発"
+   ],
+   "use_of_proceeds_ko": [
+    "상업 운영 확대(파트너 진료 네트워크, 영업 및 마케팅 포함)",
+    "지속적인 연구개발"
    ],
    "v": 3
   },
