@@ -7059,5 +7059,28 @@
     "products_services_de": "Earlens-System (nicht-chirurgisches, verschreibungspflichtiges Hörgerät, das das Trommelfell in Schwingung versetzt); konventionelle Luftleitungs-Hörgeräte in mehreren Technologiestufen; Audiologie-Dienstleistungen, Screening und Diagnostik über die Virsono-Hörverlustzentren",
     "ko_src": "782336982f8f",
     "de_src": "782336982f8f"
+  },
+  "0002163655": {
+    "description": "Rainier Acquisition Corp II is a blank check company (special purpose acquisition company) planning an initial public offering, with no operating business described in this excerpt. It is structured around founder shares, private placement units, warrants, and shareholder redemption mechanics typical of SPACs.",
+    "industry": "Blank check company / special purpose acquisition company (SPAC) — no specific operating industry identified",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Rainier Acquisition Corp II は新規株式公開を計画している blank check company（特別目的買収会社）です。本抜粋には事業の記載はありません。創業者株、私募ユニット、ワラント、株主の償還の仕組みなど、SPAC に典型的な構造を持ちます。",
+    "ja_src": "c306dcaecfaa",
+    "ads_checked": true,
+    "description_ko": "Rainier Acquisition Corp II는 기업인수목적회사(SPAC, special purpose acquisition company)로서 기업공개(IPO)를 계획하고 있다. 이 발췌문에는 구체적인 영업 사업은 기술되어 있지 않다. 창립자 주식, 사모 유닛, 워런트, 그리고 SPAC에 일반적인 주주 상환 구조를 중심으로 설계되어 있다.",
+    "description_de": "Rainier Acquisition Corp II ist eine Blankoscheck-Gesellschaft (Special Purpose Acquisition Company, SPAC), die einen Börsengang plant. Dieser Auszug beschreibt kein operatives Geschäft. Die Struktur umfasst typischerweise Gründeraktien, Privatplatzierungseinheiten, Optionsscheine und Rücknahmemechanismen für Aktionäre.",
+    "ko_src": "c306dcaecfaa",
+    "de_src": "c306dcaecfaa"
+  },
+  "LIS": {
+    "description": "LIS Technologies Inc is a company planning an initial public offering, as evidenced by its Form S-1 registration statement with the SEC and planned Nasdaq listing. The excerpt contains only registration, expense, and indemnification disclosures and does not describe the company's business operations.",
+    "description_ja": "LIS Technologies Inc は新規株式公開を計画している企業で、SEC への Form S-1 登録届出書および Nasdaq への上場計画がその根拠です。本抜粋には登録、費用、補償に関する開示のみが含まれ、事業内容は記載されていません。",
+    "ja_src": "8541a78a2371",
+    "ads_checked": true,
+    "description_ko": "LIS Technologies Inc는 SEC에 제출한 Form S-1 등록신고서와 나스닥 상장 계획을 통해 기업공개(IPO)를 추진 중인 회사다. 이 발췌문에는 등록, 비용, 면책 관련 공시만 포함되어 있으며 회사의 사업 운영은 설명되어 있지 않다.",
+    "description_de": "LIS Technologies Inc ist ein Unternehmen, das einen Börsengang plant, wie aus seiner Registrierungserklärung (Form S-1) bei der SEC und der geplanten Notierung an der Nasdaq hervorgeht. Der Auszug enthält nur Angaben zu Registrierung, Kosten und Freistellung von Haftung und beschreibt die Geschäftstätigkeit des Unternehmens nicht.",
+    "ko_src": "8541a78a2371",
+    "de_src": "8541a78a2371"
   }
 }
