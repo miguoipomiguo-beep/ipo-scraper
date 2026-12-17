@@ -6067,7 +6067,11 @@
     "description_de": "Haymaker Acquisition Corp V ist eine Blankoscheck-Gesellschaft, auch bekannt als Special Purpose Acquisition Company (SPAC), die gegründet wurde, um eine Fusion, einen Anteilstausch oder einen ähnlichen Unternehmenszusammenschluss mit einem oder mehreren operativen Unternehmen durchzuführen. Sie nimmt über einen Börsengang Kapital auf, mit dem Ziel, ein privates Zielunternehmen zu identifizieren und zu übernehmen; vor einer solchen Transaktion hat sie keine eigene operative Geschäftstätigkeit.",
     "products_services_de": "Keine; als SPAC bietet Haymaker Acquisition Corp V keine Produkte oder Dienstleistungen an und dient allein der Übernahme eines operativen Unternehmens.",
     "ko_src": "b4247fcb65b7",
-    "de_src": "b4247fcb65b7"
+    "de_src": "b4247fcb65b7",
+    "shares_outstanding": 32187500,
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "ads_checked": true
   },
   "0002111838": {
     "description": "Haymaker Acquisition Corp V is a blank check company, also known as a special purpose acquisition company (SPAC), formed to effect a merger, share exchange, asset acquisition, or similar business combination with one or more operating businesses. It has no commercial operations of its own and is seeking to complete an initial public offering to raise capital for a future acquisition target.",
@@ -7082,5 +7086,51 @@
     "description_de": "LIS Technologies Inc ist ein Unternehmen, das einen Börsengang plant, wie aus seiner Registrierungserklärung (Form S-1) bei der SEC und der geplanten Notierung an der Nasdaq hervorgeht. Der Auszug enthält nur Angaben zu Registrierung, Kosten und Freistellung von Haftung und beschreibt die Geschäftstätigkeit des Unternehmens nicht.",
     "ko_src": "8541a78a2371",
     "de_src": "8541a78a2371"
+  },
+  "BHAI": {
+    "description": "BHAV Acquisition Corp II is a special purpose acquisition company (SPAC) formed to effect a merger, share exchange, asset acquisition, or similar business combination with one or more operating businesses. As a blank-check company, it has no commercial operations of its own and seeks to identify and complete a business combination with a target company, typically following an initial public offering.",
+    "products_services": "None; as a blank-check SPAC, the company offers no products or services and its sole purpose is to identify and complete a business combination with a privately held target business.",
+    "industry": "Financial Services – Special Purpose Acquisition Companies (Blank Check Shell Companies)",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "BHAV Acquisition Corp II는 하나 이상의 영업 기업과 합병, 주식 교환, 자산 인수 또는 이와 유사한 사업 결합을 목적으로 설립된 특수목적회사(SPAC)다. 자체 영업활동이 없는 블랭크체크 회사로, 일반적으로 기업공개(IPO) 이후 대상 기업을 찾아 사업 결합을 완료하는 것을 목표로 한다.",
+    "products_services_ja": "없음. 블랭크체크 SPAC으로서 제품이나 서비스를 제공하지 않으며, 유일한 목적은 비상장 대상 기업과의 사업 결합을 발굴하고 완료하는 것이다.",
+    "ja_src": "c264ce42e8eb",
+    "ads_checked": true,
+    "description_ko": "BHAV Acquisition Corp II는 하나 이상의 영업 기업과 합병, 주식 교환, 자산 인수 또는 이와 유사한 사업 결합을 추진하기 위해 설립된 기업인수목적회사(SPAC)이다. 자체 영업 활동이 없는 백지수표(blank-check) 회사로서, 일반적으로 기업공개(IPO) 이후 대상 기업을 찾아 사업 결합을 완료하는 것을 목표로 한다.",
+    "products_services_ko": "없음. 백지수표 SPAC으로서 제품이나 서비스를 제공하지 않으며, 유일한 목적은 비상장 대상 기업과의 사업 결합을 발굴하고 완료하는 것이다.",
+    "description_de": "BHAV Acquisition Corp II ist eine Special Purpose Acquisition Company (SPAC), die zum Zweck einer Fusion, eines Anteilstauschs, eines Vermögenserwerbs oder einer ähnlichen Unternehmenszusammenführung mit einem oder mehreren operativen Unternehmen gegründet wurde. Als Blankoscheck-Gesellschaft hat sie keine eigenen operativen Geschäftstätigkeiten und strebt an, nach einem Börsengang eine Unternehmenszusammenführung mit einem Zielunternehmen zu vollziehen.",
+    "products_services_de": "Keine; als Blankoscheck-SPAC bietet das Unternehmen keine Produkte oder Dienstleistungen an. Sein einziger Zweck ist die Identifizierung und der Abschluss einer Unternehmenszusammenführung mit einem privaten Zielunternehmen.",
+    "ko_src": "c264ce42e8eb",
+    "de_src": "c264ce42e8eb"
+  },
+  "BRRK": {
+    "description": "Bluerock Acquisition Corp. II is a special purpose acquisition company (SPAC) focused on identifying and merging with innovative companies in the real estate and technology sectors. The company aims to leverage its management team's expertise to drive growth and create value for shareholders.",
+    "products_services": "Investment and acquisition services targeting high-growth companies, primarily in real estate and technology.",
+    "industry": "Financial Services / Special Purpose Acquisition Companies (SPACs)",
+    "shares_outstanding": 150000000,
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Bluerock Acquisition Corp. II は、不動産およびテクノロジー分野で革新的な企業を特定し、合併することを目指す SPAC（特別目的買収会社）。経営陣の専門性を活かして成長を促進し、株主価値の創出を図る方針。",
+    "products_services_ja": "成長性の高い企業、主に不動産およびテクノロジー分野の企業を対象とした投資・買収サービス。",
+    "ja_src": "6f4ee196e9f4",
+    "description_ko": "Bluerock Acquisition Corp. II는 부동산 및 기술 분야의 혁신 기업을 식별해 합병하는 것을 목표로 하는 특수목적인수회사(SPAC)이다. 경영진의 전문성을 활용해 성장을 주도하고 주주 가치를 창출하는 것을 목표로 한다.",
+    "products_services_ko": "고성장 기업을 대상으로 한 투자 및 인수 서비스, 주로 부동산 및 기술 분야.",
+    "description_de": "Bluerock Acquisition Corp. II ist eine Blankoscheck-Gesellschaft (Special Purpose Acquisition Company, SPAC), die innovative Unternehmen in den Sektoren Immobilien und Technologie identifizieren und mit ihnen fusionieren will. Ziel ist es, mithilfe der Expertise des Managementteams Wachstum zu generieren und Mehrwert für die Aktionäre zu schaffen.",
+    "products_services_de": "Investitions- und Akquisitionsdienstleistungen für wachstumsstarke Unternehmen, vorwiegend in den Bereichen Immobilien und Technologie.",
+    "ko_src": "6f4ee196e9f4",
+    "de_src": "6f4ee196e9f4"
+  },
+  "LOVI": {
+    "description": "Live Oak Acquisition Corp. VI is a blank check company incorporated as a Cayman Islands exempted company, formed to effect a merger, share exchange, asset acquisition or similar business combination with one or more businesses. It has not yet selected a target and may pursue an initial business combination in any industry, sector or geographic location.",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Live Oak Acquisition Corp. VIは、ケイマン諸島の免除会社として設立されたブランクチェック会社（SPAC）です。1社以上の事業体との合併、株式交換、資産取得その他これに類する企業結合を行うことを目的としています。買収対象はまだ選定されておらず、あらゆる業種・分野・地域での事業結合を検討する可能性があります。",
+    "ja_src": "96901205007c",
+    "ads_checked": true,
+    "description_ko": "Live Oak Acquisition Corp. VI는 케이맨 제도 면제 법인으로 설립된 기업인수목적회사(SPAC)이다. 하나 이상의 기업과 합병, 주식 교환, 자산 인수 또는 이와 유사한 사업결합을 목적으로 설립되었다. 아직 인수 대상을 선정하지 않았으며, 모든 산업, 분야 또는 지역에서 최초 사업결합을 추진할 수 있다.",
+    "description_de": "Live Oak Acquisition Corp. VI ist eine Blankoscheck-Gesellschaft (SPAC), die als exempted company nach den Gesetzen der Cayman Islands gegründet wurde. Sie wurde zum Zweck einer Fusion, eines Anteilstauschs, eines Vermögenserwerbs oder einer ähnlichen Unternehmenszusammenführung mit einem oder mehreren Unternehmen gegründet. Ein Zielunternehmen wurde noch nicht ausgewählt; ein Business Combination kann in jeder Branche, jedem Sektor oder jeder geografischen Region angestrebt werden.",
+    "ko_src": "96901205007c",
+    "de_src": "96901205007c"
   }
 }

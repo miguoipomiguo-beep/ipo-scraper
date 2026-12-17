@@ -1,15 +1,15 @@
 {
- "batch_id": "msgbatch_012hr6fCSGfhF7waQnicrQ8p",
+ "batch_id": "msgbatch_01NhkGBrpjJrwYepSzTM9jxu",
  "items": {
-  "s1-0001213900-26-110121": {
-   "accession": "0001213900-26-110121",
+  "s1-0001213900-26-130236": {
+   "accession": "0001213900-26-130236",
    "hints": {
     "currency": null,
-    "lockup_days": 180,
+    "lockup_days": null,
     "unit": "units"
    },
-   "ipo_id": "0002083345"
+   "ipo_id": "LARS"
   }
  },
- "submitted_at": "2026-12-17T04:22:08+00:00"
+ "submitted_at": "2026-12-17T17:58:38+00:00"
 }

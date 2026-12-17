@@ -1009,7 +1009,8 @@
   "empty": false,
   "ipo_id": "BRRKU",
   "pushed_to": [
-   "BRRKU"
+   "BRRKU",
+   "BRRK"
   ]
  },
  "0001104659-26-114815": {
@@ -1611,10 +1612,20 @@
     "Past performance of management team may not indicate future results",
     "Public shareholders may not vote on proposed initial business combination"
    ],
+   "key_risks_de": [
+    "Blankoscheck-Gesellschaft mit geringer Betriebshistorie und ohne Umsätze",
+    "Frühere Leistungen des Management-Teams sind kein Indikator für künftige Ergebnisse",
+    "Öffentliche Aktionäre können über die vorgeschlagene Erstgeschäftskombination möglicherweise nicht abstimmen"
+   ],
    "key_risks_ja": [
     "営業実績がほぼなく収益もないブランクチェック会社である",
     "経営陣の過去の実績は将来の成果を示さない可能性がある",
     "公開株主は提案された企業結合について投票できない可能性がある"
+   ],
+   "key_risks_ko": [
+    "운영 이력과 매출이 거의 없는 blank check 회사",
+    "경영진의 과거 실적이 미래 결과를 보장하지 않음",
+    "공개 주주가 제안된 초기 사업결합에 투표하지 못할 수 있음"
    ],
    "lockup_days": 180,
    "net_income": null,
@@ -1624,7 +1635,9 @@
    "revenue_prior_year": null,
    "underwriters": [],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
+   "use_of_proceeds_ko": [],
    "v": 3
   },
   "empty": false,
@@ -8879,7 +8892,8 @@
   "empty": false,
   "ipo_id": "LOVIU",
   "pushed_to": [
-   "LOVIU"
+   "LOVIU",
+   "LOVI"
   ]
  },
  "0001213900-26-101822": {
@@ -9320,6 +9334,49 @@
    "0002138170"
   ]
  },
+ "0001213900-26-110121": {
+  "analyzed_at": "2026-12-17T17:58:31+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Revenue concentrated among a small number of key customers",
+    "Substantial reliance on Optimal Enterprise AI market acceptance",
+    "Uncertain ability to achieve or sustain profitability"
+   ],
+   "key_risks_ja": [
+    "少数の主要顧客への売上集中",
+    "Optimal Enterprise AIの市場受容への依存",
+    "黒字化の達成・維持の不確実性"
+   ],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 1545556,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [
+    "Expanding sales and marketing efforts into international markets",
+    "Strategic acquisitions and investments",
+    "Technology integration and intellectual property development and acquisition"
+   ],
+   "use_of_proceeds_ja": [
+    "国際市場への販売・マーケティング強化",
+    "戦略的買収および投資",
+    "技術統合および知的財産の開発・取得"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0002083345",
+  "pushed_to": [
+   "0002083345"
+  ]
+ },
  "0001213900-26-111161": {
   "analyzed_at": "2026-11-11T17:24:12+00:00",
   "data": {
@@ -9413,7 +9470,8 @@
   "empty": false,
   "ipo_id": "BHAIU",
   "pushed_to": [
-   "BHAIU"
+   "BHAIU",
+   "BHAI"
   ]
  },
  "0001213900-26-115596": {
@@ -11917,10 +11975,20 @@
     "Company has no operations and generates no revenue until a business combination",
     "Offering not conducted under Rule 419, so Rule 419 investor protections do not apply"
    ],
+   "key_risks_de": [
+    "Öffentliche Aktionäre erhalten möglicherweise kein Stimmrecht zur vorgeschlagenen Unternehmenszusammenführung",
+    "Das Unternehmen hat keinen Geschäftsbetrieb und erzielt bis zur Unternehmenszusammenführung keine Umsätze",
+    "Das Angebot erfolgt nicht nach Rule 419, daher gelten die Anlegerschutzregeln von Rule 419 nicht"
+   ],
    "key_risks_ja": [
     "公募株主が提案された企業結合に投票できない可能性がある",
     "企業結合完了まで事業活動がなく収益を生まない",
     "Rule 419に準拠しないため同規則上の投資家保護が適用されない"
+   ],
+   "key_risks_ko": [
+    "공개 주주가 제안된 사업결합에 대해 투표권을 갖지 못할 수 있음",
+    "사업결합 전까지 회사는 운영이 없고 매출이 발생하지 않음",
+    "Rule 419에 따른 공모가 아니므로 Rule 419 투자자 보호가 적용되지 않음"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -11930,7 +11998,9 @@
    "revenue_prior_year": null,
    "underwriters": [],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
+   "use_of_proceeds_ko": [],
    "v": 3
   },
   "empty": false,
