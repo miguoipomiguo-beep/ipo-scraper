@@ -1,33 +1,15 @@
 {
- "batch_id": "msgbatch_01LGt7U2u5WBbhyeoqPK1ouu",
+ "batch_id": "msgbatch_012hr6fCSGfhF7waQnicrQ8p",
  "items": {
-  "s1-0001104659-26-137717": {
-   "accession": "0001104659-26-137717",
+  "s1-0001213900-26-110121": {
+   "accession": "0001213900-26-110121",
    "hints": {
     "currency": null,
     "lockup_days": 180,
     "unit": "units"
    },
-   "ipo_id": "0002163655"
-  },
-  "s1-0001493152-26-053406": {
-   "accession": "0001493152-26-053406",
-   "hints": {
-    "currency": null,
-    "lockup_days": null,
-    "unit": "units"
-   },
-   "ipo_id": "LIS"
-  },
-  "s1-0001493152-26-056931": {
-   "accession": "0001493152-26-056931",
-   "hints": {
-    "currency": null,
-    "lockup_days": null,
-    "unit": "units"
-   },
-   "ipo_id": "AEIB"
+   "ipo_id": "0002083345"
   }
  },
- "submitted_at": "2026-12-16T21:01:41+00:00"
+ "submitted_at": "2026-12-17T04:22:08+00:00"
 }

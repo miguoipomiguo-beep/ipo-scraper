@@ -1598,6 +1598,41 @@
   "ipo_id": "FFM",
   "pushed_to": []
  },
+ "0001104659-26-137717": {
+  "analyzed_at": "2026-12-17T04:22:00+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": "As of September 30, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Blank check company with minimal operating history and no revenues",
+    "Past performance of management team may not indicate future results",
+    "Public shareholders may not vote on proposed initial business combination"
+   ],
+   "key_risks_ja": [
+    "営業実績がほぼなく収益もないブランクチェック会社である",
+    "経営陣の過去の実績は将来の成果を示さない可能性がある",
+    "公開株主は提案された企業結合について投票できない可能性がある"
+   ],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0002163655",
+  "pushed_to": [
+   "0002163655"
+  ]
+ },
  "0001140361-26-022717": {
   "analyzed_at": "2026-11-28T06:00:13+00:00",
   "data": {
@@ -11584,6 +11619,31 @@
    "AEIB"
   ]
  },
+ "0001493152-26-053406": {
+  "analyzed_at": "2026-12-17T04:22:00+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": true,
+  "ipo_id": "LIS",
+  "pushed_to": []
+ },
  "0001493152-26-053976": {
   "analyzed_at": "2026-11-25T06:42:36+00:00",
   "data": {
@@ -11842,6 +11902,41 @@
   "ipo_id": "KOEI",
   "pushed_to": [
    "KOEI"
+  ]
+ },
+ "0001493152-26-056931": {
+  "analyzed_at": "2026-12-17T04:22:00+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": "September 30, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Public shareholders may not get a vote on the proposed business combination",
+    "Company has no operations and generates no revenue until a business combination",
+    "Offering not conducted under Rule 419, so Rule 419 investor protections do not apply"
+   ],
+   "key_risks_ja": [
+    "公募株主が提案された企業結合に投票できない可能性がある",
+    "企業結合完了まで事業活動がなく収益を生まない",
+    "Rule 419に準拠しないため同規則上の投資家保護が適用されない"
+   ],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "AEIB",
+  "pushed_to": [
+   "AEIB"
   ]
  },
  "0001575872-26-000437": {
