@@ -9347,10 +9347,20 @@
     "Substantial reliance on Optimal Enterprise AI market acceptance",
     "Uncertain ability to achieve or sustain profitability"
    ],
+   "key_risks_de": [
+    "Umsatz konzentriert sich auf wenige zentrale Kunden",
+    "Erhebliche Abhängigkeit von der Marktakzeptanz von Optimal Enterprise AI",
+    "Ungewisse Fähigkeit, Profitabilität zu erreichen oder dauerhaft zu sichern"
+   ],
    "key_risks_ja": [
     "少数の主要顧客への売上集中",
     "Optimal Enterprise AIの市場受容への依存",
     "黒字化の達成・維持の不確実性"
+   ],
+   "key_risks_ko": [
+    "소수의 핵심 고객에 대한 매출 집중",
+    "Optimal Enterprise AI 시장 수용에 대한 높은 의존도",
+    "수익성 달성 또는 유지 능력의 불확실성"
    ],
    "lockup_days": 180,
    "net_income": null,
@@ -9364,10 +9374,20 @@
     "Strategic acquisitions and investments",
     "Technology integration and intellectual property development and acquisition"
    ],
+   "use_of_proceeds_de": [
+    "Ausweitung von Vertrieb und Marketing auf internationale Märkte",
+    "Strategische Akquisitionen und Investitionen",
+    "Technologieintegration sowie Entwicklung und Erwerb geistigen Eigentums"
+   ],
    "use_of_proceeds_ja": [
     "国際市場への販売・マーケティング強化",
     "戦略的買収および投資",
     "技術統合および知的財産の開発・取得"
+   ],
+   "use_of_proceeds_ko": [
+    "해외 시장으로의 영업 및 마케팅 확대",
+    "전략적 인수 및 투자",
+    "기술 통합 및 지식재산권 개발·취득"
    ],
    "v": 3
   },
@@ -10059,6 +10079,43 @@
   "ipo_id": "0002144445",
   "pushed_to": [
    "0002144445"
+  ]
+ },
+ "0001213900-26-130236": {
+  "analyzed_at": "2026-12-18T03:46:29+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": "September 30, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Blank check company with no operating history and no revenues",
+    "Public shareholders may not vote on initial business combination",
+    "Sponsor controls board appointments and holds substantial interest"
+   ],
+   "key_risks_ja": [
+    "運営実績も収益もないブランクチェック会社である",
+    "公開株主が企業結合の決議に参加できない可能性がある",
+    "スポンサーが取締役の選任を支配し大きな持分を持つ"
+   ],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 151500000,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "BTIG"
+   ],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "LARS",
+  "pushed_to": [
+   "LARS"
   ]
  },
  "0001477932-26-005904": {
