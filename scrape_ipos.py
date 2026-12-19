@@ -1705,6 +1705,15 @@ async def main():
     except Exception as e:
         print(f"  S-1 analysis error: {type(e).__name__}: {str(e)[:200]}")
 
+    # 1.5 似た過去IPO。S-1 分析のロックアップ日数を使うので、その後に動かす。失敗してもほかに影響させない
+    try:
+        import similar_us
+        await similar_us.run(httpx, WORKER_URL, ADMIN_TOKEN, ANTHROPIC_KEY,
+                             Path(__file__).parent / "s1_analysis_cache.json",
+                             dry_run=os.environ.get("SIMILAR_DRY_RUN") == "1")
+    except Exception as e:
+        print(f"  ! similar IPOs failed: {type(e).__name__}: {str(e)[:200]}")
+
     # 1.4 内部者の売り・上場前ウォッチ。どちらも最後に単独で動かし、失敗してもほかに影響させない
     dry = os.environ.get("V14_DRY_RUN") == "1"
     try:
