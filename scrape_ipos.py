@@ -144,6 +144,10 @@ async def fetch_sec_filings() -> list:
                 events = []
                 latest_form = None
                 latest_date = None
+                # 8-A（上場する株の登録。取引所への上場の数日前〜前日に出る）は「まもなく上場」の目印にだけ使う。
+                # events や filing_type に混ぜると「最新の届出が EFFECT なら上場済」などの判定が変わるので別に持つ
+                exchange_reg_date = max((dates[i] for i in range(len(forms))
+                                         if forms[i] in ("8-A12B", "8-A12G") and i < len(dates)), default=None)
 
                 for i in range(len(forms)):
                     if forms[i] in ipo_forms:
@@ -185,6 +189,7 @@ async def fetch_sec_filings() -> list:
                     "filing_date": first_filing_date,
                     "events": events,
                     "latest_s1_accession": latest_s1_accession,
+                    "exchange_reg_date": exchange_reg_date,
                 })
 
                 await asyncio.sleep(0.15)  # SEC rate limit: ~10 req/sec
@@ -298,6 +303,7 @@ def merge_all(sec_companies: list, nasdaq_data: dict) -> list:
             "filing_date": c.get("filing_date"),
             "events": c.get("events", []),
             "nasdaq_status": None,
+            "exchange_reg_date": c.get("exchange_reg_date"),
         }
 
     print(f"  SEC: {len(companies)} unique companies")
@@ -366,7 +372,16 @@ def merge_all(sec_companies: list, nasdaq_data: dict) -> list:
         matched_keys.add(id(ninfo))
 
     # Step 5: ステータス確定
+    today = datetime.now().strftime("%Y-%m-%d")
     for company in companies.values():
+        soon = listing_soon_signal(company, today)
+        company["listing_soon"] = 1 if soon else 0
+        company["listing_signal_date"] = soon
+        if soon:
+            company["status"] = "upcoming"
+            company.pop("nasdaq_status", None)
+            company.pop("_latest_date", None)
+            continue
         company["status"] = determine_status(company)
         company.pop("nasdaq_status", None)
         company.pop("_latest_date", None)
@@ -446,6 +461,27 @@ def build_from_nasdaq(ninfo: dict) -> dict:
         "nasdaq_status": ninfo["nasdaq_status"],
         "events": [{"event_type": "exchange_" + ninfo["nasdaq_status"], "filing_type": None, "event_date": ninfo.get("expected_date") or ninfo.get("actual_date")}],
     }
+
+
+LISTING_SOON_DAYS = 14
+
+
+def listing_soon_signal(company: dict, today: str):
+    """「まもなく上場（日程未発表）」の目印の日付。当てはまらなければ None。
+    予定表（Nasdaq / IPOScoop）に無く、424B4 も撤回（RW）もまだで、8-A か EFFECT が14日以内に出ている。
+    SEC の書類には取引開始日が書かれないので、日付は作らない（実例：8-A・EFFECT は上場の5日前〜前日）。
+    14日たっても 424B4 が出なければ、従来の判定（EFFECT だけなら上場済）に戻る"""
+    if company.get("nasdaq_status"):
+        return None
+    events = company.get("events", [])
+    if any(e.get("filing_type") in ("424B4", "RW", "S-11", "S-11/A") for e in events):
+        return None   # 価格決定済み・撤回・REIT（REIT は予定表に無ければ対象外の決まり）
+    effect = max((e.get("event_date") or "" for e in events if e.get("filing_type") == "EFFECT"), default="")
+    sig = max(effect, company.get("exchange_reg_date") or "")
+    if not sig:
+        return None
+    since = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=LISTING_SOON_DAYS)).strftime("%Y-%m-%d")
+    return sig if sig >= since else None
 
 
 def determine_status(company: dict) -> str:
