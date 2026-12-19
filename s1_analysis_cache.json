@@ -5476,6 +5476,47 @@
    "EARS"
   ]
  },
+ "0001193125-26-502935": {
+  "analyzed_at": "2026-12-19T04:30:42+00:00",
+  "data": {
+   "currency": "GBP",
+   "fiscal_year": "2025",
+   "interim_net_income": -39668000,
+   "interim_period": "nine months ended September 30, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Company has no revenue and a history of significant net losses",
+    "Dependence on the success of alnodesertib, its lead clinical candidate",
+    "Substantial additional funding needed, which may not be available on acceptable terms"
+   ],
+   "key_risks_ja": [
+    "収益がなく、多額の純損失を計上してきた実績がある",
+    "主力臨床候補アルノデサーチブの成否への依存",
+    "追加の多額の資金調達が必要で、望ましい条件で調達できない可能性"
+   ],
+   "lockup_days": null,
+   "net_income": -44868000,
+   "net_income_prior_year": -45837000,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": 6161000,
+   "underwriters": [],
+   "use_of_proceeds": [
+    "Continue ongoing clinical development of alnodesertib, including Phase 2/3 trials",
+    "Remaining proceeds for general corporate purposes and working capital"
+   ],
+   "use_of_proceeds_ja": [
+    "アルノデサーチブの臨床開発の継続（第2/3相試験を含む）",
+    "一般企業目的および運転資金に充当する残余資金"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0001871923",
+  "pushed_to": [
+   "0001871923"
+  ]
+ },
  "0001213900-24-013022": {
   "analyzed_at": "2026-11-17T06:08:25+00:00",
   "data": {
@@ -13699,6 +13740,43 @@
   "ipo_id": "SCATU",
   "pushed_to": [
    "SCATU"
+  ]
+ },
+ "0001929980-26-000653": {
+  "analyzed_at": "2026-12-19T04:30:42+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": "As of August 31, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Newly formed blank check company with no operating history or revenues",
+    "Sponsor's sole beneficial owner is a PRC citizen, creating China-related risks",
+    "Must complete initial business combination within 9 months or liquidate"
+   ],
+   "key_risks_ja": [
+    "設立直後のブランクチェック会社で運営実績・売上がない",
+    "スポンサーの唯一の実質所有者が中国国籍で中国関連リスクがある",
+    "9か月以内に事業統合を完了できない場合は清算が必要"
+   ],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "D. Boral Capital"
+   ],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "AHJK",
+  "pushed_to": [
+   "AHJK"
   ]
  },
  "0002149773-26-000012": {
