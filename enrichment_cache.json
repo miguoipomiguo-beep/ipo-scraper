@@ -7132,5 +7132,32 @@
     "description_de": "Live Oak Acquisition Corp. VI ist eine Blankoscheck-Gesellschaft (SPAC), die als exempted company nach den Gesetzen der Cayman Islands gegründet wurde. Sie wurde zum Zweck einer Fusion, eines Anteilstauschs, eines Vermögenserwerbs oder einer ähnlichen Unternehmenszusammenführung mit einem oder mehreren Unternehmen gegründet. Ein Zielunternehmen wurde noch nicht ausgewählt; ein Business Combination kann in jeder Branche, jedem Sektor oder jeder geografischen Region angestrebt werden.",
     "ko_src": "96901205007c",
     "de_src": "96901205007c"
+  },
+  "0001871923": {
+    "description": "Artios Pharma Ltd is a clinical-stage oncology company developing next-generation DNA Damage Response (DDR) cancer medicines, including ATR inhibitor alnodesertib, Polq inhibitor ART6043, and a DDR inhibitor-antibody-drug conjugate platform led by ART21934. The company aims to exploit cancer cells' reliance on specific DNA repair pathways to drive cancer cell death while limiting harm to normal tissue.",
+    "products_services": "Investigational small molecule drugs (alnodesertib, ART6043) and an antibody-drug conjugate platform (ART21934 with PARP-Locker payload) for cancer treatment; no approved products or commercial sales are described.",
+    "industry": "Biotechnology / pharmaceuticals — clinical-stage oncology drug development",
+    "description_ja": "Artios Pharma Ltdは、次世代のDNA損傷応答（DDR）抗がん剤を開発する臨床段階のオンコロジー企業。ATR阻害剤alnodesertib、Polq阻害剤ART6043、ART21934を中核とするDDR阻害剤-抗体薬物複合体（ADC）プラットフォームなどを手がける。がん細胞が特定のDNA修復経路に依存している点を利用し、正常組織への害を抑えつつがん細胞の死滅を促すことを目指す。",
+    "products_services_ja": "開発中の低分子医薬品（alnodesertib、ART6043）と、がん治療向けの抗体薬物複合体プラットフォーム（ART21934、PARP-Lockerペイロード）。承認済み製品や商業販売は記載されていない。",
+    "ja_src": "39563c861d0f",
+    "ads_checked": true,
+    "description_ko": "Artios Pharma Ltd는 차세대 DNA 손상 반응(DDR) 항암제를 개발하는 임상 단계 종양학 기업이다. ATR 억제제 alnodesertib, Polq 억제제 ART6043, 그리고 DDR 억제제-항체약물접합체(ADC) 플랫폼 ART21934를 보유하고 있다. 암세포가 특정 DNA 복구 경로에 의존하는 점을 이용해 암세포 사멸을 유도하고, 정상 조직에 대한 손상은 최소화하는 것을 목표로 한다.",
+    "products_services_ko": "암 치료를 위한 임상시험 중인 저분자 의약품(alnodesertib, ART6043)과 항체약물접합체 플랫폼(PARP-Locker 페이로드를 적용한 ART21934). 승인된 제품이나 상업적 판매 실적은 기재되어 있지 않다.",
+    "description_de": "Artios Pharma Ltd ist ein klinisch tätiges Onkologieunternehmen, das next-generation DNA-Damage-Response-(DDR)-Krebsmedikamente entwickelt, darunter den ATR-Inhibitor Alnodesertib, den Polq-Inhibitor ART6043 und eine DDR-Inhibitor-Antikörper-Wirkstoff-Konjugat-Plattform unter Leitung von ART21934. Ziel des Unternehmens ist es, die Abhängigkeit von Krebszellen von bestimmten DNA-Reparaturwegen auszunutzen, um den Zelltod der Krebszellen auszulösen und gleichzeitig Schäden am gesunden Gewebe zu begrenzen.",
+    "products_services_de": "Investigative niedermolekulare Arzneimittel (Alnodesertib, ART6043) und eine Antikörper-Wirkstoff-Konjugat-Plattform (ART21934 mit PARP-Locker-Payload) zur Krebsbehandlung; es werden keine zugelassenen Produkte oder kommerziellen Verkäufe beschrieben.",
+    "ko_src": "39563c861d0f",
+    "de_src": "39563c861d0f"
+  },
+  "AHJK": {
+    "description": "Aimei Health Technology II Co., Ltd. is a blank check company (special purpose acquisition company) conducting an IPO of units, each consisting of one Class A ordinary share, one right, and one redeemable warrant, to fund an initial business combination with a target company, which it indicates may be based in or have most operations in China. The excerpt does not describe any existing business operations or products.",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Aimei Health Technology II Co., Ltd.は、ブランク・チェック会社（特別買収目的会社、SPAC）。Class A普通株式1株、権利1つ、償還可能ワラント1つで構成されるユニットのIPOを実施し、対象企業との初期の企業結合の資金に充てる予定。対象企業は中国に所在するか、主要な事業の大部分を中国で行う可能性があるとされる。既存の事業活動や製品については記載がない。",
+    "ja_src": "d0a64fbc0a52",
+    "ads_checked": true,
+    "description_ko": "Aimei Health Technology II Co., Ltd.는 기업인수목적회사(SPAC)이다. Class A 보통주 1주, 권리(right) 1개, 상환 가능 워런트(warrant) 1개로 구성된 유닛을 공모하며, 이를 통해 조달한 자금으로 대상 기업과의 초기 기업결합(business combination)을 추진할 계획이다. 대상 기업은 중국에 기반을 두거나 주요 사업을 중국에서 영위할 수 있다고 밝히고 있다. 본문에는 기존 사업 운영이나 제품에 대한 설명이 없다.",
+    "description_de": "Aimei Health Technology II Co., Ltd. ist eine Blankoscheck-Gesellschaft (Special Purpose Acquisition Company), die einen Börsengang von Units durchführt. Jede Unit besteht aus einer Class-A-Stammaktie, einem Recht und einem rückrufbaren Warrant. Die Mittel sollen einen initialen Unternehmenszusammenschluss mit einem Zielunternehmen finanzieren, das nach Angabe des Unternehmens möglicherweise in China ansässig ist oder dort den Großteil seiner Geschäftstätigkeit ausübt. Der Auszug beschreibt keine bestehenden Geschäftstätigkeiten oder Produkte.",
+    "ko_src": "d0a64fbc0a52",
+    "de_src": "d0a64fbc0a52"
   }
 }

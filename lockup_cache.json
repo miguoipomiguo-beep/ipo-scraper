@@ -153,20 +153,6 @@
   "shares_outstanding": 275776919.0,
   "ticker": "FRVO"
  },
- "1178115-117482": {
-  "checked": "2026-11-28",
-  "company_name": "Yesway, Inc.",
-  "deal_id": "1178115-117482",
-  "exchange": "NASDAQ Global Select",
-  "lockup_date": "2026-10-19",
-  "lockup_days": 180.0,
-  "offer_price": 20.0,
-  "priced_date": "2026-04-22",
-  "quiet_period_date": "2026-06-01",
-  "shares_offered": 14000000.0,
-  "shares_outstanding": 29085561.0,
-  "ticker": "YSWY"
- },
  "1181639-117696": {
   "checked": "2026-11-28",
   "company_name": "Odyssey Therapeutics, Inc.",
@@ -208,20 +194,6 @@
   "shares_offered": 2500000.0,
   "shares_outstanding": 60333311.0,
   "ticker": "FISN"
- },
- "1208407-116929": {
-  "checked": "2026-11-28",
-  "company_name": "LIBERTY DEFENSE HOLDINGS, LTD.",
-  "deal_id": "1208407-116929",
-  "exchange": "NASDAQ Capital",
-  "lockup_date": "2026-10-19",
-  "lockup_days": 180.0,
-  "offer_price": 4.5,
-  "priced_date": "2026-04-22",
-  "quiet_period_date": "2026-06-01",
-  "shares_offered": 3673638.0,
-  "shares_outstanding": 5657941.0,
-  "ticker": "DETX"
  },
  "1212697-115511": {
   "checked": "2026-11-28",
@@ -1300,20 +1272,6 @@
   "shares_offered": 5500000.0,
   "shares_outstanding": 30245752.0,
   "ticker": "FCBM"
- },
- "892256-117582": {
-  "checked": "2026-11-28",
-  "company_name": "National Healthcare Properties, Inc.",
-  "deal_id": "892256-117582",
-  "exchange": "NASDAQ Global",
-  "lockup_date": "2026-10-19",
-  "lockup_days": 180.0,
-  "offer_price": 12.0,
-  "priced_date": "2026-04-22",
-  "quiet_period_date": "2026-06-01",
-  "shares_offered": 38500000.0,
-  "shares_outstanding": 67778433.0,
-  "ticker": "NHP"
  },
  "893175-117602": {
   "checked": "2026-11-28",
