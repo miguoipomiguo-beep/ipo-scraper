@@ -13922,5 +13922,1266 @@
     "description_de": "SIBO HOLDING Ltd. ist ein dynamisches Unternehmen mit Wachstumspotenzial im Bereich Finanztechnologie und konzentriert sich auf innovative Lösungen für die Verwaltung digitaler Vermögenswerte. Mit dem Ziel, Nutzerfreundlichkeit und Sicherheit zu verbessern, will SIBO die Art und Weise verändern, wie Privatpersonen und Unternehmen mit digitalen Währungen umgehen.",
     "products_services_de": "SIBO bietet eine Reihe von Produkten an, darunter eine digitale Wallet, eine Handelsplattform für digitale Vermögenswerte und blockchainbasierte Finanzdienstleistungen, die Transaktionen vereinfachen und den Zugang zu digitalen Vermögenswerten verbessern sollen.",
     "de_src": "080ebd2927a4"
+  },
+  {
+    "id": "0001490171",
+    "cik": "0001490171",
+    "company_name": "Earlens Corp",
+    "ticker": null,
+    "filing_type": "S-1",
+    "filing_date": "2026-11-24",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-11-24",
+        "sec_accession": "0001193125-26-472933",
+        "details": "S-1"
+      }
+    ],
+    "status": "filed",
+    "description": "Earlens Corp is a medical-device company that markets hearing aid products through a national network of company-owned hearing-loss centers (the Virsono network) located within independent ENT physician practices. Its core offering is the FDA-cleared Earlens system, a non-surgical hearing device that amplifies sound by directly vibrating the eardrum, alongside a full line of conventional air-conduction hearing aids.",
+    "products_services": "Earlens system (non-surgical, prescription hearing device that vibrates the eardrum); conventional air-conduction hearing aids across multiple technology tiers; audiology services, screening, and diagnosis delivered through Virsono hearing-loss centers",
+    "industry": "Medical devices / hearing health care (hearing aids and audiology services)",
+    "description_ja": "Earlens Corp。独立系ENT（耳鼻咽喉科）医院内に設置された直営の補聴器センター（Virsonoネットワーク）を全国で運営する医療機器企業。中核製品はFDA認可のEarlensシステムで、鼓膜を直接振動させて音を増幅する非外科的補聴器。加えて従来型の気導補聴器も幅広くラインアップする。",
+    "products_services_ja": "Earlensシステム（非外科的な処方型補聴器、鼓膜を振動させる方式）；複数の技術グレードにわたる従来型気導補聴器；Virsonoセンターを通じて提供される聴力検査・スクリーニング・診断などのオーディオロジー（聴覚医療）サービス",
+    "ja_src": "782336982f8f",
+    "description_ko": "Earlens Corp.는 Virsono 네트워크라는 회사 소유 청력 손실 센터의 전국 네트워크를 통해 보청기 제품을 판매하는 의료기기 기업이다. 이 센터들은 독립된 이비인후과 의원 내에 위치한다. 핵심 제품은 FDA 승인을 받은 Earlens 시스템으로, 고막을 직접 진동시켜 소리를 증폭하는 비수술형 보청기이며, 기존 공기전도 방식 보청기 라인업도 함께 제공한다.",
+    "products_services_ko": "Earlens 시스템(고막을 진동시키는 비수술형 처방 청력 보조기기), 여러 기술 등급에 걸친 기존 공기전도 방식 보청기, Virsono 청력 손실 센터를 통한 청력 검사, 선별검사 및 진단 서비스.",
+    "ko_src": "782336982f8f",
+    "description_de": "Earlens Corp ist ein Medizinprodukteunternehmen, das Hörgeräte über ein landesweites Netzwerk unternehmenseigener Hörverlustzentren (das Virsono-Netzwerk) vertreibt, die sich in unabhängigen HNO-Arztpraxen befinden. Kernangebot ist das von der FDA zugelassene Earlens-System, ein nicht-chirurgisches Hörgerät, das den Schall durch direkte Vibration des Trommelfells verstärkt, ergänzt durch eine vollständige Palette konventioneller Luftleitungs-Hörgeräte.",
+    "products_services_de": "Earlens-System (nicht-chirurgisches, verschreibungspflichtiges Hörgerät, das das Trommelfell in Schwingung versetzt); konventionelle Luftleitungs-Hörgeräte in mehreren Technologiestufen; Audiologie-Dienstleistungen, Screening und Diagnostik über die Virsono-Hörverlustzentren",
+    "de_src": "782336982f8f",
+    "_accession_for_extract": "0001193125-26-472933",
+    "ads_checked": true
+  },
+  {
+    "id": "0002160342",
+    "cik": "0002160342",
+    "company_name": "Fairmount Biotech Opportunities Corp.",
+    "ticker": null,
+    "filing_type": "S-1",
+    "filing_date": "2026-12-02",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-12-02",
+        "sec_accession": "0001104659-26-133855",
+        "details": "S-1"
+      }
+    ],
+    "status": "filed",
+    "description": "Fairmount Biotech Opportunities Corp. (FFM) is a newly formed Cayman Islands blank-check special purpose acquisition company whose sole purpose is to effect a merger, share exchange, asset acquisition or similar business combination with one or more businesses, with a stated focus on the biopharmaceutical industry. It has not yet selected a target, and it does not itself sell any products or services.",
+    "industry": "Special purpose acquisition company (blank-check finance), with a stated focus on biopharmaceuticals",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Fairmount Biotech Opportunities Corp. (FFM)は、ケイマン諸島で新設されたブランクチェック型の特別買収目的会社(SPAC)。唯一の目的は、1社以上の事業との合併、株式交換、資産取得その他これに類する企業結合を行うことで、バイオ医薬品業界を重点分野とする。まだ買収対象は決まっておらず、自ら製品やサービスを販売してはいない。",
+    "ja_src": "e38a605cca02",
+    "description_ko": "Fairmount Biotech Opportunities Corp. (FFM)는 케이맨 제도에 새로 설립된 blank-check 방식의 특수목적회사(SPAC)이다. 목적은 하나 이상의 기업과 합병, 주식교환, 자산 인수 또는 이와 유사한 사업결합을 추진하는 것이며, 바이오의약품 산업에 중점을 두고 있다. 아직 인수 대상을 선정하지 않았으며, 이 회사 자체가 제품이나 서비스를 판매하지는 않는다.",
+    "ko_src": "e38a605cca02",
+    "description_de": "Fairmount Biotech Opportunities Corp. (FFM) ist eine neu gegründete Blank-Check-Zweckgesellschaft (SPAC) mit Sitz auf den Cayman Islands. Ihr alleiniger Zweck ist die Durchführung einer Fusion, eines Anteilstauschs, eines Vermögenserwerbs oder einer ähnlichen Unternehmenszusammenführung mit einem oder mehreren Unternehmen; der angegebene Schwerpunkt liegt auf der Biopharmaindustrie. Ein Zielunternehmen wurde bisher nicht ausgewählt, und die Gesellschaft selbst verkauft keine Produkte oder Dienstleistungen.",
+    "de_src": "e38a605cca02",
+    "_accession_for_extract": "0001104659-26-133855",
+    "ads_checked": true,
+    "price_range_low": 10.0,
+    "price_range_high": 10.0
+  },
+  {
+    "id": "0002095898",
+    "cik": "0002095898",
+    "company_name": "Tongda International Group Co., Ltd",
+    "ticker": null,
+    "filing_type": "F-1",
+    "filing_date": "2025-11-25",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2026-11-20",
+        "sec_accession": "0001099910-26-000317",
+        "details": "REGISTRATION STATEMENT"
+      },
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2025-11-25",
+        "sec_accession": "0001099910-25-000246",
+        "details": "REGISTRATION STATEMENT"
+      }
+    ],
+    "status": "filed",
+    "description": "Tongda International Group Co., Ltd is a Cayman Islands holding company that conducts its business through operating subsidiaries in Mainland China, which it wholly owns without a VIE structure. The excerpt describes the company as a membership-based e-commerce platform, but does not detail the specific products or services it sells.",
+    "industry": "E-commerce (membership-based e-commerce platform)",
+    "proposed_price_low": 5.0,
+    "proposed_price_high": 5.0,
+    "description_ja": "Tongda International Group Co., Ltd。ケイマン諸島の持株会社で、中国本土の完全子会社である事業子会社を通じて事業を行う。VIE構造は採用していない。会員制のEコマースプラットフォームとして説明されているが、具体的な販売商品・サービスの詳細は記載されていない。",
+    "ja_src": "2eed959d7052",
+    "description_ko": "Tongda International Group Co., Ltd는 케이맨 제도 소재 지주회사로, 중국 본토의 운영 자회사를 통해 사업을 영위한다. 이 자회사들은 VIE 구조 없이 전부 소유하고 있다. 원문은 회사를 회원제 전자상거래 플랫폼으로 설명하지만, 구체적인 판매 제품이나 서비스는 밝히지 않았다.",
+    "ko_src": "2eed959d7052",
+    "description_de": "Tongda International Group Co., Ltd ist eine Holdinggesellschaft mit Sitz auf den Cayman-Inseln, die ihre Geschäfte über operative Tochtergesellschaften in der Volksrepublik China betreibt, die sie vollständig und ohne VIE-Struktur hält. Der Auszug beschreibt das Unternehmen als mitgliedschaftsbasierte E-Commerce-Plattform, nennt jedoch keine konkreten Produkte oder Dienstleistungen, die verkauft werden.",
+    "de_src": "2eed959d7052",
+    "_accession_for_extract": "0001099910-26-000317",
+    "ads_checked": true,
+    "price_range_low": 5,
+    "price_range_high": 6
+  },
+  {
+    "id": "0002136246",
+    "cik": "0002136246",
+    "company_name": "BEHNEH Ltd",
+    "ticker": null,
+    "filing_type": "F-1",
+    "filing_date": "2026-11-06",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2026-11-06",
+        "sec_accession": "0001213900-26-116798",
+        "details": "REGISTRATION STATEMENT"
+      }
+    ],
+    "status": "filed",
+    "description": "BEHNEH Ltd is a Singapore-based financial technology company operating as a MAS-licensed money payment institution through its Singapore operating subsidiary, principally providing cross-border payment services including collection on behalf, payment on behalf, brokerage, and foreign exchange conversion. The company has also expanded into advisory, operational, and technology support services for clients establishing regulated financial services businesses.",
+    "products_services": "Cross-border payment services (collection on behalf, payment on behalf, brokerage), international fund transfers and remittance, foreign exchange conversion, and advisory/operational/technology support for regulated financial services businesses.",
+    "industry": "Financial technology (fintech) — cross-border payments and remittance",
+    "shares_outstanding": 25000000,
+    "proposed_price_low": 3.0,
+    "proposed_price_high": 5.0,
+    "description_ja": "BEHNEH Ltd.はシンガポールを拠点とするフィンテック企業で、現地子会社を通じてMAS（シンガポール金融管理局）のマネーペイメント事業者（Money Payment Institution）ライセンスを保有する。主にクロスボーダー決済サービス（代理受取、代理支払、ブローカレッジ、外国為替換算）を提供する。近年は規制対象の金融サービス事業の立ち上げを行う顧客向けに、アドバイザリー、オペレーション、技術支援サービスにも事業を拡大している。",
+    "products_services_ja": "クロスボーダー決済サービス（代理受取、代理支払、ブローカレッジ）、国際送金、外国為替換算、規制対象金融事業向けのアドバイザリー・オペレーション・技術支援。",
+    "ja_src": "1613c1141666",
+    "description_ko": "BEHNEH Ltd는 싱가포르에 기반을 둔 핀테크 기업으로, 싱가포르 운영 자회사를 통해 MAS 라이선스를 보유한 자금이체업(money payment institution)으로 영업한다. 주로 대리 수금, 대리 지급, 중개, 외환 환전을 포함한 국경 간 결제 서비스를 제공한다. 또한 규제 대상 금융서비스 사업을 설립하려는 고객을 대상으로 자문, 운영 및 기술 지원 서비스로도 영역을 넓혔다.",
+    "products_services_ko": "국경 간 결제 서비스(대리 수금, 대리 지급, 중개), 국제 송금, 외환 환전, 규제 금융서비스 사업을 위한 자문·운영·기술 지원.",
+    "ko_src": "1613c1141666",
+    "description_de": "BEHNEH Ltd ist ein in Singapur ansässiges Finanztechnologieunternehmen, das über seine operative Tochtergesellschaft in Singapur als von der MAS lizenziertes Zahlungsinstitut tätig ist. Es erbringt vor allem grenzüberschreitende Zahlungsdienste, darunter Inkasso im Auftrag, Zahlungen im Auftrag, Vermittlung und Devisenumtausch. Zudem hat das Unternehmen sein Angebot um Beratungs-, Betriebs- und technische Unterstützungsleistungen für Kunden erweitert, die regulierte Finanzdienstleistungen aufbauen.",
+    "products_services_de": "Grenzüberschreitende Zahlungsdienste (Inkasso im Auftrag, Zahlungen im Auftrag, Vermittlung), internationale Geldtransfers und Finanztransfers, Devisenumtausch sowie Beratungs-, Betriebs- und technische Unterstützung für regulierte Finanzdienstleister.",
+    "de_src": "1613c1141666",
+    "price_range_low": 3.0,
+    "price_range_high": 5.0
+  },
+  {
+    "id": "0002160422",
+    "cik": "0002160422",
+    "company_name": "Kartoon Studios Acquisition Corp",
+    "ticker": null,
+    "filing_type": "S-1",
+    "filing_date": "2026-11-05",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-11-05",
+        "sec_accession": "0001104659-26-123104",
+        "details": "S-1"
+      }
+    ],
+    "status": "filed",
+    "description": "Kartoon Studios Acquisition Corp. is a special purpose acquisition company formed to pursue a business combination with an operating company in the media and entertainment sector. The vehicle raises capital through an initial public offering with the goal of acquiring or merging with a target business that can benefit from public market access.",
+    "products_services": "As a blank check company, Kartoon Studios Acquisition Corp. does not offer products or services of its own; its purpose is to identify and complete a business combination with a privately held target company.",
+    "industry": "Financial Services – Special Purpose Acquisition Company (SPAC), with a focus on media and entertainment targets",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Kartoon Studios Acquisition Corp.は、メディア・エンターテインメント分野の事業会社との企業結合を目的として設立された特別目的買収会社。新規株式公開（IPO）で資金を調達し、公開市場へのアクセスから恩恵を受ける対象事業の買収または合併を目指す。",
+    "products_services_ja": "ブランクチェック（白紙会社）であるため、自社の製品・サービスは持たない。非公開の対象企業との企業結合を特定し、完了させることが目的。",
+    "ja_src": "a4c75fadb581",
+    "_accession_for_extract": "0001104659-26-123104",
+    "ads_checked": true,
+    "price_range_low": 10.0,
+    "price_range_high": 10.0,
+    "description_ko": "Kartoon Studios Acquisition Corp.는 미디어 및 엔터테인먼트 분야의 운영 기업과 사업결합을 추진하기 위해 설립된 기업인수목적회사(SPAC)이다. 기업공개(IPO)를 통해 자본을 조달하며, 공개시장 접근의 혜택을 누릴 수 있는 대상 기업을 인수하거나 합병하는 것을 목표로 한다.",
+    "products_services_ko": "블랭크체크 회사로서 자체 제품이나 서비스는 제공하지 않으며, 비상장 대상 기업과의 사업결합을 추진하고 완료하는 것이 목적이다.",
+    "ko_src": "a4c75fadb581",
+    "description_de": "Kartoon Studios Acquisition Corp. ist eine Zweckgesellschaft (SPAC), die gegründet wurde, um einen Unternehmenszusammenschluss mit einem operativen Unternehmen aus dem Medien- und Unterhaltungssektor anzustreben. Die Gesellschaft sammelt Kapital über einen Börsengang, mit dem Ziel, ein Zielunternehmen zu übernehmen oder mit ihm zu fusionieren, das vom Zugang zum öffentlichen Kapitalmarkt profitieren kann.",
+    "products_services_de": "Als Blankoscheck-Gesellschaft bietet Kartoon Studios Acquisition Corp. keine eigenen Produkte oder Dienstleistungen an; ihr Zweck ist die Identifizierung und der Abschluss eines Unternehmenszusammenschlusses mit einem privaten Zielunternehmen.",
+    "de_src": "a4c75fadb581"
+  },
+  {
+    "id": "0002048740",
+    "cik": "0002048740",
+    "company_name": "EUROEV Holdings Ltd",
+    "ticker": null,
+    "filing_type": "F-1",
+    "filing_date": "2026-11-10",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2026-11-10",
+        "sec_accession": "0001213900-26-117945",
+        "details": "REGISTRATION STATEMENT"
+      },
+      {
+        "event_type": "effective",
+        "filing_type": "EFFECT",
+        "event_date": "2026-08-24",
+        "sec_accession": "9999999995-26-002740",
+        "details": ""
+      }
+    ],
+    "status": "filed",
+    "description": "EUROEV Holdings Ltd is a British Virgin Islands company that, upon closing of a pending business combination, will own Aiways Automobile Europe GmbH, which imports, distributes, and supports battery electric vehicles sourced from Chinese manufacturer Aiways Shangrao across 16 European countries. The company's distribution operations are currently largely shut down due to suspended manufacturing by its supplier, and it is planning to restart through European assembly and new suppliers.",
+    "products_services": "Battery electric vehicles (BEVs) and related aftersales support, parts, and customer relationship management, plus a technical center in Munich for adapting vehicles to European standards.",
+    "industry": "Automotive – electric vehicle import, distribution, and aftersales services in Europe",
+    "description_ja": "EUROEV Holdings Ltd。英領バージン諸島の会社で、係属中の企業結合の完了時に、Aiways Automobile Europe GmbHを保有する。同社は中国メーカーAiways Shangrao製の電気自動車（BEV）を欧州16カ国で輸入・販売・サポートしている。供給元の製造停止により販売事業は現在ほぼ停止しており、欧州内組立や新規サプライヤーにより再開を計画している。",
+    "products_services_ja": "電気自動車（BEV）および関連のアフターセールス、部品、顧客関係管理。欧州基準への適合を行うミュンヘンの技術センターも運営。",
+    "ja_src": "ca1a872b767d",
+    "_accession_for_extract": "0001213900-26-117945",
+    "ads_checked": true,
+    "description_ko": "EUROEV Holdings Ltd는 영국령 버진아일랜드 회사로, 진행 중인 사업 결합이 완료되면 Aiways Automobile Europe GmbH를 보유하게 된다. 이 회사는 중국 제조사 Aiways Shangrao에서 공급받은 배터리 전기차(BEV)를 유럽 16개국에서 수입, 유통 및 지원한다. 공급사의 제조 중단으로 현재 유통 사업은 대부분 중단된 상태이며, 유럽 내 조립과 신규 공급사를 통해 재가동을 계획하고 있다.",
+    "products_services_ko": "배터리 전기차(BEV) 및 관련 애프터세일즈 지원, 부품, 고객관계관리(CRM), 차량을 유럽 기준에 맞추는 뮌헨 기술센터.",
+    "ko_src": "ca1a872b767d",
+    "description_de": "EUROEV Holdings Ltd ist eine Gesellschaft nach dem Recht der British Virgin Islands, die nach Abschluss einer geplanten Unternehmenszusammenführung die Aiways Automobile Europe GmbH halten wird. Diese importiert, vertreibt und betreut batterieelektrische Fahrzeuge des chinesischen Herstellers Aiways Shangrao in 16 europäischen Ländern. Der Vertrieb ist derzeit weitgehend eingestellt, da der Lieferant die Produktion ausgesetzt hat. Das Unternehmen plant einen Neustart über eine Montage in Europa und neue Zulieferer.",
+    "products_services_de": "Batterieelektrische Fahrzeuge (BEV) sowie zugehöriger After-Sales-Service, Ersatzteile und Kundenbeziehungsmanagement, außerdem ein technisches Zentrum in München zur Anpassung der Fahrzeuge an europäische Standards.",
+    "de_src": "ca1a872b767d"
+  },
+  {
+    "id": "0001907709",
+    "cik": "0001907709",
+    "company_name": "vVARDIS Holding AG",
+    "ticker": null,
+    "filing_type": "F-1/A",
+    "filing_date": "2026-10-09",
+    "events": [
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-11-06",
+        "sec_accession": "0001140361-26-042406",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2026-10-09",
+        "sec_accession": "0001140361-26-039234",
+        "details": "F-1"
+      }
+    ],
+    "status": "amended",
+    "description": "vVARDIS Holding AG is a healthcare company whose proprietary peptide-enabled Curodont® platform is positioned as a clinically validated, drill-free treatment for early-stage cavities that aims to stop decay progression and repair enamel. Its flagship products, Curodont® Repair Fluoride Plus (sold in the U.S. as an OTC drug) and Curodont® Repair (sold in other markets), generated $30.2 million in net revenue for 2025.",
+    "products_services": "Curodont® Repair Fluoride Plus and Curodont® Repair, peptide-containing dental formulations for treating early-stage cavities (tooth decay).",
+    "industry": "Dental healthcare / dental products (oral care and restorative dentistry).",
+    "shares_outstanding": 182285006,
+    "description_ja": "vVARDIS Holding AG はヘルスケア企業で、独自のペプチド技術を用いた Curodont® プラットフォームを展開する。初期段階のう蝕（虫歯）に対し、ドリルを使わずに、う蝕の進行を止め、エナメル質を修復することを狙う治療法として位置づけられ、臨床的な検証を謳う。主力製品の Curodont® Repair Fluoride Plus（米国では OTC 医薬品として販売）と Curodont® Repair（その他の市場で販売）により、2025 年の純売上高は 3,020 万ドルだった。",
+    "products_services_ja": "Curodont® Repair Fluoride Plus および Curodont® Repair。初期段階のう蝕（虫歯）の治療に用いるペプチド配合の歯科用製剤。",
+    "ja_src": "e50b305b927f",
+    "description_ko": "vVARDIS Holding AG는 독자적인 펩타이드 기반 Curodont® 플랫폼을 보유한 헬스케어 기업이다. 이 플랫폼은 드릴 없이 초기 충치를 치료하며 임상적으로 검증되었다고 평가되며, 충치 진행을 멈추고 법랑질을 회복하는 것을 목표로 한다. 대표 제품인 Curodont® Repair Fluoride Plus(미국에서는 OTC 의약품으로 판매)와 Curodont® Repair(기타 시장에서 판매)는 2025년 순매출 $30.2 million을 기록했다.",
+    "products_services_ko": "Curodont® Repair Fluoride Plus 및 Curodont® Repair, 초기 충치(치아 우식증) 치료용 펩타이드 함유 치과용 제제.",
+    "ko_src": "e50b305b927f",
+    "description_de": "vVARDIS Holding AG ist ein Gesundheitsunternehmen, dessen proprietäre, peptidgestützte Curodont®-Plattform als klinisch validierte, bohrfreie Behandlung für Frühkaries positioniert ist, die das Fortschreiten von Karies stoppen und den Zahnschmelz reparieren soll. Die Hauptprodukte Curodont® Repair Fluoride Plus (in den USA als rezeptfreies Arzneimittel vertrieben) und Curodont® Repair (in anderen Märkten vertrieben) erzielten im Jahr 2025 einen Nettoumsatz von 30,2 Mio. US-Dollar.",
+    "products_services_de": "Curodont® Repair Fluoride Plus und Curodont® Repair, peptidhaltige Zahnpflegeformulierungen zur Behandlung von Frühkaries (Zahnzersetzung).",
+    "de_src": "e50b305b927f"
+  },
+  {
+    "id": "0002130357",
+    "cik": "0002130357",
+    "company_name": "Anthropic, PBC",
+    "ticker": null,
+    "filing_type": "S-1",
+    "filing_date": "2026-10-26",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-10-26",
+        "sec_accession": "0001628280-26-067168",
+        "details": "S-1"
+      }
+    ],
+    "status": "filed",
+    "_accession_for_extract": "0001628280-26-067168",
+    "description": "Anthropic, PBC is an AI safety and research company that develops frontier large language models, with a mission to build reliable, interpretable, and steerable AI systems. It operates as a public benefit corporation, balancing commercial growth with a commitment to responsible AI development for the long-term benefit of humanity.",
+    "products_services": "Claude family of AI models and assistants, Claude API and developer platform, enterprise AI solutions, and AI safety research.",
+    "industry": "Artificial Intelligence and Software",
+    "description_ja": "Anthropic, PBCは、フロンティア大規模言語モデルを開発するAI安全性・研究企業。信頼性、解釈可能性、制御可能性の高いAIシステムの構築を使命とする。公益法人(PBC)として、商業的成長と人類の長期的利益のための責任あるAI開発の両立を目指す。",
+    "products_services_ja": "ClaudeファミリーのAIモデルおよびアシスタント、Claude APIおよび開発者向けプラットフォーム、企業向けAIソリューション、AI安全性研究。",
+    "ja_src": "abb0475fd182",
+    "description_ko": "Anthropic, PBC는 프런티어 대규모 언어모델을 개발하는 AI 안전 및 연구 기업으로, 신뢰할 수 있고 해석 가능하며 제어 가능한 AI 시스템을 구축하는 것을 사명으로 한다. 공익법인(PBC)으로 운영되며, 상업적 성장과 인류의 장기적 이익을 위한 책임 있는 AI 개발을 균형 있게 추구한다.",
+    "products_services_ko": "Claude 계열 AI 모델 및 어시스턴트, Claude API 및 개발자 플랫폼, 기업용 AI 솔루션, AI 안전 연구.",
+    "ko_src": "abb0475fd182",
+    "description_de": "Anthropic, PBC ist ein Unternehmen für KI-Sicherheit und -Forschung, das große Sprachmodelle der neuesten Generation entwickelt, mit dem Ziel, zuverlässige, interpretierbare und steuerbare KI-Systeme zu schaffen. Das Unternehmen ist als Public Benefit Corporation organisiert und verbindet kommerziellen Wachstum mit einer Verpflichtung zur verantwortungsvollen KI-Entwicklung zum langfristigen Nutzen der Menschheit.",
+    "products_services_de": "Claude-Familie von KI-Modellen und Assistenten, Claude API und Entwicklerplattform, KI-Lösungen für Unternehmen sowie KI-Sicherheitsforschung.",
+    "de_src": "abb0475fd182"
+  },
+  {
+    "id": "0002142627",
+    "cik": "0002142627",
+    "company_name": "BHAV Acquisition Corp II",
+    "ticker": null,
+    "filing_type": "S-1",
+    "filing_date": "2026-09-30",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-09-30",
+        "sec_accession": "0001213900-26-104979",
+        "details": "REGISTRATION STATEMENT"
+      }
+    ],
+    "status": "filed",
+    "_accession_for_extract": "0001213900-26-104979",
+    "description": "BHAV Acquisition Corp II is a special purpose acquisition company (SPAC) formed to effect a merger, share exchange, asset acquisition, or similar business combination with one or more operating businesses. As a blank-check company, it has no commercial operations of its own and seeks to identify and complete a business combination with a target company, typically following an initial public offering.",
+    "products_services": "None; as a blank-check SPAC, the company offers no products or services and its sole purpose is to identify and complete a business combination with a privately held target business.",
+    "industry": "Financial Services – Special Purpose Acquisition Companies (Blank Check Shell Companies)",
+    "description_ja": "BHAV Acquisition Corp II는 하나 이상의 영업 기업과 합병, 주식 교환, 자산 인수 또는 이와 유사한 사업 결합을 목적으로 설립된 특수목적회사(SPAC)다. 자체 영업활동이 없는 블랭크체크 회사로, 일반적으로 기업공개(IPO) 이후 대상 기업을 찾아 사업 결합을 완료하는 것을 목표로 한다.",
+    "products_services_ja": "없음. 블랭크체크 SPAC으로서 제품이나 서비스를 제공하지 않으며, 유일한 목적은 비상장 대상 기업과의 사업 결합을 발굴하고 완료하는 것이다.",
+    "ja_src": "c264ce42e8eb",
+    "description_ko": "BHAV Acquisition Corp II는 하나 이상의 영업 기업과 합병, 주식 교환, 자산 인수 또는 이와 유사한 사업 결합을 추진하기 위해 설립된 기업인수목적회사(SPAC)이다. 자체 영업 활동이 없는 백지수표(blank-check) 회사로서, 일반적으로 기업공개(IPO) 이후 대상 기업을 찾아 사업 결합을 완료하는 것을 목표로 한다.",
+    "products_services_ko": "없음. 백지수표 SPAC으로서 제품이나 서비스를 제공하지 않으며, 유일한 목적은 비상장 대상 기업과의 사업 결합을 발굴하고 완료하는 것이다.",
+    "ko_src": "c264ce42e8eb",
+    "description_de": "BHAV Acquisition Corp II ist eine Special Purpose Acquisition Company (SPAC), die zum Zweck einer Fusion, eines Anteilstauschs, eines Vermögenserwerbs oder einer ähnlichen Unternehmenszusammenführung mit einem oder mehreren operativen Unternehmen gegründet wurde. Als Blankoscheck-Gesellschaft hat sie keine eigenen operativen Geschäftstätigkeiten und strebt an, nach einem Börsengang eine Unternehmenszusammenführung mit einem Zielunternehmen zu vollziehen.",
+    "products_services_de": "Keine; als Blankoscheck-SPAC bietet das Unternehmen keine Produkte oder Dienstleistungen an. Sein einziger Zweck ist die Identifizierung und der Abschluss einer Unternehmenszusammenführung mit einem privaten Zielunternehmen.",
+    "de_src": "c264ce42e8eb"
+  },
+  {
+    "id": "0001934387",
+    "cik": "0001934387",
+    "company_name": "CGL Logistics Holdings Ltd",
+    "ticker": null,
+    "filing_type": "F-1/A",
+    "filing_date": "2025-10-23",
+    "events": [
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-09-29",
+        "sec_accession": "0001493152-26-044699",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-09-04",
+        "sec_accession": "0001493152-26-041504",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-04-17",
+        "sec_accession": "0001493152-26-017168",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-04-02",
+        "sec_accession": "0001493152-26-014805",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-03-30",
+        "sec_accession": "0001493152-26-013468",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-03-19",
+        "sec_accession": "0001493152-26-011571",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-03-02",
+        "sec_accession": "0001493152-26-008488",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-02-02",
+        "sec_accession": "0001493152-26-004679",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2025-12-12",
+        "sec_accession": "0001493152-25-027531",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2025-10-23",
+        "sec_accession": "0001493152-25-019107",
+        "details": "F-1"
+      }
+    ],
+    "status": "amended",
+    "_accession_for_extract": "0001493152-26-044699",
+    "description": "CGL Logistics Holdings Ltd is planning an IPO, and this excerpt includes a table of contents and boilerplate prospectus language. The excerpt references freight forwarding logistics in China and Hong Kong, but does not explicitly describe the company's own business or products.",
+    "industry": "Freight forwarding logistics (inferred from a section heading referencing the freight forwarding logistics industry in China and Hong Kong)",
+    "description_ja": "CGL Logistics Holdings Ltd는 IPO를 계획하고 있으며, 이 발췌문에는 목차와 목론서의 일반 문구가 포함되어 있다. 중국과 홍콩의 화물 운송 주선 물류를 언급하지만, 회사 자체의 사업이나 제품은 명시적으로 설명하지 않는다.",
+    "ja_src": "dd5845e679e5",
+    "description_ko": "CGL Logistics Holdings Ltd는 기업공개를 추진 중이며, 이 발췌문에는 목차와 일반적인 투자설명서 문구가 포함되어 있다. 중국과 홍콩의 화물 운송주선 물류에 대해 언급하고 있으나, 회사 자체의 사업이나 제품은 명시적으로 설명하지 않는다.",
+    "ko_src": "dd5845e679e5",
+    "description_de": "CGL Logistics Holdings Ltd plant einen Börsengang. Dieser Auszug enthält ein Inhaltsverzeichnis und standardisierte Prospektformulierungen. Der Auszug verweist auf Speditionslogistik in China und Hongkong, beschreibt jedoch nicht explizit das eigene Geschäft oder die Produkte des Unternehmens.",
+    "de_src": "dd5845e679e5"
+  },
+  {
+    "id": "0002143060",
+    "cik": "0002143060",
+    "company_name": "Essential Minerals Acquisition Corp",
+    "ticker": null,
+    "filing_type": "S-1/A",
+    "filing_date": "2026-08-24",
+    "events": [
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2026-10-01",
+        "sec_accession": "0001185185-26-004457",
+        "details": "FORM S-1/A"
+      },
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-08-24",
+        "sec_accession": "0001185185-26-003690",
+        "details": "FORM S-1"
+      }
+    ],
+    "status": "amended",
+    "_accession_for_extract": "0001185185-26-004457",
+    "description": "Essential Minerals Acquisition Corp. is a special purpose acquisition company formed to identify and merge with a business in the critical minerals and natural resources sector. The company intends to leverage its capital and management expertise to pursue an attractive business combination that supports the growing global demand for essential materials.",
+    "products_services": "As a blank-check company, Essential Minerals Acquisition Corp. does not currently offer products or services; its activity consists of identifying, evaluating, and completing a business combination with an operating company in the minerals sector.",
+    "industry": "Financial Services — Special Purpose Acquisition Companies (SPACs), with a focus on Mining and Critical Minerals",
+    "description_ja": "Essential Minerals Acquisition Corp.는 핵심 광물 및 천연자원 분야의 기업과 합병하기 위해 설립된 특수목적회사(SPAC)다. 자본과 경영 전문성을 활용해 필수 소재에 대한 글로벌 수요 증가에 부응하는 매력적인 사업 결합을 추진할 계획이다.",
+    "products_services_ja": "블랭크체크 회사로서 현재 제품이나 서비스를 제공하지 않으며, 광물 분야 영업 기업을 발굴, 평가하고 사업 결합을 완료하는 것이 주된 활동이다.",
+    "ja_src": "0846be49b92d",
+    "description_ko": "Essential Minerals Acquisition Corp.는 핵심 광물 및 천연자원 분야의 기업과 합병하기 위해 설립된 기업인수목적회사이다. 자본과 경영 전문성을 활용해 증가하는 글로벌 필수 소재 수요에 부응하는 매력적인 사업 결합을 추진하는 것을 목표로 한다.",
+    "products_services_ko": "백지수표 회사인 Essential Minerals Acquisition Corp.는 현재 제품이나 서비스를 제공하지 않으며, 광물 분야 영업 기업과의 사업 결합을 발굴, 평가 및 완료하는 활동을 수행한다.",
+    "ko_src": "0846be49b92d",
+    "description_de": "Essential Minerals Acquisition Corp. ist eine Special Purpose Acquisition Company, die gegründet wurde, um ein Unternehmen im Sektor kritische Mineralien und natürliche Ressourcen zu identifizieren und mit ihm zu fusionieren. Das Unternehmen beabsichtigt, sein Kapital und seine Managementerfahrung zu nutzen, um eine attraktive Unternehmenszusammenführung zu verfolgen, die der wachsenden globalen Nachfrage nach wesentlichen Rohstoffen gerecht wird.",
+    "products_services_de": "Als Blankoscheck-Gesellschaft bietet Essential Minerals Acquisition Corp. derzeit keine Produkte oder Dienstleistungen an; ihre Tätigkeit besteht in der Identifizierung, Bewertung und dem Abschluss einer Unternehmenszusammenführung mit einem operativen Unternehmen im Mineraliensektor.",
+    "de_src": "0846be49b92d"
+  },
+  {
+    "id": "0001851535",
+    "cik": "0001851535",
+    "company_name": "Lannister Mining Corp.",
+    "ticker": null,
+    "filing_type": "F-1/A",
+    "filing_date": "2024-07-31",
+    "events": [
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-09-17",
+        "sec_accession": "0001213900-26-100639",
+        "details": "AMENDMENT NO. 13 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-07-22",
+        "sec_accession": "0001213900-26-080457",
+        "details": "AMENDMENT NO. 12 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-05-29",
+        "sec_accession": "0001213900-26-062964",
+        "details": "AMENDMENT NO. 11 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-05-21",
+        "sec_accession": "0001213900-26-060110",
+        "details": "AMENDMENT NO. 10 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-05-11",
+        "sec_accession": "0001213900-26-054149",
+        "details": "AMENDMENT NO. 9 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-03-17",
+        "sec_accession": "0001213900-26-028599",
+        "details": "AMENDMENT NO. 8 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-03-06",
+        "sec_accession": "0001213900-26-024781",
+        "details": "AMENDMENT NO. 7 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-02-12",
+        "sec_accession": "0001213900-26-015533",
+        "details": "AMENDMENT NO. 6 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2025-12-12",
+        "sec_accession": "0001213900-25-121192",
+        "details": "AMENDMENT NO. 5 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2025-10-21",
+        "sec_accession": "0001213900-25-100907",
+        "details": "AMENDMENT NO. 4 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2025-08-05",
+        "sec_accession": "0001213900-25-072122",
+        "details": "AMENDMENT NO. 3 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2025-06-10",
+        "sec_accession": "0001213900-25-053154",
+        "details": "AMENDMENT NO. 2 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2025-05-02",
+        "sec_accession": "0001213900-25-039123",
+        "details": "AMENDMENT NO. 1 TO FORM F-1"
+      },
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2024-07-31",
+        "sec_accession": "0001013762-24-003297",
+        "details": "REGISTRATION STATEMENT"
+      }
+    ],
+    "status": "amended",
+    "_accession_for_extract": "0001213900-26-100639",
+    "description": "Lannister Mining Corp. is an emerging mining company preparing for its initial public offering, focused on the responsible exploration, extraction, and development of mineral resources. The company aims to deliver long-term value to investors through disciplined operations, sustainable practices, and a growth-oriented project pipeline.",
+    "products_services": "Mineral exploration, mine development and operation, and the production and sale of extracted mineral resources.",
+    "industry": "Mining and Metals",
+    "description_ja": "Lannister Mining Corp.는 기업공개(IPO)를 준비 중인 신생 광업 기업으로, 광물 자원의 책임 있는 탐사, 채굴 및 개발에 주력한다. 엄격한 운영, 지속 가능한 관행, 성장 지향적인 프로젝트 파이프라인을 통해 투자자에게 장기적 가치를 제공하는 것을 목표로 한다.",
+    "products_services_ja": "광물 탐사, 광산 개발 및 운영, 채굴된 광물 자원의 생산 및 판매.",
+    "ja_src": "e40ccd107fd2",
+    "description_ko": "Lannister Mining Corp.는 기업공개를 준비 중인 신생 광업 회사로, 광물 자원의 책임 있는 탐사, 채굴 및 개발에 주력한다. 규율 있는 운영, 지속가능한 관행, 성장 지향적 프로젝트 파이프라인을 통해 투자자에게 장기적 가치를 제공하는 것을 목표로 한다.",
+    "products_services_ko": "광물 탐사, 광산 개발 및 운영, 채굴된 광물 자원의 생산 및 판매.",
+    "ko_src": "e40ccd107fd2",
+    "description_de": "Lannister Mining Corp. ist ein aufstrebendes Bergbauunternehmen, das sich auf einen Börsengang vorbereitet und sich auf die verantwortungsvolle Exploration, Gewinnung und Erschließung von Rohstoffen konzentriert. Das Unternehmen strebt an, Anlegern durch disziplinierte Geschäftstätigkeit, nachhaltige Praktiken und eine wachstumsorientierte Projektpipeline langfristigen Wert zu bieten.",
+    "products_services_de": "Rohstoffexploration, Minenerschließung und -betrieb sowie Produktion und Verkauf gewonnener Mineralrohstoffe.",
+    "de_src": "e40ccd107fd2"
+  },
+  {
+    "id": "0001875655",
+    "cik": "0001875655",
+    "company_name": "AEI CapForce II Investment Corp",
+    "ticker": null,
+    "filing_type": "S-1/A",
+    "filing_date": "2021-09-07",
+    "events": [
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2026-09-22",
+        "sec_accession": "0001493152-26-043710",
+        "details": "S-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2026-08-03",
+        "sec_accession": "0001493152-26-035799",
+        "details": "S-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2026-07-24",
+        "sec_accession": "0001493152-26-034547",
+        "details": "S-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2026-06-05",
+        "sec_accession": "0001493152-26-027440",
+        "details": "S-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2026-04-21",
+        "sec_accession": "0001493152-26-018272",
+        "details": "S-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2025-12-16",
+        "sec_accession": "0001493152-25-027942",
+        "details": "S-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2025-09-26",
+        "sec_accession": "0001493152-25-015023",
+        "details": "S-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2025-08-07",
+        "sec_accession": "0001641172-25-022548",
+        "details": "S-1/A"
+      },
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2024-07-30",
+        "sec_accession": "0001493152-24-029587",
+        "details": ""
+      },
+      {
+        "event_type": "withdrawal",
+        "filing_type": "RW",
+        "event_date": "2024-07-25",
+        "sec_accession": "0001493152-24-029004",
+        "details": ""
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2024-07-12",
+        "sec_accession": "0001493152-24-027026",
+        "details": ""
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2023-04-24",
+        "sec_accession": "0001493152-23-013360",
+        "details": ""
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2023-02-21",
+        "sec_accession": "0001493152-23-005648",
+        "details": ""
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2022-10-20",
+        "sec_accession": "0001493152-22-028924",
+        "details": ""
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2022-07-07",
+        "sec_accession": "0001493152-22-018835",
+        "details": ""
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2021-12-08",
+        "sec_accession": "0001493152-21-030810",
+        "details": ""
+      },
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2021-09-07",
+        "sec_accession": "0001493152-21-022092",
+        "details": ""
+      }
+    ],
+    "status": "amended",
+    "_accession_for_extract": "0001493152-26-043710",
+    "description": "AEI CapForce II Investment Corp. is a closed-end, non-diversified investment company organized as a business development company that seeks to generate current income and capital appreciation by investing in privately held middle-market companies. The company is part of the AEI CapForce II platform, which focuses on providing debt and equity financing to growing businesses across a range of industries.",
+    "products_services": "Senior secured loans, unitranche and subordinated debt financing, and equity co-investments provided to middle-market companies; managed investment advisory services through its affiliated adviser.",
+    "industry": "Financial Services – Asset Management / Business Development Companies (Private Credit)",
+    "description_ja": "AEI CapForce II Investment Corp.는 비공개 중견기업에 투자해 현재 수익과 자본 이득을 추구하는 사업개발회사(BDC)로 조직된 폐쇄형 비다각화 투자회사다. 다양한 업종의 성장 기업에 부채 및 지분 자금을 제공하는 AEI CapForce II 플랫폼의 일부다.",
+    "products_services_ja": "중견기업에 제공하는 선순위 담보대출, 유니트랜치 및 후순위 채무 금융, 지분 공동투자. 계열 투자자문사를 통한 투자자문 서비스 운영.",
+    "ja_src": "e6ccf68a4b36",
+    "description_ko": "AEI CapForce II Investment Corp.는 중견기업에 투자하여 현재 수익과 자본 증식을 추구하는 폐쇄형 비분산 투자회사로, 사업개발회사(BDC) 형태로 조직되어 있다. AEI CapForce II 플랫폼의 일부로서, 다양한 산업의 성장 기업에 대출 및 지분 금융을 제공한다.",
+    "products_services_ko": "중견기업에 제공하는 선순위 담보대출, 유니트랜치 및 후순위 채무 금융, 지분 공동투자; 계열 자문사를 통한 투자자문 서비스.",
+    "ko_src": "e6ccf68a4b36",
+    "description_de": "AEI CapForce II Investment Corp. ist eine geschlossene, nicht diversifizierte Investmentgesellschaft, organisiert als Business Development Company, die laufende Erträge und Kapitalwachstum durch Investitionen in private Unternehmen des Mittelstands erzielen will. Die Gesellschaft gehört zur Plattform AEI CapForce II, die wachsenden Unternehmen in verschiedenen Branchen Fremd- und Eigenkapitalfinanzierung bereitstellt.",
+    "products_services_de": "Besicherte Senior-Darlehen, Unitranche- und nachrangige Fremdfinanzierung sowie Eigenkapital-Co-Investments für Unternehmen des Mittelstands; verwaltete Anlageberatungsdienste über den verbundenen Berater.",
+    "de_src": "e6ccf68a4b36"
+  },
+  {
+    "id": "0002099952",
+    "cik": "0002099952",
+    "company_name": "Star Integratia Ltd",
+    "ticker": null,
+    "filing_type": "F-1/A",
+    "filing_date": "2026-06-08",
+    "events": [
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-09-17",
+        "sec_accession": "0001493152-26-043076",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-09-04",
+        "sec_accession": "0001493152-26-041482",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2026-06-08",
+        "sec_accession": "0001493152-26-027699",
+        "details": "F-1"
+      }
+    ],
+    "status": "amended",
+    "_accession_for_extract": "0001493152-26-043076",
+    "description": "Star Integratia Limited is a Cayman Islands holding company with no material operations of its own, conducting its business through its Singapore subsidiary All Best App Pte. Ltd. The excerpt does not describe the specific products or services the company sells.",
+    "description_ja": "Star Integratia Limited는 케이맨 제도의 지주회사로, 자체적인 중요 영업은 없으며 싱가포르 자회사 All Best App Pte. Ltd.를 통해 사업을 영위한다. 이 발췌문은 회사가 판매하는 구체적인 제품이나 서비스를 설명하지 않는다.",
+    "ja_src": "ebb5f2f77754",
+    "description_ko": "Star Integratia Limited는 케이맨 제도의 지주회사로, 자체적인 실질 영업은 없으며 싱가포르 자회사 All Best App Pte. Ltd.를 통해 사업을 수행한다. 원문에는 회사가 판매하는 구체적인 제품이나 서비스가 설명되어 있지 않다.",
+    "ko_src": "ebb5f2f77754",
+    "description_de": "Star Integratia Limited ist eine Holdinggesellschaft mit Sitz auf den Cayman-Inseln ohne eigene wesentliche Geschäftstätigkeit. Sie führt ihr Geschäft über ihre Tochtergesellschaft All Best App Pte. Ltd. in Singapur. Der Auszug beschreibt nicht die konkreten Produkte oder Dienstleistungen des Unternehmens.",
+    "de_src": "ebb5f2f77754"
+  },
+  {
+    "id": "0001998284",
+    "cik": "0001998284",
+    "company_name": "Jingrui Wang Pu Holdings Group Ltd.",
+    "ticker": null,
+    "filing_type": "F-1",
+    "filing_date": "2025-03-18",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2026-09-08",
+        "sec_accession": "0001104659-26-105582",
+        "details": "F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2025-08-15",
+        "sec_accession": "0001104659-25-079174",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2025-04-21",
+        "sec_accession": "0001104659-25-036688",
+        "details": "F-1/A"
+      },
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2025-03-18",
+        "sec_accession": "0001104659-25-024588",
+        "details": "FORM F-1"
+      }
+    ],
+    "status": "filed",
+    "_accession_for_extract": "0001104659-26-105582",
+    "description": "Jingrui Wang Pu Holdings Group Ltd. is a Cayman Islands holding company that, through its PRC operating entities, wholesales and retails branded electric appliances (such as air-conditioners, refrigerators, televisions, and washers) through ten retail stores and 22 wholesale distributor customers. It also provides after-sales maintenance and repair services, business consulting services to electric appliance businesses, and leases excess mall space to small businesses.",
+    "products_services": "Electric appliances (air-conditioners, refrigerators, televisions, washers, dryers, dishwashers, range hoods, electric water kettles, food processors, rice cookers) sold via retail and wholesale; after-sales maintenance and repair services; business strategy, marketing and store management consulting; rental of retail space.",
+    "industry": "Consumer electric appliances (wholesale and retail distribution)",
+    "description_ja": "Jingrui Wang Pu Holdings Group Ltd.는 케이맨 제도의 지주회사로, 중국 현지 영업 법인을 통해 10개 소매점과 22개 도매 거래처를 통해 에어컨, 냉장고, TV, 세탁기 등 브랜드 가전제품을 도매 및 소매한다. 또한 애프터서비스 및 수리 서비스, 가전 사업자를 위한 경영 컨설팅을 제공하며, 남는 쇼핑몰 공간을 소규모 사업자에게 임대한다.",
+    "products_services_ja": "가전제품(에어컨, 냉장고, TV, 세탁기, 건조기, 식기세척기, 레인지후드, 전기주전자, 푸드프로세서, 밥솥)의 소매 및 도매 판매, 애프터서비스 및 수리 서비스, 사업 전략·마케팅·매장 운영 컨설팅, 소매 공간 임대.",
+    "ja_src": "74272e6e4e10",
+    "description_ko": "Jingrui Wang Pu Holdings Group Ltd.는 케이맨 제도의 지주회사로, 중국 현지 영업 법인을 통해 10개의 소매점과 22개의 도매 유통업체 고객을 대상으로 에어컨, 냉장고, 텔레비전, 세탁기 등 브랜드 가전제품을 도매 및 소매한다. 또한 애프터서비스 유지보수 및 수리 서비스, 가전 사업체를 위한 경영 컨설팅을 제공하며, 남는 쇼핑몰 공간을 소규모 사업자에게 임대한다.",
+    "products_services_ko": "가전제품(에어컨, 냉장고, 텔레비전, 세탁기, 건조기, 식기세척기, 레인지후드, 전기주전자, 푸드프로세서, 전기밥솥)의 소매 및 도매 판매; 애프터서비스 유지보수 및 수리 서비스; 사업 전략, 마케팅, 매장 운영 컨설팅; 소매 공간 임대.",
+    "ko_src": "74272e6e4e10",
+    "description_de": "Jingrui Wang Pu Holdings Group Ltd. ist eine Holdinggesellschaft auf den Cayman-Inseln, die über ihre operativen Einheiten in der VR China Markenelektrogeräte (etwa Klimaanlagen, Kühlschränke, Fernseher und Waschmaschinen) über zehn Einzelhandelsgeschäfte und 22 Großhandelskunden vertreibt. Zudem bietet sie Kundendienst sowie Wartungs- und Reparaturleistungen, Unternehmensberatung für Elektrogerätehändler an und vermietet überschüssige Ladenflächen in Einkaufszentren an Kleinunternehmen.",
+    "products_services_de": "Elektrogeräte (Klimaanlagen, Kühlschränke, Fernseher, Waschmaschinen, Trockner, Geschirrspüler, Dunstabzugshauben, elektrische Wasserkocher, Küchenmaschinen, Reiskocher) im Einzel- und Großhandel; Kundendienst sowie Wartungs- und Reparaturleistungen; Beratung zu Geschäftsstrategie, Marketing und Filialmanagement; Vermietung von Verkaufsflächen.",
+    "de_src": "74272e6e4e10"
+  },
+  {
+    "id": "0002131072",
+    "cik": "0002131072",
+    "company_name": "Harbour Island Acquisition Corp. I",
+    "ticker": null,
+    "filing_type": "S-1",
+    "filing_date": "2026-09-09",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-09-09",
+        "sec_accession": "0001213900-26-098404",
+        "details": "REGISTRATION STATEMENT"
+      }
+    ],
+    "status": "filed",
+    "_accession_for_extract": "0001213900-26-098404",
+    "description": "Harbour Island Acquisition Corp. is a special purpose acquisition company (SPAC) formed to effect a merger, share exchange, asset acquisition, or similar business combination with one or more operating businesses. As a blank-check company, it has no commercial operations of its own and is pursuing an initial public offering to raise capital for a future target acquisition.",
+    "products_services": "No operating products or services; the company's sole purpose is to identify and complete a business combination with a privately held target company.",
+    "industry": "Financial Services – Blank Check Companies (SPACs)",
+    "description_ja": "Harbour Island Acquisition Corp.는 하나 이상의 영업 기업과 합병, 주식 교환, 자산 인수 또는 이와 유사한 사업 결합을 목적으로 설립된 특수목적회사(SPAC)다. 자체 영업활동이 없는 블랭크체크 회사로, 향후 인수 대상을 위한 자금을 조달하기 위해 기업공개(IPO)를 추진하고 있다.",
+    "products_services_ja": "운영 중인 제품이나 서비스는 없으며, 유일한 목적은 비상장 대상 기업과의 사업 결합을 발굴하고 완료하는 것이다.",
+    "ja_src": "ea27b35645f1",
+    "description_ko": "Harbour Island Acquisition Corp.는 하나 이상의 운영 사업체와 합병, 주식 교환, 자산 인수 또는 이와 유사한 사업 결합을 실행하기 위해 설립된 기업인수목적회사(SPAC)이다. 블랭크체크 회사로서 자체 영업 활동은 없으며, 향후 대상 기업 인수를 위한 자금을 조달하고자 기업공개를 추진하고 있다.",
+    "products_services_ko": "운영 중인 제품이나 서비스는 없다. 회사의 유일한 목적은 비상장 대상 기업을 찾아 사업 결합을 완료하는 것이다.",
+    "ko_src": "ea27b35645f1",
+    "description_de": "Harbour Island Acquisition Corp. ist eine Special Purpose Acquisition Company (SPAC), die gegründet wurde, um eine Fusion, einen Anteilstausch, einen Vermögenserwerb oder eine ähnliche Unternehmenszusammenführung mit einem oder mehreren operativen Unternehmen durchzuführen. Als Blankoscheck-Gesellschaft verfügt sie über keine eigene operative Geschäftstätigkeit und strebt einen Börsengang an, um Kapital für eine künftige Zielakquisition aufzunehmen.",
+    "products_services_de": "Keine operativen Produkte oder Dienstleistungen; der alleinige Zweck des Unternehmens ist die Identifizierung und der Abschluss einer Unternehmenszusammenführung mit einem privaten Zielunternehmen.",
+    "de_src": "ea27b35645f1"
+  },
+  {
+    "id": "0002120528",
+    "cik": "0002120528",
+    "company_name": "Kainan Holding Group Ltd",
+    "ticker": null,
+    "filing_type": "F-1",
+    "filing_date": "2026-08-31",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2026-08-31",
+        "sec_accession": "0001575872-26-000634",
+        "details": "FORM F-1"
+      }
+    ],
+    "status": "filed",
+    "_accession_for_extract": "0001575872-26-000634",
+    "description": "Kainan Holding Group Ltd is a workforce and human resources management provider that sources, recruits, deploys and manages legally employed casual and skilled temporary workers for corporate customers in manufacturing, construction and service industries across Malaysia. Revenue is earned under service contracts, recognized over time based on confirmed worker attendance and hours at agreed workday rates.",
+    "products_services": "Workforce sourcing, recruitment, deployment and ongoing management of casual and skilled temporary workers, including onboarding, worker management and compliance support for corporate clients.",
+    "industry": "Human resources and workforce management (staffing/manpower services) in Malaysia",
+    "description_ja": "Kainan Holding Group Ltd는 말레이시아 내 제조, 건설 및 서비스 산업의 기업 고객을 위해 임시직 및 숙련 임시 근로자를 합법적으로 소싱, 채용, 배치 및 관리하는 인력 관리 제공업체다. 수익은 서비스 계약에 따라 발생하며, 확인된 근로자 출근 및 근로 시간과 합의된 일일 근로 단가를 기준으로 기간에 걸쳐 인식된다.",
+    "products_services_ja": "임시직 및 숙련 임시 근로자의 소싱, 채용, 배치 및 지속적 관리. 기업 고객을 위한 온보딩, 근로자 관리 및 컴플라이언스 지원 포함.",
+    "ja_src": "82953b5bec67",
+    "description_ko": "Kainan Holding Group Ltd.는 말레이시아에서 제조, 건설 및 서비스 산업의 기업 고객을 위해 합법적으로 고용된 일용직 및 숙련 임시 근로자를 확보, 채용, 배치 및 관리하는 인력 및 인사관리 업체이다. 수익은 서비스 계약에 따라 발생하며, 확인된 근로자 출근 및 근로 시간에 합의된 근무일 단가를 곱하여 시간의 경과에 따라 인식된다.",
+    "products_services_ko": "일용직 및 숙련 임시 근로자의 인력 확보, 채용, 배치 및 지속적 관리; 기업 고객을 위한 온보딩, 근로자 관리 및 컴플라이언스 지원.",
+    "ko_src": "82953b5bec67",
+    "description_de": "Kainan Holding Group Ltd ist ein Anbieter von Personal- und Humanressourcenmanagement, der in Malaysia für Unternehmenskunden aus Industrie, Bauwesen und Dienstleistungsbranchen gesetzeskonform Gelegenheits- und Fachkräfte auf Zeit beschafft, rekrutiert, einsetzt und betreut. Die Erlöse werden auf Basis von Dienstleistungsverträgen erzielt und über die Zeit erfasst, abhängig von bestätigter Anwesenheit und Arbeitsstunden zu vereinbarten Tagessätzen.",
+    "products_services_de": "Beschaffung, Rekrutierung, Einsatz und laufende Betreuung von Gelegenheits- und Fachkräften auf Zeit, einschließlich Einarbeitung, Personalmanagement und Unterstützung bei der Einhaltung rechtlicher Vorgaben für Unternehmenskunden.",
+    "de_src": "82953b5bec67"
+  },
+  {
+    "id": "0002143038",
+    "cik": "0002143038",
+    "company_name": "Oceanhawk Acquisition II Corp.",
+    "ticker": null,
+    "filing_type": "S-1",
+    "filing_date": "2026-09-15",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-09-15",
+        "sec_accession": "0001185185-26-004010",
+        "details": "FORM S-1"
+      }
+    ],
+    "status": "filed",
+    "_accession_for_extract": "0001185185-26-004010",
+    "description": "Oceanhawk Acquisition II Corp. is a blank check company, also known as a special purpose acquisition company (SPAC), formed to raise capital through an initial public offering for the purpose of acquiring or merging with an operating business. As a SPAC, it has no commercial operations of its own and seeks a target company to combine with, typically within a set timeframe.",
+    "products_services": "None directly; the company's activity consists of identifying and completing a business combination with a private operating company, which would then become the publicly traded entity.",
+    "industry": "Financial services (special purpose acquisition companies / blank check companies)",
+    "description_ja": "Oceanhawk Acquisition II Corp.は、新規株式公開（IPO）で資金を調達し、事業会社の買収または合併を目的として設立された特別買収目的会社（SPAC）、いわゆるブランクチェック・カンパニーである。SPACとして自前の事業運営はなく、通常は一定の期限内に統合する対象企業を探す。",
+    "products_services_ja": "直接の製品・サービスはなし。同社の活動は、非公開の事業会社との企業結合の特定と完了であり、その後は当該事業会社が上場企業となる。",
+    "ja_src": "c8902ec4432c",
+    "description_ko": "Oceanhawk Acquisition II Corp.는 기업공개를 통해 자금을 조달하고 운영 사업체를 인수하거나 합병하는 것을 목적으로 설립된 기업인수목적회사(SPAC)인 블랭크체크 회사이다. SPAC으로서 자체 영업 활동은 없으며, 일반적으로 정해진 기간 내에 결합할 대상 기업을 찾는다.",
+    "products_services_ko": "직접적인 제품이나 서비스는 없다. 회사의 활동은 비상장 운영 기업과의 사업 결합을 찾고 완료하는 것이며, 결합 후 해당 기업이 공개 거래 법인이 된다.",
+    "ko_src": "c8902ec4432c",
+    "description_de": "Oceanhawk Acquisition II Corp. ist eine Blankoscheck-Gesellschaft, auch bekannt als Special Purpose Acquisition Company (SPAC), die gegründet wurde, um durch einen Börsengang Kapital für die Übernahme oder Fusion mit einem operativen Unternehmen aufzunehmen. Als SPAC verfügt sie über keine eigene operative Geschäftstätigkeit und sucht ein Zielunternehmen für eine Zusammenführung, in der Regel innerhalb eines festgelegten Zeitrahmens.",
+    "products_services_de": "Keine im eigentlichen Sinne; die Tätigkeit des Unternehmens besteht in der Identifizierung und dem Abschluss einer Unternehmenszusammenführung mit einem privaten operativen Unternehmen, das anschließend als börsennotierte Gesellschaft fungieren würde.",
+    "de_src": "c8902ec4432c"
+  },
+  {
+    "id": "0002154056",
+    "cik": "0002154056",
+    "company_name": "Calm Seas Acquisition Corp.",
+    "ticker": null,
+    "filing_type": "S-1",
+    "filing_date": "2026-09-28",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-09-28",
+        "sec_accession": "0001193125-26-404122",
+        "details": "S-1"
+      }
+    ],
+    "status": "filed",
+    "_accession_for_extract": "0001193125-26-404122",
+    "description": "Calm Seas Acquisition Corp. is a newly formed special purpose acquisition company (SPAC) established to effect a merger, share exchange, asset acquisition, or similar business combination with one or more operating businesses. As a blank-check vehicle, it raises capital through its initial public offering with the goal of identifying and acquiring a target company, and it has no commercial operations prior to completing such a transaction.",
+    "products_services": "No operating products or services; the company's sole activity is identifying, evaluating, and consummating a business combination with a privately held target company.",
+    "industry": "Financial Services – Blank Check Companies (SPAC)",
+    "description_ja": "Calm Seas Acquisition Corp.は、1社以上の事業会社との合併、株式交換、資産取得などの企業結合を目的として新たに設立された特別買収目的会社（SPAC）である。ブランクチェック型の投資媒体として新規株式公開で資金を調達し、対象企業の発掘と買収を目指す。そのような取引を完了するまでは事業運営を行わない。",
+    "products_services_ja": "事業上の製品・サービスはなし。同社の唯一の活動は、非公開の対象企業との企業結合の特定、評価、実行である。",
+    "ja_src": "f22c629111de",
+    "description_ko": "Calm Seas Acquisition Corp.는 하나 이상의 운영 사업체와 합병, 주식 교환, 자산 인수 또는 이와 유사한 사업 결합을 실행하기 위해 새로 설립된 기업인수목적회사(SPAC)이다. 블랭크체크 기구로서 기업공개를 통해 자금을 조달하고 대상 기업을 찾아 인수하는 것을 목표로 하며, 해당 거래를 완료하기 전까지는 영업 활동이 없다.",
+    "products_services_ko": "운영 중인 제품이나 서비스는 없다. 회사의 유일한 활동은 비상장 대상 기업을 찾아 평가하고 사업 결합을 완료하는 것이다.",
+    "ko_src": "f22c629111de",
+    "description_de": "Calm Seas Acquisition Corp. ist eine neu gegründete Special Purpose Acquisition Company (SPAC), die eine Fusion, einen Anteilstausch, einen Vermögenserwerb oder eine ähnliche Unternehmenszusammenführung mit einem oder mehreren operativen Unternehmen durchführen soll. Als Blankoscheck-Vehikel nimmt sie über ihren Börsengang Kapital auf, mit dem Ziel, ein Zielunternehmen zu identifizieren und zu übernehmen; vor Abschluss einer solchen Transaktion hat sie keine operative Geschäftstätigkeit.",
+    "products_services_de": "Keine operativen Produkte oder Dienstleistungen; die alleinige Tätigkeit des Unternehmens besteht in der Identifizierung, Prüfung und dem Abschluss einer Unternehmenszusammenführung mit einem privaten Zielunternehmen.",
+    "de_src": "f22c629111de"
+  },
+  {
+    "id": "0002147457",
+    "cik": "0002147457",
+    "company_name": "Lower Cross Acquisitions Corp",
+    "ticker": null,
+    "filing_type": "S-1",
+    "filing_date": "2026-09-16",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-09-16",
+        "sec_accession": "0001185185-26-004071",
+        "details": "FORM S-1"
+      }
+    ],
+    "status": "filed",
+    "_accession_for_extract": "0001185185-26-004071",
+    "description": "Lower Cross Acquisitions Corp. is a special purpose acquisition company (SPAC) formed to effect a merger, share exchange, asset acquisition, or similar business combination with one or more operating businesses. It has no commercial operations of its own and seeks to identify and complete a target company that can benefit from public market access.",
+    "products_services": "No products or services; the company's sole purpose is to identify, negotiate, and complete a business combination with a privately held operating company.",
+    "industry": "Blank check companies / Special purpose acquisition companies (SPACs)",
+    "description_ja": "Lower Cross Acquisitions Corp.は、1社以上の事業会社との合併、株式交換、資産取得などの企業結合を目的として設立された特別買収目的会社（SPAC）である。自前の事業運営はなく、公開市場へのアクセスから恩恵を受けられる対象企業の特定と買収完了を目指す。",
+    "products_services_ja": "製品・サービスはなし。同社の唯一の目的は、非公開の事業会社との企業結合の特定、交渉、完了である。",
+    "ja_src": "a03756bcd742",
+    "description_ko": "Lower Cross Acquisitions Corp.는 하나 이상의 운영 사업체와 합병, 주식 교환, 자산 인수 또는 이와 유사한 사업 결합을 실행하기 위해 설립된 기업인수목적회사(SPAC)이다. 자체 영업 활동은 없으며, 공개 시장 접근으로 이익을 얻을 수 있는 대상 기업을 찾아 결합을 완료하는 것을 목표로 한다.",
+    "products_services_ko": "제품이나 서비스는 없다. 회사의 유일한 목적은 비상장 운영 기업을 찾고, 협상하고, 사업 결합을 완료하는 것이다.",
+    "ko_src": "a03756bcd742",
+    "description_de": "Lower Cross Acquisitions Corp. ist eine Special Purpose Acquisition Company (SPAC), die eine Fusion, einen Anteilstausch, einen Vermögenserwerb oder eine ähnliche Unternehmenszusammenführung mit einem oder mehreren operativen Unternehmen durchführen soll. Sie verfügt über keine eigene operative Geschäftstätigkeit und strebt an, ein Zielunternehmen zu identifizieren und zu übernehmen, das vom Zugang zum öffentlichen Kapitalmarkt profitieren kann.",
+    "products_services_de": "Keine Produkte oder Dienstleistungen; der alleinige Zweck des Unternehmens ist die Identifizierung, Verhandlung und der Abschluss einer Unternehmenszusammenführung mit einem privaten operativen Unternehmen.",
+    "de_src": "a03756bcd742"
+  },
+  {
+    "id": "PTT",
+    "cik": "0002110025",
+    "company_name": "SIYATA PTT",
+    "ticker": "PTT",
+    "filing_type": "F-1/A",
+    "filing_date": "2026-08-06",
+    "events": [
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-09-18",
+        "sec_accession": "0001213900-26-101154",
+        "details": "AMENDMENT NO. 4 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-09-15",
+        "sec_accession": "0001213900-26-100115",
+        "details": "AMENDMENT NO. 3 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-09-08",
+        "sec_accession": "0001213900-26-097968",
+        "details": "AMENDMENT NO. 2 TO FORM F-1"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-08-25",
+        "sec_accession": "0001213900-26-093558",
+        "details": "AMENDMENT NO. 1 TO FORM F-1"
+      },
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2026-08-06",
+        "sec_accession": "0001213900-26-085987",
+        "details": "REGISTRATION STATEMENT"
+      },
+      {
+        "event_type": "exchange_upcoming",
+        "filing_type": null,
+        "event_date": "2026-09-30"
+      }
+    ],
+    "exchange": "NASDAQ Capital",
+    "expected_date": "2026-09-30",
+    "actual_date": null,
+    "shares_offered": 6112327,
+    "offer_price": null,
+    "offer_amount": null,
+    "status": "upcoming",
+    "_accession_for_extract": "0001213900-26-101154",
+    "description": "Siyata PTT is a Cayman Islands exempted company and global developer of cellular-based communications solutions over 4G/LTE and 5G networks under the Siyata brands. Its products are rugged handheld mobile devices and in-vehicle communications solutions sold to first responders, military, enterprise customers, commercial fleets and industrial workers.",
+    "products_services": "Rugged handheld cellular mobile devices and in-vehicle communications solutions",
+    "industry": "Telecommunications equipment / cellular-based communications solutions for public safety and enterprise",
+    "description_ja": "Siyata PTTは、ケイマン諸島法に基づく免税会社であり、Siyataブランドのもとで4G/LTEおよび5Gネットワーク上のセルラー方式の通信ソリューションを開発するグローバル企業である。頑丈なハンドヘルド型モバイル機器と車載通信ソリューションを、第一対応者、軍、法人顧客、商用車両群、産業従事者向けに販売している。",
+    "products_services_ja": "頑丈なハンドヘルド型セルラー・モバイル機器、車載通信ソリューション",
+    "ja_src": "352ec9861232",
+    "ads_checked": true,
+    "description_ko": "Siyata PTT는 Siyata 브랜드로 4G/LTE 및 5G 네트워크 기반 셀룰러 통신 솔루션을 개발하는 케이맨 제도의 면제 법인이자 글로벌 기업이다. 제품은 퍼스트 리스폰더, 군, 기업 고객, 상업용 차량 함대 및 산업 근로자에게 판매되는 내구성 휴대용 모바일 기기와 차량 내 통신 솔루션이다.",
+    "products_services_ko": "내구성 휴대용 셀룰러 모바일 기기 및 차량 내 통신 솔루션",
+    "ko_src": "352ec9861232",
+    "description_de": "Siyata PTT ist eine nach dem Recht der Cayman-Inseln gegründete Gesellschaft und globale Entwicklerin von mobilfunkbasierten Kommunikationslösungen über 4G/LTE- und 5G-Netze unter den Marken Siyata. Die Produkte sind robuste mobile Handgeräte und Kommunikationslösungen für Fahrzeuge, die an Ersthelfer, Militär, Unternehmenskunden, gewerbliche Flottenbetreiber und Industriebeschäftigte verkauft werden.",
+    "products_services_de": "Robuste mobile Mobilfunk-Handgeräte und Kommunikationslösungen für Fahrzeuge",
+    "de_src": "352ec9861232"
+  },
+  {
+    "id": "0002140589",
+    "cik": "0002140589",
+    "company_name": "Laris Growth Acquisition Corp.",
+    "ticker": null,
+    "filing_type": "S-1",
+    "filing_date": "2026-07-02",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-07-02",
+        "sec_accession": "0001213900-26-075107",
+        "details": "REGISTRATION STATEMENT"
+      }
+    ],
+    "status": "filed",
+    "description": "Laris Growth Acquisition Corp. is a special purpose acquisition company (SPAC) focused on identifying and merging with innovative growth-oriented businesses. The company aims to leverage its expertise and network to drive value creation in the companies it partners with.",
+    "products_services": "As a SPAC, Laris Growth Acquisition Corp. does not offer traditional products or services but seeks to acquire and support growth companies across various sectors.",
+    "industry": "Financial Services / Special Purpose Acquisition Companies (SPACs)",
+    "shares_outstanding": 200000000,
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "price_range_low": 10.0,
+    "price_range_high": 10.0,
+    "description_ja": "Laris Growth Acquisition Corp.は、革新的な成長志向の企業との合併に注力する特別目的買収会社(SPAC)。経営陣の専門性とネットワークを活用し、提携先企業の価値創造を目指す。",
+    "products_services_ja": "SPACのため従来型の製品・サービスは提供しない。各種分野の成長企業の買収とその支援を目指す。",
+    "ja_src": "f2c609d05a58",
+    "description_ko": "Laris Growth Acquisition Corp.는 혁신적인 성장 지향 기업과의 합병을 목표로 하는 기업인수목적회사(SPAC)이다. 파트너 기업의 가치 창출을 위해 자사의 전문성과 네트워크를 활용하는 것을 목표로 한다.",
+    "products_services_ko": "SPAC으로서 Laris Growth Acquisition Corp.는 전통적인 제품이나 서비스를 제공하지 않으며, 다양한 분야의 성장 기업을 인수하고 지원하는 것을 추구한다.",
+    "ko_src": "f2c609d05a58",
+    "description_de": "Laris Growth Acquisition Corp. ist eine Special Purpose Acquisition Company (SPAC), die sich auf die Identifizierung und Fusion mit innovativen, wachstumsorientierten Unternehmen konzentriert. Die Gesellschaft will ihre Expertise und ihr Netzwerk nutzen, um in den Unternehmen, mit denen sie zusammenarbeitet, Wertschöpfung voranzutreiben.",
+    "products_services_de": "Als SPAC bietet Laris Growth Acquisition Corp. keine klassischen Produkte oder Dienstleistungen an, sondern strebt die Übernahme und Unterstützung wachstumsstarker Unternehmen verschiedener Branchen an.",
+    "de_src": "f2c609d05a58"
+  },
+  {
+    "id": "0002141983",
+    "cik": "0002141983",
+    "company_name": "Allarity Acquisition Corp.",
+    "ticker": null,
+    "filing_type": "S-1",
+    "filing_date": "2026-09-10",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-09-10",
+        "sec_accession": "0001493152-26-042104",
+        "details": "S-1"
+      }
+    ],
+    "status": "filed",
+    "_accession_for_extract": "0001493152-26-042104",
+    "description": "Allarity Acquisition Corp. is a special purpose acquisition company (SPAC) formed to effect a merger, share exchange, or similar business combination with one or more operating businesses. As a blank-check vehicle, it raised capital through an initial public offering with the goal of identifying and acquiring a target company, and it has no operations of its own prior to completing a business combination.",
+    "products_services": "None directly; as a SPAC, the company offers no products or services and instead provides a public-market pathway for a private company to become publicly traded through a business combination.",
+    "industry": "Financial Services / Special Purpose Acquisition Companies (Blank Check Companies)",
+    "description_ja": "Allarity Acquisition Corp.は、1社以上の事業会社との合併、株式交換、その他の類似の企業結合を目的として設立された特別買収目的会社（SPAC）である。ブランクチェック型の投資媒体として新規株式公開で資金を調達し、対象企業の発掘と買収を目指す。企業結合を完了するまでは自前の事業を持たない。",
+    "products_services_ja": "直接の製品・サービスはなし。SPACとして、同社は製品・サービスを提供せず、企業結合を通じて非公開企業が株式公開を果たすための公開市場への経路を提供する。",
+    "ja_src": "75fd5fdeb949",
+    "description_ko": "Allarity Acquisition Corp.은 하나 이상의 운영 사업체와 합병, 주식 교환 또는 이와 유사한 사업 결합을 추진하기 위해 설립된 특수목적인수회사(SPAC)이다. 블랭크 체크 회사로서 기업공개(IPO)를 통해 자금을 조달했으며, 목표 기업을 찾아 인수하는 것을 목표로 하고 사업 결합을 완료하기 전까지 자체 영업은 없다.",
+    "products_services_ko": "없음. SPAC으로서 제품이나 서비스를 제공하지 않으며, 사업 결합을 통해 비상장 기업이 상장 기업이 될 수 있는 공개 시장 통로를 제공한다.",
+    "ko_src": "75fd5fdeb949",
+    "description_de": "Allarity Acquisition Corp. ist eine Special Purpose Acquisition Company (SPAC), die gegründet wurde, um eine Fusion, einen Anteilstausch oder einen ähnlichen Unternehmenszusammenschluss mit einem oder mehreren operativen Unternehmen durchzuführen. Als Blankoscheck-Gesellschaft hat sie über einen Börsengang Kapital eingeworben, mit dem Ziel, ein Zielunternehmen zu identifizieren und zu übernehmen; vor Abschluss eines Unternehmenszusammenschlusses verfügt sie über keine eigene Geschäftstätigkeit.",
+    "products_services_de": "Keine direkten; als SPAC bietet das Unternehmen keine Produkte oder Dienstleistungen an, sondern ermöglicht einem Privatunternehmen über einen Unternehmenszusammenschluss den Weg an die Börse.",
+    "de_src": "75fd5fdeb949"
+  },
+  {
+    "id": "RUIH",
+    "cik": "0002094989",
+    "company_name": "RUI Holdings Inc",
+    "ticker": "RUIH",
+    "filing_type": "F-1/A",
+    "filing_date": "2026-05-22",
+    "events": [
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-09-17",
+        "sec_accession": "0001185185-26-004094",
+        "details": "FORM F-1/A"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-09-11",
+        "sec_accession": "0001185185-26-003929",
+        "details": "FORM F-1/A4"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-09-04",
+        "sec_accession": "0001185185-26-003841",
+        "details": "FORM F-1/A3"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-08-28",
+        "sec_accession": "0001185185-26-003747",
+        "details": "FORM F-1/A2"
+      },
+      {
+        "event_type": "amendment",
+        "filing_type": "F-1/A",
+        "event_date": "2026-08-13",
+        "sec_accession": "0001185185-26-003489",
+        "details": "FORM F-1/A"
+      },
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2026-05-22",
+        "sec_accession": "0001185185-26-002077",
+        "details": "FORM F-1"
+      }
+    ],
+    "status": "amended",
+    "_accession_for_extract": "0001185185-26-004094",
+    "shares_outstanding": 15990000,
+    "description": "RUI Holdings Inc. operates through subsidiaries that provide integrated facility management and integrated transportation/logistics services, with operations in the Middle East (including the KSA and UAE) and PRC subsidiaries. The excerpt does not detail specific products or the full scope of its services beyond these general service areas.",
+    "products_services": "Integrated facility management and integrated transportation/logistics services",
+    "industry": "Integrated facility management and integrated transportation/logistics",
+    "description_ja": "RUI Holdings Inc.は、統合ファシリティマネジメントおよび統合輸送・物流サービスを提供する子会社を通じて事業を展開しており、中東（サウジアラビアおよびアラブ首長国連邦を含む）と中国の子会社を有する。抜粋からは、これらの一般的なサービス分野を超える具体的な製品や事業の全体像は分からない。",
+    "products_services_ja": "統合ファシリティマネジメント、統合輸送・物流サービス",
+    "ja_src": "d20ad4e1e0f9",
+    "description_ko": "RUI Holdings Inc.는 자회사를 통해 통합 시설관리 및 통합 운송/물류 서비스를 제공하며, 중동(사우디아라비아 및 UAE 포함)과 중국(PRC) 자회사를 통해 사업을 운영한다. 본 자료는 이러한 일반적인 서비스 분야를 넘어 구체적인 제품이나 전체 서비스 범위에 대해서는 자세히 다루지 않는다.",
+    "products_services_ko": "통합 시설관리, 통합 운송/물류 서비스",
+    "ko_src": "d20ad4e1e0f9",
+    "description_de": "RUI Holdings Inc. ist über Tochtergesellschaften tätig, die integrierte Facility-Management- sowie integrierte Transport- und Logistikdienstleistungen anbieten, mit Geschäftstätigkeit im Nahen Osten (u. a. Saudi-Arabien und VAE) sowie über Tochtergesellschaften in der VR China. Der Auszug enthält keine Angaben zu spezifischen Produkten oder zum vollständigen Umfang der Dienstleistungen über diese allgemeinen Leistungsbereiche hinaus.",
+    "products_services_de": "Integriertes Facility Management sowie integrierte Transport- und Logistikdienstleistungen",
+    "de_src": "d20ad4e1e0f9"
+  },
+  {
+    "id": "0002098410",
+    "cik": "0002098410",
+    "company_name": "Bluerock Acquisition Corp. II",
+    "ticker": null,
+    "filing_type": "S-1/A",
+    "filing_date": "2026-07-24",
+    "events": [
+      {
+        "event_type": "amendment",
+        "filing_type": "S-1/A",
+        "event_date": "2026-09-09",
+        "sec_accession": "0001104659-26-106379",
+        "details": "S-1/A"
+      },
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-07-24",
+        "sec_accession": "0001104659-26-086682",
+        "details": "S-1"
+      }
+    ],
+    "status": "amended",
+    "description": "Bluerock Acquisition Corp. II is a special purpose acquisition company (SPAC) focused on identifying and merging with innovative companies in the real estate and technology sectors. The company aims to leverage its management team's expertise to drive growth and create value for shareholders.",
+    "products_services": "Investment and acquisition services targeting high-growth companies, primarily in real estate and technology.",
+    "industry": "Financial Services / Special Purpose Acquisition Companies (SPACs)",
+    "shares_outstanding": 150000000,
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "price_range_low": 10.0,
+    "price_range_high": 10.0,
+    "description_ja": "Bluerock Acquisition Corp. II は、不動産およびテクノロジー分野で革新的な企業を特定し、合併することを目指す SPAC（特別目的買収会社）。経営陣の専門性を活かして成長を促進し、株主価値の創出を図る方針。",
+    "products_services_ja": "成長性の高い企業、主に不動産およびテクノロジー分野の企業を対象とした投資・買収サービス。",
+    "ja_src": "6f4ee196e9f4",
+    "description_ko": "Bluerock Acquisition Corp. II는 부동산 및 기술 분야의 혁신 기업을 식별해 합병하는 것을 목표로 하는 특수목적인수회사(SPAC)이다. 경영진의 전문성을 활용해 성장을 주도하고 주주 가치를 창출하는 것을 목표로 한다.",
+    "products_services_ko": "고성장 기업을 대상으로 한 투자 및 인수 서비스, 주로 부동산 및 기술 분야.",
+    "ko_src": "6f4ee196e9f4",
+    "description_de": "Bluerock Acquisition Corp. II ist eine Blankoscheck-Gesellschaft (Special Purpose Acquisition Company, SPAC), die innovative Unternehmen in den Sektoren Immobilien und Technologie identifizieren und mit ihnen fusionieren will. Ziel ist es, mithilfe der Expertise des Managementteams Wachstum zu generieren und Mehrwert für die Aktionäre zu schaffen.",
+    "products_services_de": "Investitions- und Akquisitionsdienstleistungen für wachstumsstarke Unternehmen, vorwiegend in den Bereichen Immobilien und Technologie.",
+    "de_src": "6f4ee196e9f4"
+  },
+  {
+    "id": "0002111838",
+    "cik": "0002111838",
+    "company_name": "Haymaker Acquisition Corp V",
+    "ticker": null,
+    "filing_type": "S-1",
+    "filing_date": "2026-08-25",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "S-1",
+        "event_date": "2026-08-25",
+        "sec_accession": "0001193125-26-363922",
+        "details": "S-1"
+      }
+    ],
+    "status": "filed",
+    "_accession_for_extract": "0001193125-26-363922",
+    "description": "Haymaker Acquisition Corp V is a blank check company, also known as a special purpose acquisition company (SPAC), formed to effect a merger, share exchange, asset acquisition, or similar business combination with one or more operating businesses. It has no commercial operations of its own and is seeking to complete an initial public offering to raise capital for a future acquisition target.",
+    "products_services": "None; as a blank check company, it offers no products or services and exists solely to identify and complete a business combination with a private operating company.",
+    "industry": "Financial Services (Special Purpose Acquisition Companies / Blank Check Companies)",
+    "description_ja": "Haymaker Acquisition Corp Vは blank check company（白紙会社）、いわゆるSPAC（特別目的買収会社）。1つ以上の事業会社との合併、株式交換、資産取得または同様の企業結合を目的として設立。自社の商業活動はなく、将来の買収対象のための資金調達を目的にIPOを完了することを目指す。",
+    "products_services_ja": "なし。白紙会社として製品・サービスは提供せず、非公開の事業会社との企業結合の実現のみを目的として存在する。",
+    "ja_src": "80c7dd1c5d98",
+    "description_ko": "Haymaker Acquisition Corp V는 하나 이상의 운영 사업체와 합병, 주식 교환, 자산 인수 또는 이와 유사한 사업 결합을 추진하기 위해 설립된 블랭크 체크 회사, 즉 특수목적인수회사(SPAC)이다. 자체 영업 활동은 없으며, 향후 인수 대상을 위한 자금을 조달하기 위해 기업공개를 추진 중이다.",
+    "products_services_ko": "없음. 블랭크 체크 회사로서 제품이나 서비스를 제공하지 않으며, 비상장 운영 기업과의 사업 결합을 발굴하고 완료하는 것만을 목적으로 한다.",
+    "ko_src": "80c7dd1c5d98",
+    "description_de": "Haymaker Acquisition Corp V ist eine Blankoscheck-Gesellschaft, auch bekannt als Special Purpose Acquisition Company (SPAC), die gegründet wurde, um eine Fusion, einen Anteilstausch, einen Vermögenserwerb oder einen ähnlichen Unternehmenszusammenschluss mit einem oder mehreren operativen Unternehmen durchzuführen. Sie hat keine eigene operative Geschäftstätigkeit und strebt einen Börsengang an, um Kapital für ein künftiges Akquisitionsziel aufzunehmen.",
+    "products_services_de": "Keine; als Blankoscheck-Gesellschaft bietet das Unternehmen keine Produkte oder Dienstleistungen an und dient allein der Identifizierung und dem Abschluss eines Unternehmenszusammenschlusses mit einem privaten operativen Unternehmen.",
+    "de_src": "80c7dd1c5d98"
+  },
+  {
+    "id": "0002070087",
+    "cik": "0002070087",
+    "company_name": "Koei Group Co., Ltd.",
+    "ticker": null,
+    "filing_type": "F-1",
+    "filing_date": "2026-06-29",
+    "events": [
+      {
+        "event_type": "filing",
+        "filing_type": "F-1",
+        "event_date": "2026-06-29",
+        "sec_accession": "0001493152-26-031115",
+        "details": "F-1"
+      }
+    ],
+    "status": "filed",
+    "description": "Koei Group Co., Ltd. is a leading company specializing in innovative technology solutions and services aimed at enhancing operational efficiency across various sectors. With a strong commitment to research and development, Koei Group focuses on delivering cutting-edge products that meet the evolving needs of its clients.",
+    "products_services": "Technology solutions, software development, consulting services, and operational efficiency tools.",
+    "industry": "Technology and Consulting",
+    "_accession_for_extract": "0001493152-26-031115",
+    "description_ja": "Koei Group Co., Ltd.は、様々な分野の業務効率向上を目的に、革新的な技術ソリューションとサービスを手がける主要企業。研究開発に注力し、顧客の変化するニーズに応える先端製品の提供を目指す。",
+    "products_services_ja": "技術ソリューション、ソフトウェア開発、コンサルティングサービス、業務効率化ツール。",
+    "ja_src": "3337ae629719",
+    "description_ko": "Koei Group Co., Ltd.는 다양한 분야에서 운영 효율을 높이는 혁신적인 기술 솔루션과 서비스를 제공하는 선도 기업이다. 연구개발에 주력하며, 고객의 변화하는 요구를 충족하는 첨단 제품을 공급하는 데 중점을 둔다.",
+    "products_services_ko": "기술 솔루션, 소프트웨어 개발, 컨설팅 서비스, 운영 효율화 도구.",
+    "ko_src": "3337ae629719",
+    "description_de": "Koei Group Co., Ltd. ist ein führendes Unternehmen für innovative Technologielösungen und Dienstleistungen, die die betriebliche Effizienz in verschiedenen Branchen steigern sollen. Mit einem starken Engagement für Forschung und Entwicklung konzentriert sich Koei Group darauf, zukunftsweisende Produkte zu liefern, die den sich wandelnden Bedürfnissen seiner Kunden entsprechen.",
+    "products_services_de": "Technologielösungen, Softwareentwicklung, Beratungsdienstleistungen und Tools zur Steigerung der betrieblichen Effizienz.",
+    "de_src": "3337ae629719"
   }
 ]
