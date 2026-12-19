@@ -106,6 +106,35 @@
    "SSTR"
   ]
  },
+ "0001104659-26-063967": {
+  "analyzed_at": "2026-12-19T08:55:50+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "ThinkEquity"
+   ],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0001997389",
+  "pushed_to": [
+   "0001997389"
+  ]
+ },
  "0001104659-26-064247": {
   "analyzed_at": "2026-12-19T08:13:02+00:00",
   "data": {
@@ -608,6 +637,11 @@
     "新規顧客の獲得と既存顧客の維持の失敗",
     "ブランド価値と評判の毀損リスク"
    ],
+   "key_risks_ko": [
+    "경기 침체에 취약한 소비재 지출에 대한 의존",
+    "신규 고객 확보 및 기존 고객 유지 실패",
+    "충성도 높은 커뮤니티 유지 및 부정적 평판 회피에 의존하는 브랜드 가치와 평판"
+   ],
    "lockup_days": null,
    "net_income": 12638000,
    "net_income_prior_year": 32930000,
@@ -629,6 +663,10 @@
    "use_of_proceeds_ja": [
     "タームローン一部返済（約1億2,510万ドル）",
     "その他の用途に約950万ドル"
+   ],
+   "use_of_proceeds_ko": [
+    "신용계약에 따른 기간대출 일부 상환(약 1억 2,510만 달러)",
+    "투자설명서에 명시된 기타 용도 약 950만 달러"
    ],
    "v": 3
   },
@@ -2042,7 +2080,8 @@
   "empty": false,
   "ipo_id": "VVVV",
   "pushed_to": [
-   "VVVV"
+   "VVVV",
+   "0001907709"
   ]
  },
  "0001171843-26-007729": {
@@ -6046,6 +6085,11 @@
     "公開株主が business combination に投票できない可能性がある",
     "スポンサーが取締役任命を支配し株主投票に大きな影響力を持つ"
    ],
+   "key_risks_ko": [
+    "운영 이력과 매출이 없는 기업인수목적회사(SPAC)",
+    "공개 주주는 최초 사업결합에 대해 투표하지 않을 수 있음",
+    "발기인이 이사 선임 및 주주에 대한 상당한 영향력을 행사함"
+   ],
    "lockup_days": null,
    "net_income": null,
    "net_income_prior_year": null,
@@ -6057,6 +6101,7 @@
    ],
    "use_of_proceeds": [],
    "use_of_proceeds_ja": [],
+   "use_of_proceeds_ko": [],
    "v": 3
   },
   "empty": false,
@@ -6252,6 +6297,7 @@
    "interim_revenue": null,
    "key_risks": [],
    "key_risks_ja": [],
+   "key_risks_ko": [],
    "lockup_days": 180,
    "net_income": null,
    "net_income_prior_year": null,
@@ -6266,6 +6312,10 @@
    "use_of_proceeds_ja": [
     "光ファイバーネットワークの地理的範囲の拡大",
     "運転資金およびその他一般的な企業目的"
+   ],
+   "use_of_proceeds_ko": [
+    "광섬유 네트워크의 지리적 확장",
+    "운전자금 및 기타 일반 기업 목적"
    ],
    "v": 3
   },
@@ -6318,6 +6368,11 @@
     "規制の厳しい業界で事業を行い、継続的なコンプライアンスコストと罰則リスクがある",
     "マネージャー、医師、サポートスタッフの採用と定着に依存している"
    ],
+   "key_risks_ko": [
+    "브랜드 강도와 평판에 크게 의존",
+    "지속적인 규정 준수 비용과 벌금이 발생하는 고도로 규제된 산업에서 운영",
+    "관리자, 의사 및 지원 인력 채용 및 유지 능력에 의존"
+   ],
    "lockup_days": 183,
    "net_income": null,
    "net_income_prior_year": null,
@@ -6334,6 +6389,11 @@
     "新規美容医療クリニックの設立",
     "マーケティング費用",
     "新規医療機器・設備の購入"
+   ],
+   "use_of_proceeds_ko": [
+    "신규 미용 의료 클리닉 설립",
+    "마케팅 비용",
+    "신규 의료 장비 및 기기 구매"
    ],
    "v": 3
   },
@@ -7383,6 +7443,11 @@
     "公開株主が企業結合に投票できない場合があり、創業者株も議決に参加する",
     "独立監査人が継続企業の前提に重大な疑義を示している"
    ],
+   "key_risks_ko": [
+    "운영 이력과 매출이 없는 기업인수목적회사(SPAC)",
+    "공개 주주는 최초 사업결합에 대해 투표하지 않을 수 있으며, 창업자 주식이 의결권 행사",
+    "독립 감사인이 계속기업 의문을 표명함"
+   ],
    "lockup_days": null,
    "net_income": null,
    "net_income_prior_year": null,
@@ -7394,6 +7459,7 @@
    ],
    "use_of_proceeds": [],
    "use_of_proceeds_ja": [],
+   "use_of_proceeds_ko": [],
    "v": 3
   },
   "empty": false,
@@ -8026,6 +8092,11 @@
     "アーティスト、球団、興行主、会場など第三者への依存",
     "イベント参加意欲・能力の変動による収益への影響"
    ],
+   "key_risks_ko": [
+    "스포츠 및 콘서트 등 라이브 이벤트의 수요와 공급에 대한 의존",
+    "아티스트, 팀, 프로모터, 공연장 등 제3자에 대한 의존",
+    "라이브 이벤트 참석에 대한 소비자의 의지와 능력이 매출에 영향"
+   ],
    "lockup_days": 180,
    "net_income": 2243909,
    "net_income_prior_year": 930817,
@@ -8046,6 +8117,11 @@
     "プラットフォームおよび関連製品・サービスの継続的な開発と保守",
     "海外展開および戦略的買収",
     "営業・マーケティング、運転資金および一般企業目的"
+   ],
+   "use_of_proceeds_ko": [
+    "플랫폼 및 관련 제품의 지속적인 개발 및 유지보수",
+    "해외 확장 및 전략적 인수",
+    "영업 및 마케팅, 운전자금 및 일반 기업 목적"
    ],
    "v": 3
   },
@@ -8521,6 +8597,43 @@
   "ipo_id": "0002098969",
   "pushed_to": [
    "0002098969"
+  ]
+ },
+ "0001213900-26-091921": {
+  "analyzed_at": "2026-12-19T08:55:50+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "History of losses; may not generate revenue or achieve profitability",
+    "Requires significant additional capital; substantial doubt about going concern",
+    "No history of producing heavy mineral sands or rare earth elements"
+   ],
+   "key_risks_ja": [
+    "損失の計上歴があり、収益化や黒字化が実現しない可能性",
+    "追加資金が必要で、継続企業の前提に重大な疑義あり",
+    "重鉱物砂・希土類の生産実績がなく、操業成功の保証なし"
+   ],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 2900000,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "Maxim Group LLC"
+   ],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "CHWM",
+  "pushed_to": [
+   "CHWM"
   ]
  },
  "0001213900-26-092454": {
@@ -9612,6 +9725,11 @@
     "RTN-001のuHTN向け臨床開発の成否への依存",
     "売上がなく継続的な営業損失を計上している"
    ],
+   "key_risks_ko": [
+    "회계 오류로 인한 2025 회계연도 재무제표 재작성",
+    "uHTN 대상 RTN-001 임상 개발 성공에 대한 의존",
+    "매출이 없고 영업손실이 반복되는 기업"
+   ],
    "lockup_days": 180,
    "net_income": -6301000,
    "net_income_prior_year": -1910000,
@@ -9633,6 +9751,11 @@
     "uHTNを対象としたRTN-001のPhase 2b臨床試験の完了",
     "RTN-001の計画中Phase 3試験の準備・支援・推進",
     "残余資金は一般企業目的に使用"
+   ],
+   "use_of_proceeds_ko": [
+    "uHTN 대상 RTN-001의 2b상 임상시험 완료",
+    "RTN-001의 계획된 3상 시험 준비, 지원 및 진행",
+    "잔여 수익금의 일반 기업 목적 사용"
    ],
    "v": 3
   },
@@ -10689,6 +10812,11 @@
     "ケイマン諸島の持株会社構造で事業は子会社が担う",
     "香港での事業運営に中国政府の監督が及ぶ可能性"
    ],
+   "key_risks_ko": [
+    "변화하는 중국 법률 및 규정의 적용을 받는 홍콩 내 사업 운영",
+    "자회사를 통해 운영되는 케이맨 제도 지주회사 구조",
+    "홍콩에서 수행되는 사업에 대한 중국 정부의 잠재적 감독"
+   ],
    "lockup_days": 180,
    "net_income": null,
    "net_income_prior_year": null,
@@ -10703,6 +10831,10 @@
    "use_of_proceeds_ja": [
     "調達資金の約25%を新機能材料のR&Dに充当",
     "残余は一般的な企業運営目的に充当"
+   ],
+   "use_of_proceeds_ko": [
+    "약 25%를 신규 기능성 소재 연구개발에 사용",
+    "잔여 수익금의 일반 기업 목적 사용"
    ],
    "v": 3
   },
@@ -10977,6 +11109,7 @@
    "interim_revenue": null,
    "key_risks": [],
    "key_risks_ja": [],
+   "key_risks_ko": [],
    "lockup_days": 180,
    "net_income": null,
    "net_income_prior_year": null,
@@ -10993,6 +11126,10 @@
    "use_of_proceeds_ja": [
     "ソフトウェア開発に約30%を充当",
     "残額は一般企業目的に充当"
+   ],
+   "use_of_proceeds_ko": [
+    "약 30%를 소프트웨어 개발에 사용",
+    "잔여 수익금의 일반 기업 목적 사용"
    ],
    "v": 3
   },
@@ -12268,6 +12405,11 @@
     "ナスダック上場承認や取引市場形成の保証がない",
     "取引開始後0.5%以上保有者に対する売却制限（リークアウト）"
    ],
+   "key_risks_ko": [
+    "당사 보통주 투자는 투기적이며 높은 위험을 수반함",
+    "나스닥 상장 승인이나 거래 시장 형성에 대한 보장 없음",
+    "거래 개시 후 보통주의 0.5% 이상 보유자에 대한 매도 제한(leak-out)"
+   ],
    "lockup_days": 180,
    "net_income": null,
    "net_income_prior_year": null,
@@ -12287,6 +12429,11 @@
     "ウラン濃縮製品・技術の研究開発",
     "LIST島でのサイト特性評価活動",
     "運転資金および一般企業目的"
+   ],
+   "use_of_proceeds_ko": [
+    "우라늄 농축 제품 및 기술의 연구개발",
+    "LIST 섬에서의 부지 특성 조사 활동",
+    "운전자금 및 일반 기업 목적"
    ],
    "v": 3
   },
@@ -13533,7 +13680,8 @@
   "empty": false,
   "ipo_id": "ANT",
   "pushed_to": [
-   "ANT"
+   "ANT",
+   "0002130357"
   ]
  },
  "0001628280-26-075026": {
@@ -14299,6 +14447,31 @@
   "pushed_to": [
    "AHJK"
   ]
+ },
+ "0002149773-26-000010": {
+  "analyzed_at": "2026-12-19T08:55:50+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": true,
+  "ipo_id": "0002149773",
+  "pushed_to": []
  },
  "0002149773-26-000011": {
   "analyzed_at": "2026-12-19T08:13:02+00:00",

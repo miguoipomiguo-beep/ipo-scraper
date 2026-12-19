@@ -1,26 +1,8 @@
 {
- "batch_id": "msgbatch_01GaHHXnfvqg6XncM6QdqkWP",
+ "batch_id": "msgbatch_01JsKsY2mRCVzsGEoZoQqwmE",
  "items": {
-  "s1-0001104659-26-063967": {
-   "accession": "0001104659-26-063967",
-   "hints": {
-    "currency": null,
-    "lockup_days": 180,
-    "unit": "units"
-   },
-   "ipo_id": "0001997389"
-  },
-  "s1-0001213900-26-091921": {
-   "accession": "0001213900-26-091921",
-   "hints": {
-    "currency": null,
-    "lockup_days": 180,
-    "unit": "units"
-   },
-   "ipo_id": "CHWM"
-  },
-  "s1-0002149773-26-000010": {
-   "accession": "0002149773-26-000010",
+  "s1-0002149773-26-000008": {
+   "accession": "0002149773-26-000008",
    "hints": {
     "currency": null,
     "lockup_days": null,
@@ -29,5 +11,5 @@
    "ipo_id": "0002149773"
   }
  },
- "submitted_at": "2026-12-19T08:13:21+00:00"
+ "submitted_at": "2026-12-19T08:55:57+00:00"
 }

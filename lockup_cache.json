@@ -9,6 +9,8 @@
   "offer_price": 25.0,
   "priced_date": "2026-07-01",
   "quiet_period_date": "2026-08-10",
+  "sec_checked": "2026-12-19",
+  "sec_seen": [],
   "shares_offered": 6956522.0,
   "shares_outstanding": 64025936.0,
   "ticker": "LIME"
@@ -289,6 +291,8 @@
   "offer_price": 29.0,
   "priced_date": "2026-07-01",
   "quiet_period_date": "2026-08-10",
+  "sec_checked": "2026-12-19",
+  "sec_seen": [],
   "shares_offered": 57971015.0,
   "shares_outstanding": 324978625.0,
   "ticker": "BSP"
@@ -471,6 +475,8 @@
   "offer_price": 12.0,
   "priced_date": "2026-06-26",
   "quiet_period_date": "2026-08-05",
+  "sec_checked": "2026-12-19",
+  "sec_seen": [],
   "shares_offered": 17750000.0,
   "shares_outstanding": 148936013.0,
   "ticker": "SIND"
@@ -555,6 +561,8 @@
   "offer_price": 15.0,
   "priced_date": "2026-07-16",
   "quiet_period_date": "2026-08-25",
+  "sec_checked": "2026-12-19",
+  "sec_seen": [],
   "shares_offered": 10000000.0,
   "shares_outstanding": 149095234.0,
   "ticker": "STDN"
@@ -877,6 +885,8 @@
   "offer_price": 33.0,
   "priced_date": "2026-06-25",
   "quiet_period_date": "2026-08-04",
+  "sec_checked": "2026-12-19",
+  "sec_seen": [],
   "shares_offered": 27858585.0,
   "shares_outstanding": 145151799.0,
   "ticker": "DPC"
@@ -891,6 +901,8 @@
   "offer_price": 17.0,
   "priced_date": "2026-06-25",
   "quiet_period_date": "2026-08-04",
+  "sec_checked": "2026-12-19",
+  "sec_seen": [],
   "shares_offered": 3000000.0,
   "shares_outstanding": 33507862.0,
   "ticker": "DSC"
@@ -933,6 +945,8 @@
   "offer_price": 16.0,
   "priced_date": "2026-07-01",
   "quiet_period_date": "2026-08-10",
+  "sec_checked": "2026-12-19",
+  "sec_seen": [],
   "shares_offered": 19512196.0,
   "shares_outstanding": 45517704.0,
   "ticker": "ITG"
@@ -947,6 +961,8 @@
   "offer_price": 10.0,
   "priced_date": "2026-07-13",
   "quiet_period_date": "2026-08-24",
+  "sec_checked": "2026-12-19",
+  "sec_seen": [],
   "shares_offered": 7500000.0,
   "shares_outstanding": 9098529.0,
   "ticker": "RACD"
@@ -989,6 +1005,8 @@
   "offer_price": 21.0,
   "priced_date": "2026-07-16",
   "quiet_period_date": "2026-08-25",
+  "sec_checked": "2026-12-19",
+  "sec_seen": [],
   "shares_offered": 50000000.0,
   "shares_outstanding": 155020702.0,
   "ticker": "CSQR"
@@ -1003,6 +1021,10 @@
   "offer_price": 149.0,
   "priced_date": "2026-07-10",
   "quiet_period_date": "2026-08-19",
+  "sec_checked": "2026-12-19",
+  "sec_seen": [
+   "0001193125-26-500255"
+  ],
   "shares_offered": 177900000.0,
   "shares_outstanding": 7288655000.0,
   "ticker": "SKHY"
@@ -1314,5 +1336,20 @@
   "shares_offered": 33500000.0,
   "shares_outstanding": 116564570.0,
   "ticker": "PBLS"
+ },
+ "scoop:LIS:2026-12-16": {
+  "checked": "2026-12-19",
+  "company_name": "LIS Technologies",
+  "deal_id": "scoop:LIS:2026-12-16",
+  "exchange": "NASDAQ",
+  "lockup_date": "2027-06-14",
+  "lockup_days": 180,
+  "offer_price": 6.0,
+  "priced_date": "2026-12-16",
+  "quiet_period_date": "2027-01-10",
+  "shares_offered": 3100000,
+  "shares_outstanding": null,
+  "source": "iposcoop+s1",
+  "ticker": "LIS"
  }
 }

@@ -5538,8 +5538,8 @@
     "products_services_de": "Nicht verifiziert",
     "ko_src": "eba103adf6cc",
     "de_src": "eba103adf6cc",
-    "proposed_price_low": 7.06,
-    "proposed_price_high": 7.06,
+    "proposed_price_low": 5.15,
+    "proposed_price_high": 5.15,
     "ads_checked": true
   },
   "IAM": {
@@ -5780,15 +5780,15 @@
     "description": "Anthropic, PBC is an AI safety and research company that develops frontier large language models, with a mission to build reliable, interpretable, and steerable AI systems. It operates as a public benefit corporation, balancing commercial growth with a commitment to responsible AI development for the long-term benefit of humanity.",
     "products_services": "Claude family of AI models and assistants, Claude API and developer platform, enterprise AI solutions, and AI safety research.",
     "industry": "Artificial Intelligence and Software",
-    "description_ja": "Anthropic, PBCは、フロンティア大規模言語モデルを開発するAI安全性・研究企業。信頼性、解釈可能性、制御可能性の高いAIシステムの構築を使命とする。公益法人(PBC)として、商業的成長と人類の長期的利益のための責任あるAI開発の両立を目指す。",
-    "products_services_ja": "ClaudeファミリーのAIモデルおよびアシスタント、Claude APIおよび開発者向けプラットフォーム、企業向けAIソリューション、AI安全性研究。",
-    "ja_src": "abb0475fd182",
-    "description_ko": "Anthropic, PBC는 프런티어 대규모 언어모델을 개발하는 AI 안전 및 연구 기업으로, 신뢰할 수 있고 해석 가능하며 제어 가능한 AI 시스템을 구축하는 것을 사명으로 한다. 공익법인(PBC)으로 운영되며, 상업적 성장과 인류의 장기적 이익을 위한 책임 있는 AI 개발을 균형 있게 추구한다.",
-    "products_services_ko": "Claude 계열 AI 모델 및 어시스턴트, Claude API 및 개발자 플랫폼, 기업용 AI 솔루션, AI 안전 연구.",
-    "description_de": "Anthropic, PBC ist ein Unternehmen für KI-Sicherheit und -Forschung, das große Sprachmodelle der neuesten Generation entwickelt, mit dem Ziel, zuverlässige, interpretierbare und steuerbare KI-Systeme zu schaffen. Das Unternehmen ist als Public Benefit Corporation organisiert und verbindet kommerziellen Wachstum mit einer Verpflichtung zur verantwortungsvollen KI-Entwicklung zum langfristigen Nutzen der Menschheit.",
-    "products_services_de": "Claude-Familie von KI-Modellen und Assistenten, Claude API und Entwicklerplattform, KI-Lösungen für Unternehmen sowie KI-Sicherheitsforschung.",
-    "ko_src": "abb0475fd182",
-    "de_src": "abb0475fd182"
+    "description_ja": "Anthropic, PBCは、安全で解釈可能かつ制御しやすいAIシステムの開発に注力する米国の人工知能企業。主力製品のClaudeは、正確性、プライバシー、人間の意図との整合性を重視しながら、幅広いタスクを支援するよう設計されている。",
+    "products_services_ja": "AI搭載の対話型アシスタント（Claude）、AI研究、安全性ツール、法人向けカスタムAIソリューション、大規模言語モデルへのAPIアクセス。",
+    "ja_src": "a15a47cf474f",
+    "description_ko": "Anthropic, PBC은 안전하고 해석 가능하며 조정(steering)이 가능한 AI 시스템 개발에 집중하는 미국의 인공지능 회사이다. 대표 제품인 Claude는 정확성, 개인정보 보호, 인간의 의도에 대한 정합성을 우선하면서 다양한 작업을 지원하도록 설계되었다.",
+    "products_services_ko": "AI 기반 대화형 어시스턴트(Claude), AI 연구, 안전성 도구, 기업 맞춤형 AI 솔루션, 대규모 언어 모델 API 접근 서비스",
+    "description_de": "Anthropic, PBC ist ein US-amerikanisches Unternehmen für künstliche Intelligenz, das sich auf die Entwicklung sicherer, interpretierbarer und steuerbarer KI-Systeme konzentriert. Das Hauptprodukt, Claude, ist darauf ausgelegt, bei einer Vielzahl von Aufgaben zu unterstützen und dabei Genauigkeit, Datenschutz und die Ausrichtung an menschlichen Absichten zu priorisieren.",
+    "products_services_de": "KI-gestützter Dialogassistent (Claude), KI-Forschung, Werkzeuge für KI-Sicherheit, maßgeschneiderte KI-Lösungen für Unternehmen sowie API-Zugang zu großen Sprachmodellen.",
+    "ko_src": "a15a47cf474f",
+    "de_src": "a15a47cf474f"
   },
   "siyataptt": {
     "description": "SIYATA PTT is a company that has filed for or is planning an initial public offering, though detailed public information about its business is limited in my knowledge. Please verify its details through official filings such as its prospectus or exchange listing documents.",
@@ -6424,7 +6424,9 @@
     "products_services_de": "Prüfpräparate auf RNAi-Basis (Wirkstoffkandidaten; keine zugelassenen Produkte im Vertrieb), darunter der Leitkandidat CITY-FXI, entwickelt über die City-Plattform",
     "ko_src": "dd431fe4d2f6",
     "de_src": "dd431fe4d2f6",
-    "ads_checked": true
+    "ads_checked": true,
+    "proposed_price_low": 19.0,
+    "proposed_price_high": 19.0
   },
   "RTSN": {
     "description": "Retension Pharmaceuticals, Inc. is a company planning an initial public offering, as evidenced by its Form S-1 registration statement amendment filed solely to revise the filing fee exhibit. The excerpt does not describe the company's business, products, or operations.",
