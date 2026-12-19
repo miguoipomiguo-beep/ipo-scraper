@@ -30,6 +30,10 @@ class ListingSoon(unittest.TestCase):
         self.assertIsNone(S.listing_soon_signal(co([("EFFECT", "2026-11-01")]), self.TODAY))                      # 14日より前
         self.assertIsNone(S.listing_soon_signal(co([("EFFECT", "2026-12-11")], ns="upcoming"), self.TODAY))       # 予定表にある
         self.assertIsNone(S.listing_soon_signal(co([("S-11/A", "2026-12-01"), ("EFFECT", "2026-12-11")]), self.TODAY))  # REIT
+        self.assertIsNone(S.listing_soon_signal(co([("EFFECT", "2026-12-11"), ("424B1", "2026-12-11")]), self.TODAY))  # 424B1 で出す IPO
+        self.assertIsNone(S.listing_soon_signal(co([("EFFECT", "2026-06-01"), ("EFFECT", "2026-12-11")]), self.TODAY))  # 2回目の EFFECT
+        c = co([("EFFECT", "2026-12-11")]); c["sec_ticker"] = True
+        self.assertIsNone(S.listing_soon_signal(c, self.TODAY))                                                    # もう取引されている
 
     def test_merge_marks_upcoming_without_a_date(self):
         sec = [{"cik": "1", "company_name": "LIS Technologies", "ticker": "LIS", "filing_type": "EFFECT", "filing_date": "2026-10-26",

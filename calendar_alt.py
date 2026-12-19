@@ -90,6 +90,8 @@ def parse_calendar(page: str):
         raise ValueError(f"IPOScoop calendar layout changed: {heads[:9]}")
     upcoming, priced = [], []
     for c, link in rows:
+        if len(c) < len(CAL_HEADERS):
+            continue   # 列の足りない行（広告や区切り）。ひとつのせいで全体を失わない
         kind, d = parse_expected(c[7])
         tk = _ticker(c[1])
         if not kind or not c[0]:
@@ -105,7 +107,8 @@ def parse_calendar(page: str):
             priced.append(item)
         else:
             item.update(expected_date=d.isoformat(),
-                        price_range=f"{low}-{high}" if low and high else None, _week=(kind == "week"))
+                        price_range=f"{low}-{high}" if low and high else None,
+                        expected_week=(kind == "week"))   # 「Week of」：日付はその週の金曜日（仮）
             upcoming.append(item)
     return upcoming, priced
 
@@ -117,6 +120,8 @@ def parse_last12(page: str, today: date):
     since = today - timedelta(days=RECENT_DAYS)
     out = []
     for c, link in rows:
+        if len(c) < len(L12_HEADERS):
+            continue
         d = _mdy(c[3])
         if not d or d < since:
             continue
@@ -210,10 +215,49 @@ async def fetch(httpx, today=None) -> dict:
             await asyncio.sleep(1)
         for it in upcoming + list(priced.values()):
             it.pop("_detail", None)
-            it.pop("_week", None)
         result["upcoming"] = upcoming
         result["priced"] = list(priced.values())
     print(f"  upcoming={len(result['upcoming'])}, priced(last {RECENT_DAYS}d)={len(result['priced'])}, exchanges={got}")
     for it in result["upcoming"]:
         print(f"    upcoming {it['ticker']}: {it['expected_date']} {it.get('price_range')} {it.get('exchange')}")
     return result
+
+
+async def fill_offer_prices(httpx, worker_url, admin_token, today=None):
+    """上場済なのに公開価格が空の銘柄を、IPOScoop の直近12か月の表で埋める（ティッカーと上場日±7日が一致したものだけ）。
+    Nasdaq が動いていた頃から空の銘柄もある（2026-12-19：FBDT・IOND）。直接上場など公開価格が本当に無い銘柄は表に無いので触らない。
+    送るのは公開価格だけ（status は listed のまま。D1 の更新は空の値で上書きしない）"""
+    if not worker_url or not admin_token:
+        return 0
+    today = today or datetime.now().date()
+    async with httpx.AsyncClient(timeout=40, follow_redirects=True) as client:
+        r = await client.get(f"{worker_url}/api/ipos/listed")
+        missing = [i for i in (r.json() if r.status_code == 200 else []) if not i.get("offer_price") and i.get("ticker")]
+        if not missing:
+            return 0
+        page = await client.get(f"{BASE}/last-12-months/", headers={"User-Agent": UA})
+        if page.status_code != 200:
+            return 0
+        global RECENT_DAYS
+        keep, RECENT_DAYS = RECENT_DAYS, 400
+        try:
+            rows = parse_last12(page.text, today)
+        finally:
+            RECENT_DAYS = keep
+        fixes = []
+        for i in missing:
+            d0 = i.get("actual_date") or i.get("expected_date")
+            for row in rows:
+                if row["ticker"] != i["ticker"].upper() or not row.get("offer_price") or not d0:
+                    continue
+                if abs((date.fromisoformat(row["actual_date"]) - date.fromisoformat(d0[:10])).days) <= 7:
+                    # country は送らないと Worker が 'US' で上書きするので、今の値をそのまま送る
+                    fixes.append({"id": i["id"], "company_name": i["company_name"], "ticker": i["ticker"],
+                                  "country": i.get("country"), "status": "listed", "offer_price": row["offer_price"]})
+                    break
+        if fixes:
+            resp = await client.post(f"{worker_url}/api/admin/update", json={"ipos": fixes},
+                                     headers={"Authorization": f"Bearer {admin_token}"})
+            print(f"  offer prices filled from IPOScoop: {[(f['ticker'], f['offer_price']) for f in fixes]} -> {resp.status_code}")
+        return len(fixes)
+

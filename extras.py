@@ -235,7 +235,8 @@ async def update_lockups(httpx, headers, worker_url, admin_token, alt_priced=Non
     elif alt_priced:
         alt = _alt_lockup_rows(alt_priced, lockup_days_of or (lambda t: None), now)
         have = {(v.get("ticker"), v.get("priced_date")) for k, v in cache.items() if not k.startswith("scoop:")}
-        added = {k: v for k, v in alt.items() if (v["ticker"], v["priced_date"]) not in have}
+        # すでにある代わりの行は作り直さない（作り直すと SEC の確かめ直しの記録が毎回消えていた）
+        added = {k: v for k, v in alt.items() if (v["ticker"], v["priced_date"]) not in have and k not in cache}
         cache.update(added)
         print(f"  ::warning::Nasdaq calendar unavailable — {len(added)} lockup rows from IPOScoop + S-1 lockup days")
     if not priced and worker_url and admin_token and cik_of:

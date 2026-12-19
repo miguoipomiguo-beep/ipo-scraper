@@ -36,6 +36,18 @@ class Calendar(unittest.TestCase):
         klar = next(i for i in self.priced if i["ticker"] == "KLAR")
         self.assertEqual((klar["actual_date"], klar["offer_price"]), ("2025-09-10", 40.0))
 
+    def test_week_of_is_marked(self):
+        figr = next(i for i in self.up if i["ticker"] == "FIGR")
+        self.assertFalse(figr["expected_week"])
+        self.assertTrue(any(i["expected_week"] for i in self.up))     # 「Week of」の行がある
+
+    def test_short_rows_are_skipped(self):
+        page = ("<table><tr>" + "".join(f"<th>{h}</th>" for h in C.CAL_HEADERS) + "</tr>"
+                "<tr><td>Ad</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr>"
+                "<tr><td>Real Co</td><td>REAL</td><td>GS</td><td>5.0</td><td>10.00</td><td>12.00</td><td>$ 55.0 mil</td><td>1/14/2027 Wednesday</td></tr></table>")
+        up, _ = C.parse_calendar(page)
+        self.assertEqual([i["ticker"] for i in up], ["REAL"])
+
     def test_layout_change_is_loud(self):
         with self.assertRaises(ValueError):
             C.parse_calendar("<table><tr><th>Name</th></tr></table>")

@@ -190,6 +190,7 @@ async def fetch_sec_filings() -> list:
                     "events": events,
                     "latest_s1_accession": latest_s1_accession,
                     "exchange_reg_date": exchange_reg_date,
+                    "sec_ticker": bool(tickers),   # SEC のティッカー（取引が始まってから付く）
                 })
 
                 await asyncio.sleep(0.15)  # SEC rate limit: ~10 req/sec
@@ -304,6 +305,7 @@ def merge_all(sec_companies: list, nasdaq_data: dict) -> list:
             "events": c.get("events", []),
             "nasdaq_status": None,
             "exchange_reg_date": c.get("exchange_reg_date"),
+            "sec_ticker": c.get("sec_ticker"),
         }
 
     print(f"  SEC: {len(companies)} unique companies")
@@ -413,6 +415,8 @@ def apply_nasdaq_data(company: dict, nasdaq_info: dict):
     company["ticker"] = nasdaq_info.get("ticker") or company.get("ticker")
     company["exchange"] = nasdaq_info.get("exchange") or company.get("exchange")
     company["expected_date"] = nasdaq_info.get("expected_date") or company.get("expected_date")
+    # IPOScoop の「Week of」から作った仮の日付（通知で「日付が決まった／変わった」と言わないため）
+    company["expected_week"] = bool(nasdaq_info.get("expected_week")) if nasdaq_info.get("expected_date") else False
     company["actual_date"] = nasdaq_info.get("actual_date") or company.get("actual_date")
     company["shares_offered"] = nasdaq_info.get("shares_offered") or company.get("shares_offered")
     company["offer_price"] = nasdaq_info.get("offer_price") or company.get("offer_price")
@@ -450,6 +454,7 @@ def build_from_nasdaq(ninfo: dict) -> dict:
         "ticker": ninfo.get("ticker"),
         "exchange": ninfo.get("exchange"),
         "expected_date": ninfo.get("expected_date"),
+        "expected_week": bool(ninfo.get("expected_week")),
         "actual_date": ninfo.get("actual_date"),
         "price_range_low": low,
         "price_range_high": high,
@@ -474,8 +479,12 @@ def listing_soon_signal(company: dict, today: str):
     if company.get("nasdaq_status"):
         return None
     events = company.get("events", [])
-    if any(e.get("filing_type") in ("424B4", "RW", "S-11", "S-11/A") for e in events):
-        return None   # 価格決定済み・撤回・REIT（REIT は予定表に無ければ対象外の決まり）
+    if any(e.get("filing_type") in ("424B4", "424B1", "424B3", "RW", "S-11", "S-11/A") for e in events):
+        return None   # 価格決定済み（424B1/B3 で出す IPO もある）・撤回・REIT（REIT は予定表に無ければ対象外の決まり）
+    if sum(1 for e in events if e.get("filing_type") == "EFFECT") >= 2:
+        return None   # 2回目の EFFECT：上場後の売出しなど（従来どおり上場済の判定へ）
+    if company.get("sec_ticker"):
+        return None   # SEC にティッカーがある＝もう取引されている会社（上場後の追加の届出）
     effect = max((e.get("event_date") or "" for e in events if e.get("filing_type") == "EFFECT"), default="")
     sig = max(effect, company.get("exchange_reg_date") or "")
     if not sig:
@@ -642,6 +651,7 @@ async def detect_and_notify(ipos: list):
         new_snapshot[ipo_id] = {
             "status": status,
             "expected_date": expected_date,
+            "expected_week": bool(ipo.get("expected_week")),
             "price_low": price_low,
             "price_high": price_high,
             "offer_price": offer_price,
@@ -667,7 +677,12 @@ async def detect_and_notify(ipos: list):
             })
 
         # 2. 上場日決定（undated → dated）
-        if expected_date and not prev.get("expected_date"):
+        # 「Week of」の仮の日付は通知しない。同じ週の中で正確な日付が出たら「決まった」として送る
+        refined = (expected_date and prev.get("expected_date") and prev.get("expected_week")
+                   and abs((datetime.strptime(expected_date, "%Y-%m-%d") - datetime.strptime(prev["expected_date"], "%Y-%m-%d")).days) <= 6)
+        if ipo.get("expected_week"):
+            pass
+        elif expected_date and (not prev.get("expected_date") or refined):
             changes.append({
                 "ipo_id": ipo_id, "type": "date_announced",
                 "title": f"{ticker} - Date Announced",
@@ -681,7 +696,8 @@ async def detect_and_notify(ipos: list):
             })
 
         # 3. 上場日変更（延期）
-        if expected_date and prev.get("expected_date") and expected_date != prev["expected_date"]:
+        if (expected_date and prev.get("expected_date") and expected_date != prev["expected_date"]
+                and not refined and not ipo.get("expected_week")):
             changes.append({
                 "ipo_id": ipo_id, "type": "postponed",
                 "title": f"{ticker} - Date Changed",
@@ -978,6 +994,8 @@ def _is_unknown_answer(d: dict) -> bool:
     desc = d.get("description") or ""
     if _UNKNOWN_DESC.search(desc):
         return True
+    if len(re.sub(r"[^A-Za-z]", "", desc)) < 10:
+        return True   # 「...」だけなど中身の無い返事（2026-12：Phalanx Acquisition Corp I が「...」のまま表示されていた）
     return str(d.get("products_services", "")).strip().lower() in ("unknown", "n/a", "none")
 
 
@@ -1785,6 +1803,13 @@ async def main():
                                   ANTHROPIC_KEY, WORKER_URL, ADMIN_TOKEN)
     except Exception as e:
         print(f"  S-1 analysis error: {type(e).__name__}: {str(e)[:200]}")
+
+    # 上場済なのに公開価格が空の銘柄を IPOScoop で埋める（Nasdaq の有無に関係なく、空のものだけ）
+    try:
+        import calendar_alt
+        await calendar_alt.fill_offer_prices(httpx, WORKER_URL, ADMIN_TOKEN)
+    except Exception as e:
+        print(f"  ! offer price fill failed: {type(e).__name__}: {str(e)[:150]}")
 
     # 1.5 似た過去IPO。S-1 分析のロックアップ日数を使うので、その後に動かす。失敗してもほかに影響させない
     try:
