@@ -1,125 +1,26 @@
 {
- "batch_id": "msgbatch_017xBaqpxYnQUEAgqhEjyiYA",
+ "batch_id": "msgbatch_01GaHHXnfvqg6XncM6QdqkWP",
  "items": {
-  "s1-0001104659-26-064247": {
-   "accession": "0001104659-26-064247",
+  "s1-0001104659-26-063967": {
+   "accession": "0001104659-26-063967",
    "hints": {
     "currency": null,
-    "lockup_days": null,
+    "lockup_days": 180,
     "unit": "units"
    },
    "ipo_id": "0001997389"
   },
-  "s1-0001104659-26-084856": {
-   "accession": "0001104659-26-084856",
-   "hints": {
-    "currency": null,
-    "lockup_days": null,
-    "unit": "thousands"
-   },
-   "ipo_id": "REF"
-  },
-  "s1-0001193125-26-269038": {
-   "accession": "0001193125-26-269038",
-   "hints": {
-    "currency": null,
-    "lockup_days": null,
-    "unit": "units"
-   },
-   "ipo_id": "NARA"
-  },
-  "s1-0001213900-26-024191": {
-   "accession": "0001213900-26-024191",
-   "hints": {
-    "currency": null,
-    "lockup_days": null,
-    "unit": "units"
-   },
-   "ipo_id": "APN"
-  },
-  "s1-0001213900-26-040098": {
-   "accession": "0001213900-26-040098",
+  "s1-0001213900-26-091921": {
+   "accession": "0001213900-26-091921",
    "hints": {
     "currency": null,
     "lockup_days": 180,
-    "unit": "units"
-   },
-   "ipo_id": "NEUT"
-  },
-  "s1-0001213900-26-046363": {
-   "accession": "0001213900-26-046363",
-   "hints": {
-    "currency": null,
-    "lockup_days": null,
-    "unit": "units"
-   },
-   "ipo_id": "IBL"
-  },
-  "s1-0001213900-26-072712": {
-   "accession": "0001213900-26-072712",
-   "hints": {
-    "currency": null,
-    "lockup_days": null,
-    "unit": "units"
-   },
-   "ipo_id": "0002110119"
-  },
-  "s1-0001213900-26-080104": {
-   "accession": "0001213900-26-080104",
-   "hints": {
-    "currency": null,
-    "lockup_days": 180,
-    "unit": "thousands"
-   },
-   "ipo_id": "0002104296"
-  },
-  "s1-0001213900-26-097374": {
-   "accession": "0001213900-26-097374",
-   "hints": {
-    "currency": null,
-    "lockup_days": null,
     "unit": "units"
    },
    "ipo_id": "CHWM"
   },
-  "s1-0001213900-26-106636": {
-   "accession": "0001213900-26-106636",
-   "hints": {
-    "currency": null,
-    "lockup_days": 180,
-    "unit": "thousands"
-   },
-   "ipo_id": "RTSN"
-  },
-  "s1-0001493152-26-006594": {
-   "accession": "0001493152-26-006594",
-   "hints": {
-    "currency": null,
-    "lockup_days": null,
-    "unit": "units"
-   },
-   "ipo_id": "0002064555"
-  },
-  "s1-0001493152-26-016768": {
-   "accession": "0001493152-26-016768",
-   "hints": {
-    "currency": null,
-    "lockup_days": null,
-    "unit": "units"
-   },
-   "ipo_id": "GIVE"
-  },
-  "s1-0001493152-26-052907": {
-   "accession": "0001493152-26-052907",
-   "hints": {
-    "currency": null,
-    "lockup_days": null,
-    "unit": "units"
-   },
-   "ipo_id": "LIS"
-  },
-  "s1-0002149773-26-000011": {
-   "accession": "0002149773-26-000011",
+  "s1-0002149773-26-000010": {
+   "accession": "0002149773-26-000010",
    "hints": {
     "currency": null,
     "lockup_days": null,
@@ -128,5 +29,5 @@
    "ipo_id": "0002149773"
   }
  },
- "submitted_at": "2026-12-19T06:48:25+00:00"
+ "submitted_at": "2026-12-19T08:13:21+00:00"
 }

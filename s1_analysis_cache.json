@@ -106,6 +106,31 @@
    "SSTR"
   ]
  },
+ "0001104659-26-064247": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": true,
+  "ipo_id": "0001997389",
+  "pushed_to": []
+ },
  "0001104659-26-064950": {
   "analyzed_at": "2026-11-11T16:30:35+00:00",
   "data": {
@@ -563,6 +588,54 @@
   "ipo_id": "0002030771",
   "pushed_to": [
    "0002030771"
+  ]
+ },
+ "0001104659-26-084856": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": "2025",
+   "interim_net_income": -12148000,
+   "interim_period": "Thirteen weeks ended March 28, 2026",
+   "interim_revenue": 112300000,
+   "key_risks": [
+    "Reliance on consumer discretionary spending vulnerable to economic downturns",
+    "Failure to attract new customers or maintain returning customer base",
+    "Brand value and reputation dependent on maintaining engaged community and avoiding negative publicity"
+   ],
+   "key_risks_ja": [
+    "消費者の裁量的支出と景気後退への依存",
+    "新規顧客の獲得と既存顧客の維持の失敗",
+    "ブランド価値と評判の毀損リスク"
+   ],
+   "lockup_days": null,
+   "net_income": 12638000,
+   "net_income_prior_year": 32930000,
+   "net_proceeds": 134500000,
+   "revenue": 507104000,
+   "revenue_prior_year": 438157000,
+   "underwriters": [
+    "J.P. Morgan",
+    "Morgan Stanley",
+    "Citigroup",
+    "RBC Capital Markets",
+    "Guggenheim Securities",
+    "Baird"
+   ],
+   "use_of_proceeds": [
+    "Partial repayment of term loans under the Credit Agreement (~$125.1 million)",
+    "Approximately $9.5 million for other purposes as stated in the prospectus"
+   ],
+   "use_of_proceeds_ja": [
+    "タームローン一部返済（約1億2,510万ドル）",
+    "その他の用途に約950万ドル"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "REF",
+  "pushed_to": [
+   "REF"
   ]
  },
  "0001104659-26-086075": {
@@ -3645,6 +3718,31 @@
    "KARD"
   ]
  },
+ "0001193125-26-269038": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": true,
+  "ipo_id": "NARA",
+  "pushed_to": []
+ },
  "0001193125-26-285598": {
   "analyzed_at": "2026-11-28T06:00:13+00:00",
   "data": {
@@ -5930,6 +6028,43 @@
    "0002081737"
   ]
  },
+ "0001213900-26-024191": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Blank check company with no operating history and no revenues",
+    "Public shareholders may not vote on initial business combination",
+    "Sponsor controls board appointment and substantial shareholder influence"
+   ],
+   "key_risks_ja": [
+    "運営実績も収益もないブランクチェック会社である",
+    "公開株主が business combination に投票できない可能性がある",
+    "スポンサーが取締役任命を支配し株主投票に大きな影響力を持つ"
+   ],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "Berenberg Capital Markets"
+   ],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "APN",
+  "pushed_to": [
+   "APN"
+  ]
+ },
  "0001213900-26-024460": {
   "analyzed_at": "2026-11-11T16:30:35+00:00",
   "data": {
@@ -6107,6 +6242,39 @@
    "FGO"
   ]
  },
+ "0001213900-26-040098": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [
+    "Expanding geographic reach of fiber-optic network",
+    "Working capital and other general corporate purposes"
+   ],
+   "use_of_proceeds_ja": [
+    "光ファイバーネットワークの地理的範囲の拡大",
+    "運転資金およびその他一般的な企業目的"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "NEUT",
+  "pushed_to": [
+   "NEUT"
+  ]
+ },
  "0001213900-26-046310": {
   "analyzed_at": "2026-11-11T16:30:35+00:00",
   "data": {
@@ -6131,6 +6299,49 @@
   "empty": true,
   "ipo_id": "NEUT",
   "pushed_to": []
+ },
+ "0001213900-26-046363": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Depends significantly on the strength of brand and reputation",
+    "Operates in a heavily regulated industry with ongoing compliance costs and penalties",
+    "Relies on ability to recruit and retain managers, doctors, and support staff"
+   ],
+   "key_risks_ja": [
+    "ブランドと評判の強さに大きく依存している",
+    "規制の厳しい業界で事業を行い、継続的なコンプライアンスコストと罰則リスクがある",
+    "マネージャー、医師、サポートスタッフの採用と定着に依存している"
+   ],
+   "lockup_days": 183,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [
+    "Establishing new aesthetic medical clinics",
+    "Marketing expenses",
+    "Purchasing new medical machines and equipment"
+   ],
+   "use_of_proceeds_ja": [
+    "新規美容医療クリニックの設立",
+    "マーケティング費用",
+    "新規医療機器・設備の購入"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "IBL",
+  "pushed_to": [
+   "IBL"
+  ]
  },
  "0001213900-26-049006": {
   "analyzed_at": "2026-11-11T16:30:35+00:00",
@@ -7154,6 +7365,43 @@
    "DSC"
   ]
  },
+ "0001213900-26-072712": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": "March 31, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Blank check company with no operating history and no revenues",
+    "Public shareholders may not vote on initial business combination; founder shares vote",
+    "Going concern doubt expressed by independent auditor"
+   ],
+   "key_risks_ja": [
+    "運営実績も収益もないブランクチェック会社である",
+    "公開株主が企業結合に投票できない場合があり、創業者株も議決に参加する",
+    "独立監査人が継続企業の前提に重大な疑義を示している"
+   ],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 250000000,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "BTIG"
+   ],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0002110119",
+  "pushed_to": [
+   "0002110119"
+  ]
+ },
  "0001213900-26-072996": {
   "analyzed_at": "2026-11-11T17:24:12+00:00",
   "data": {
@@ -7758,6 +8006,53 @@
   "pushed_to": [
    "TARX",
    "0002102720"
+  ]
+ },
+ "0001213900-26-080104": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": "2025",
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Dependence on supply and demand for live events such as sports and concerts",
+    "Reliance on third parties such as artists, teams, promoters and venues",
+    "Consumer willingness and ability to attend live events affecting revenue"
+   ],
+   "key_risks_ja": [
+    "スポーツやコンサートなどライブイベントの需給への依存",
+    "アーティスト、球団、興行主、会場など第三者への依存",
+    "イベント参加意欲・能力の変動による収益への影響"
+   ],
+   "lockup_days": 180,
+   "net_income": 2243909,
+   "net_income_prior_year": 930817,
+   "net_proceeds": 13100000,
+   "revenue": 29462572,
+   "revenue_prior_year": 17963131,
+   "underwriters": [
+    "Roth Capital Partners",
+    "Bancroft Capital",
+    "MDB Capital"
+   ],
+   "use_of_proceeds": [
+    "Continued development and maintenance of platform and related products",
+    "International expansion and strategic acquisitions",
+    "Sales and marketing, working capital and general corporate purposes"
+   ],
+   "use_of_proceeds_ja": [
+    "プラットフォームおよび関連製品・サービスの継続的な開発と保守",
+    "海外展開および戦略的買収",
+    "営業・マーケティング、運転資金および一般企業目的"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0002104296",
+  "pushed_to": [
+   "0002104296"
   ]
  },
  "0001213900-26-080433": {
@@ -8604,6 +8899,31 @@
    "HCPC"
   ]
  },
+ "0001213900-26-097374": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": true,
+  "ipo_id": "CHWM",
+  "pushed_to": []
+ },
  "0001213900-26-098404": {
   "analyzed_at": "2026-11-11T17:24:12+00:00",
   "data": {
@@ -9272,6 +9592,54 @@
   "ipo_id": "0000715837",
   "pushed_to": [
    "0000715837"
+  ]
+ },
+ "0001213900-26-106636": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": "2025",
+   "interim_net_income": -7525000,
+   "interim_period": "Six months ended June 30, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Restated fiscal 2025 financial statements due to accounting error",
+    "Dependence on success of RTN-001 clinical development in uHTN",
+    "Pre-revenue company with recurring operating losses"
+   ],
+   "key_risks_ja": [
+    "2025年度財務諸表の会計誤りによる修正再表示",
+    "RTN-001のuHTN向け臨床開発の成否への依存",
+    "売上がなく継続的な営業損失を計上している"
+   ],
+   "lockup_days": 180,
+   "net_income": -6301000,
+   "net_income_prior_year": -1910000,
+   "net_proceeds": 33800000,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "Leerink Partners",
+    "Guggenheim Securities",
+    "Oppenheimer & Co.",
+    "Titan Partners"
+   ],
+   "use_of_proceeds": [
+    "Complete Phase 2b clinical trial of RTN-001 in uHTN",
+    "Prepare, support and advance planned Phase 3 trial of RTN-001",
+    "Remaining proceeds for general corporate purposes"
+   ],
+   "use_of_proceeds_ja": [
+    "uHTNを対象としたRTN-001のPhase 2b臨床試験の完了",
+    "RTN-001の計画中Phase 3試験の準備・支援・推進",
+    "残余資金は一般企業目的に使用"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "RTSN",
+  "pushed_to": [
+   "RTSN"
   ]
  },
  "0001213900-26-107572": {
@@ -10186,7 +10554,8 @@
   "empty": false,
   "ipo_id": "LARS",
   "pushed_to": [
-   "LARS"
+   "LARS",
+   "LARSU"
   ]
  },
  "0001477932-26-005904": {
@@ -10300,6 +10669,47 @@
   "ipo_id": "JSTT",
   "pushed_to": [
    "JSTT"
+  ]
+ },
+ "0001493152-26-006594": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Operations in Hong Kong subject to evolving PRC laws and regulations",
+    "Cayman Islands holding company structure with operations via subsidiary",
+    "Possible PRC government oversight over business conducted in Hong Kong"
+   ],
+   "key_risks_ja": [
+    "香港事業は変化し続ける中国の法規制の影響を受ける",
+    "ケイマン諸島の持株会社構造で事業は子会社が担う",
+    "香港での事業運営に中国政府の監督が及ぶ可能性"
+   ],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 14401220,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [
+    "Approximately 25% for R&D of new functional materials",
+    "Remaining proceeds for general corporate purposes"
+   ],
+   "use_of_proceeds_ja": [
+    "調達資金の約25%を新機能材料のR&Dに充当",
+    "残余は一般的な企業運営目的に充当"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0002064555",
+  "pushed_to": [
+   "0002064555"
   ]
  },
  "0001493152-26-007858": {
@@ -10555,6 +10965,41 @@
   "ipo_id": "AAS",
   "pushed_to": [
    "AAS"
+  ]
+ },
+ "0001493152-26-016768": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 14280000,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "Blue Diamond Securities of America LLC"
+   ],
+   "use_of_proceeds": [
+    "Approximately 30% for software development",
+    "Remaining proceeds for general corporate purposes"
+   ],
+   "use_of_proceeds_ja": [
+    "ソフトウェア開発に約30%を充当",
+    "残額は一般企業目的に充当"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "GIVE",
+  "pushed_to": [
+   "GIVE"
   ]
  },
  "0001493152-26-020854": {
@@ -11803,6 +12248,52 @@
   "ipo_id": "AEIB",
   "pushed_to": [
    "AEIB"
+  ]
+ },
+ "0001493152-26-052907": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Investing in our common stock is speculative and involves a high degree of risk",
+    "No assurance Nasdaq listing will be approved or trading market will develop",
+    "Leak-out restrictions on holders of 0.5% or more of common stock after trading begins"
+   ],
+   "key_risks_ja": [
+    "本普通株式への投資は投機的で高いリスクを伴う",
+    "ナスダック上場承認や取引市場形成の保証がない",
+    "取引開始後0.5%以上保有者に対する売却制限（リークアウト）"
+   ],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 16400000,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "Titan Partners",
+    "Northland Capital Markets"
+   ],
+   "use_of_proceeds": [
+    "Research and development of uranium enrichment products and technology",
+    "Site characterization activities at the LIST Island",
+    "Working capital and general corporate purposes"
+   ],
+   "use_of_proceeds_ja": [
+    "ウラン濃縮製品・技術の研究開発",
+    "LIST島でのサイト特性評価活動",
+    "運転資金および一般企業目的"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "LIS",
+  "pushed_to": [
+   "LIS"
   ]
  },
  "0001493152-26-053406": {
@@ -13808,6 +14299,31 @@
   "pushed_to": [
    "AHJK"
   ]
+ },
+ "0002149773-26-000011": {
+  "analyzed_at": "2026-12-19T08:13:02+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": true,
+  "ipo_id": "0002149773",
+  "pushed_to": []
  },
  "0002149773-26-000012": {
   "analyzed_at": "2026-12-04T12:32:32+00:00",

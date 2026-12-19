@@ -7159,5 +7159,22 @@
     "description_de": "Aimei Health Technology II Co., Ltd. ist eine Blankoscheck-Gesellschaft (Special Purpose Acquisition Company), die einen Börsengang von Units durchführt. Jede Unit besteht aus einer Class-A-Stammaktie, einem Recht und einem rückrufbaren Warrant. Die Mittel sollen einen initialen Unternehmenszusammenschluss mit einem Zielunternehmen finanzieren, das nach Angabe des Unternehmens möglicherweise in China ansässig ist oder dort den Großteil seiner Geschäftstätigkeit ausübt. Der Auszug beschreibt keine bestehenden Geschäftstätigkeiten oder Produkte.",
     "ko_src": "d0a64fbc0a52",
     "de_src": "d0a64fbc0a52"
+  },
+  "LARSU": {
+    "description": "Laris Growth Acquisition Corp. is a special purpose acquisition company (SPAC) focused on identifying and merging with innovative growth-oriented businesses. The company aims to leverage its expertise and network to drive value creation in the companies it partners with.",
+    "products_services": "As a SPAC, Laris Growth Acquisition Corp. does not offer traditional products or services but seeks to acquire and support growth companies across various sectors.",
+    "industry": "Financial Services / Special Purpose Acquisition Companies (SPACs)",
+    "shares_outstanding": 200000000,
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Laris Growth Acquisition Corp.は、革新的な成長志向の企業との合併に注力する特別目的買収会社(SPAC)。経営陣の専門性とネットワークを活用し、提携先企業の価値創造を目指す。",
+    "products_services_ja": "SPACのため従来型の製品・サービスは提供しない。各種分野の成長企業の買収とその支援を目指す。",
+    "ja_src": "f2c609d05a58",
+    "description_ko": "Laris Growth Acquisition Corp.는 혁신적인 성장 지향 기업과의 합병을 목표로 하는 기업인수목적회사(SPAC)이다. 파트너 기업의 가치 창출을 위해 자사의 전문성과 네트워크를 활용하는 것을 목표로 한다.",
+    "products_services_ko": "SPAC으로서 Laris Growth Acquisition Corp.는 전통적인 제품이나 서비스를 제공하지 않으며, 다양한 분야의 성장 기업을 인수하고 지원하는 것을 추구한다.",
+    "description_de": "Laris Growth Acquisition Corp. ist eine Special Purpose Acquisition Company (SPAC), die sich auf die Identifizierung und Fusion mit innovativen, wachstumsorientierten Unternehmen konzentriert. Die Gesellschaft will ihre Expertise und ihr Netzwerk nutzen, um in den Unternehmen, mit denen sie zusammenarbeitet, Wertschöpfung voranzutreiben.",
+    "products_services_de": "Als SPAC bietet Laris Growth Acquisition Corp. keine klassischen Produkte oder Dienstleistungen an, sondern strebt die Übernahme und Unterstützung wachstumsstarker Unternehmen verschiedener Branchen an.",
+    "ko_src": "f2c609d05a58",
+    "de_src": "f2c609d05a58"
   }
 }
