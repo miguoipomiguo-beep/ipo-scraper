@@ -12400,6 +12400,11 @@
     "No assurance Nasdaq listing will be approved or trading market will develop",
     "Leak-out restrictions on holders of 0.5% or more of common stock after trading begins"
    ],
+   "key_risks_de": [
+    "Die Anlage in unsere Stammaktien ist spekulativ und mit einem hohen Risiko verbunden",
+    "Keine Gewähr für die Genehmigung der Nasdaq-Notierung oder die Entstehung eines Handelsmarkts",
+    "Verkaufsbeschränkungen (Leak-out) für Inhaber von 0,5 % oder mehr der Stammaktien nach Handelsbeginn"
+   ],
    "key_risks_ja": [
     "本普通株式への投資は投機的で高いリスクを伴う",
     "ナスダック上場承認や取引市場形成の保証がない",
@@ -12407,8 +12412,8 @@
    ],
    "key_risks_ko": [
     "당사 보통주 투자는 투기적이며 높은 위험을 수반함",
-    "나스닥 상장 승인이나 거래 시장 형성에 대한 보장 없음",
-    "거래 개시 후 보통주의 0.5% 이상 보유자에 대한 매도 제한(leak-out)"
+    "나스닥 상장 승인 및 거래 시장 형성에 대한 보장 없음",
+    "거래 개시 후 보통주 0.5% 이상 보유자에 대한 매도 제한"
    ],
    "lockup_days": 180,
    "net_income": null,
@@ -12425,6 +12430,11 @@
     "Site characterization activities at the LIST Island",
     "Working capital and general corporate purposes"
    ],
+   "use_of_proceeds_de": [
+    "Forschung und Entwicklung von Uran-Anreicherungsprodukten und -technologie",
+    "Standortcharakterisierungsarbeiten auf der LIST Island",
+    "Betriebskapital und allgemeine Unternehmenszwecke"
+   ],
    "use_of_proceeds_ja": [
     "ウラン濃縮製品・技術の研究開発",
     "LIST島でのサイト特性評価活動",
@@ -12433,7 +12443,7 @@
    "use_of_proceeds_ko": [
     "우라늄 농축 제품 및 기술의 연구개발",
     "LIST 섬에서의 부지 특성 조사 활동",
-    "운전자금 및 일반 기업 목적"
+    "운전자본 및 일반 기업 목적"
    ],
    "v": 3
   },
@@ -14447,6 +14457,31 @@
   "pushed_to": [
    "AHJK"
   ]
+ },
+ "0002149773-26-000008": {
+  "analyzed_at": "2026-12-19T10:58:33+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": true,
+  "ipo_id": "0002149773",
+  "pushed_to": []
  },
  "0002149773-26-000010": {
   "analyzed_at": "2026-12-19T08:55:50+00:00",
