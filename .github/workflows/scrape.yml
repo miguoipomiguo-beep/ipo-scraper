@@ -15,12 +15,12 @@ jobs:
     timeout-minutes: 90
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5   # v4 は Node.js 20（2026-04 に保守終了）。v5 は Node.js 24
         with:
           token: ${{ secrets.GH_TOKEN }}
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6   # v5 は Node.js 20。v6 は Node.js 24
         with:
           python-version: '3.12'
 
