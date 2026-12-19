@@ -1612,10 +1612,12 @@ async def main():
             pid = prev.get("id")
             if not pid or pid in merged_ids or prev.get("status") == "excluded":
                 continue
-            if prev.get("status") == "listed" and (prev.get("actual_date") or prev.get("expected_date") or "") < recent_listed:
-                continue
-            if (prev.get("cik") or "").lstrip("0") in merged_ciks:
-                continue   # 同じ会社が別の ID（ティッカー／CIK）で入っている
+            if prev.get("status") == "listed":
+                if (prev.get("actual_date") or prev.get("expected_date") or "") < recent_listed:
+                    continue
+                if (prev.get("cik") or "").lstrip("0") in merged_ciks:
+                    continue   # 上場済の引き継ぎだけ：同じ会社が別の ID で今の一覧にある
+            # 上場済以外は従来どおり（同じ会社をティッカーと CIK の2つの ID で持つことがあり、どちらも残す）
             merged.append(prev)
             restored += 1
         if restored:
