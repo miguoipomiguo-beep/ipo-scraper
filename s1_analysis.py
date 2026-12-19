@@ -97,7 +97,8 @@ def excerpt(text: str) -> str:
         ("COVER", _cover(text)),
         ("OFFERING", _offering_lines(text)),
         ("SUMMARY FINANCIAL DATA", _section(
-            text, r"Summary (Consolidated |Historical |Combined )?(Financial|Operating|Historical)[\w ,]*(Data|Information)", 4500)),
+            text, r"Summary (Consolidated |Historical |Combined )?(Financial|Operating|Historical)[\w ,]*(Data|Information)"
+                  r"|Selected (Consolidated )?Financial[\w ,]*(Data|Information)", 4500)),
         ("RISK SUMMARY", _section(
             text, r"Risk Factors Summary|Summary (of )?Risk Factors|Summary Risk Factors|Risks Related to Our Business", 2200)),
     ):
@@ -312,6 +313,22 @@ def _now() -> str:
 # 対象選び
 # ------------------------------------------------------------
 
+S1_FORMS = ("S-1", "S-1/A", "F-1", "F-1/A", "S-11", "S-11/A")
+MAX_FALLBACK = 4   # 最新の届出書が空のとき、さかのぼる数
+
+
+def _candidates(ipo: dict, accession_of) -> list:
+    """分析する届出書の候補：いつもの1通（accession_of）→ 同じ会社のほかの届出書を新しい順に"""
+    first = accession_of(ipo)
+    out = [first] if first else []
+    evs = sorted((e for e in ipo.get("events", []) if e.get("filing_type") in S1_FORMS and e.get("sec_accession")),
+                 key=lambda e: e.get("event_date") or "", reverse=True)
+    for e in evs:
+        if e["sec_accession"] not in out:
+            out.append(e["sec_accession"])
+    return out[:MAX_FALLBACK + 1]
+
+
 def _targets(ipos: list, cache: dict, accession_of) -> list:
     today = datetime.now().strftime("%Y-%m-%d")
     recent = (datetime.now() - timedelta(days=LISTED_LOOKBACK_DAYS)).strftime("%Y-%m-%d")
@@ -325,7 +342,13 @@ def _targets(ipos: list, cache: dict, accession_of) -> list:
         if status == "listed" and (ipo.get("actual_date") or ipo.get("expected_date") or "") < recent \
                 and not ipo.get("_lockup_watch"):      # ロックアップ解除前の銘柄は古くても分析する（1.3）
             continue
-        acc = accession_of(ipo)
+        acc = None
+        for cand in _candidates(ipo, accession_of):
+            done = cache.get(cand)
+            if done and done.get("empty") and (done.get("data") or {}).get("v", 0) >= SCHEMA_VERSION:
+                continue   # 中身が無かった書類（添付書類だけの訂正など）→ 1つ前の届出書を見る
+            acc = cand
+            break
         if not acc or acc in seen:
             continue
         done = cache.get(acc)
@@ -364,6 +387,7 @@ async def run(ipos: list, fetch_text, accession_of, sec_client, api_key: str, wo
         state = await _submit(client, ipos, cache, fetch_text, accession_of, sec_client)
         if state:
             _save(STATE_PATH, state)
+        _save(CACHE_PATH, cache)   # 抜き出しが短すぎた書類の記録も残す
 
     if worker_url and admin_token:
         await _push(ipos, accession_of, cache, worker_url, admin_token)
@@ -439,7 +463,10 @@ async def _submit(client, ipos, cache, fetch_text, accession_of, sec_client) -> 
             continue
         ex = excerpt(text)
         if len(ex) < 800:
-            print(f"  ! {ipo.get('ticker') or ipo.get('id')}: excerpt too short ({len(ex)})")
+            # 添付書類だけの訂正など。空として記録し、次の実行で1つ前の届出書を見る（記録しないと毎回取り直していた）
+            print(f"  ! {ipo.get('ticker') or ipo.get('id')}: excerpt too short ({len(ex)}), will try an earlier filing")
+            cache[acc] = {"ipo_id": ipo.get("id"), "data": {"v": SCHEMA_VERSION}, "analyzed_at": _now(),
+                          "pushed_to": [], "empty": True, "short": True}
             continue
         cid = _custom_id(acc)
         requests.append(build_request(cid, ipo.get("company_name", ""), ex))

@@ -31,8 +31,8 @@ HERE = Path(__file__).parent
 HISTORY_PATH = HERE / "similar_history.json"   # {"v", "rows": [{id,t,n,d,o,c,r,f:{...}}]}
 STATE_PATH = HERE / "similar_state.json"       # SEC の読み取り結果のキャッシュと、送った中身のハッシュ
 MODEL = "claude-haiku-5-5"
-LISTED_LOOKBACK_DAYS = 45
-MAX_NEW_DOCS = 30          # 1回の実行で新しく読む SEC 書類の上限
+LISTED_LOOKBACK_DAYS = 400   # 上場済タブ（最近の100件）に出る銘柄はすべて
+MAX_NEW_DOCS = 80          # 1回の実行で新しく読む SEC 書類の上限（読んだ書類はキャッシュするので、数回で行き渡る）
 PUSH_CHUNK = 50
 SCOOP_URL = "https://www.iposcoop.com/last-12-months/"
 UA = "usaipocalendarapp miguoipomiguo@gmail.com"
@@ -285,10 +285,17 @@ class Sec:
                 single = got
         return single
 
-    async def offering_of(self, cik, rows, priced):
+    async def offering_of(self, cik, rows, priced, listed_on=None):
         """時価総額のための株数：決まった後は 424B4（無ければ 424B1/424B3）、前は最新の S-1/A・F-1/A"""
         newest = lambda forms: sorted([r for r in rows if r["form"] in forms], key=lambda r: r["filingDate"], reverse=True)
-        cands = (newest(("424B4",)) or newest(("424B1", "424B3"))) if priced else []
+        cands = []
+        if priced:
+            # 上場時の目論見書＝上場日ごろの最初の 424B4（上場後の売出しなどでも 424B4 が出るので「最新」は使わない）
+            since = (date.fromisoformat(listed_on) - timedelta(days=10)).isoformat() if listed_on else ""
+            for forms in (("424B4",), ("424B1", "424B3")):
+                cands = sorted([r for r in rows if r["form"] in forms and r["filingDate"] >= since], key=lambda r: r["filingDate"])
+                if cands:
+                    break
         cands = cands or newest(("S-1/A", "F-1/A", "S-1", "F-1"))
         if not cands or not self.ai:
             return None
@@ -343,17 +350,22 @@ async def features_of(ipo: dict, sec: Sec, lockups: dict):
         rng = {"low": float(ipo["proposed_price_low"]), "high": float(ipo["proposed_price_high"])}
     mid = (rng["low"] + rng["high"]) / 2 if rng else None
     price = offer or mid
-    off = await sec.offering_of(cik, rows, priced)
+    off = await sec.offering_of(cik, rows, priced, ipo_date(ipo))
     shares_offered = ipo.get("shares_offered") or None
     deal = shares_offered * price if (shares_offered and price) else None
-    total = off.get("total_units") if off and off.get("status") == "ok" else None
+    total = None
+    if off and off.get("status") == "ok":
+        shares = sum(c.get("shares_after_offering") or 0 for c in off.get("classes") or [])
+        # 1 ADS あたりの株数：一覧の確認済みの値（ads_ratio）を優先し、無ければ目論見書から読んだ値
+        ratio = ipo.get("ads_ratio") or (off.get("shares_per_ads") if off.get("is_ads") and off.get("shares_per_ads") else 1)
+        total = shares / ratio if (shares and ratio) else None
     mcap = total * price if (total and price) else None
     if mcap and deal and mcap < deal * 1.05:       # 調達額より小さいのは読み違い
         mcap, total = None, None
     if not mcap and ipo.get("shares_outstanding") and price:
-        m2 = ipo["shares_outstanding"] * price
+        m2 = ipo["shares_outstanding"] / (ipo.get("ads_ratio") or 1) * price   # 株数は普通株、価格は 1 ADS あたり
         mcap = m2 if (not deal or m2 >= deal * 1.05) else None
-        total = ipo["shares_outstanding"] if mcap else None
+        total = ipo["shares_outstanding"] / (ipo.get("ads_ratio") or 1) if mcap else None
     sell = off.get("selling") if off and off.get("status") == "ok" else None
     forms = {r["form"] for r in rows}
     state = ((sub.get("addresses") or {}).get("business") or {}).get("stateOrCountry")
@@ -465,7 +477,7 @@ async def run(httpx, worker_url, admin_token, anthropic_key, s1_cache_path, dry_
 
     async with httpx.AsyncClient(timeout=60) as client:
         ipos = []
-        for path in ("/api/ipos/upcoming", "/api/ipos/listed"):
+        for path in ("/api/ipos/upcoming", "/api/ipos/listed", "/api/ipos/undated"):
             r = await client.get(worker_url + path)
             if r.status_code == 200:
                 ipos += r.json()
@@ -501,6 +513,8 @@ async def run(httpx, worker_url, admin_token, anthropic_key, s1_cache_path, dry_
                 continue
             if not f:
                 continue
+            if not f.get("_basis"):
+                continue   # 価格（公開価格・仮条件）がまだ分からない：規模で比べられないので出さない
             feats[iid] = {"at": today.isoformat(), "f": f}
             fd = first_day_for(ipo, scoop) if ipo.get("status") == "listed" else None
             # 過去の分に足す（上場前の値と、事実の初値だけ）
