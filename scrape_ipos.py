@@ -42,6 +42,7 @@ def _worker_auth() -> dict:
     return {"Authorization": f"Bearer {ADMIN_TOKEN}"}
 
 
+RESTORE_LISTED_DAYS = 95   # 前回の一覧から上場済を引き継ぐ範囲（Nasdaq のカレンダーは過去3か月分）
 HAIKU_MODEL = "claude-haiku-5-5"   # 第一候補。OpenRouter の無料モデルは混雑と1日50回の上限で安定しないので予備に回す
 FILING_FETCH_MAX = 60   # 説明文のために S-1 本文を取りにいく上限（SEC の待ち時間で1件約6秒）
 S1_MAX_PER_RUN = 50 if ANTHROPIC_KEY else 15   # 無料モデルだけのときは1日の回数上限があるので、説明文の分を残す
@@ -1602,12 +1603,21 @@ async def main():
         with open("ipo_data.json") as f:
             prev_data = json.load(f)
         merged_ids = {i.get("id") for i in merged}
+        merged_ciks = {(i.get("cik") or "").lstrip("0") for i in merged} - {""}
+        # 上場済は、Nasdaq のカレンダーが返していた範囲（上場から約3か月）だけ引き継ぐ。
+        # 2026-12-17〜 Nasdaq が取れず、上場済の40社が一覧から外れて S-1 分析などの対象から漏れた
+        recent_listed = (datetime.now() - timedelta(days=RESTORE_LISTED_DAYS)).strftime("%Y-%m-%d")
         restored = 0
         for prev in prev_data:
             pid = prev.get("id")
-            if pid and pid not in merged_ids and prev.get("status") not in ("listed", "excluded"):
-                merged.append(prev)
-                restored += 1
+            if not pid or pid in merged_ids or prev.get("status") == "excluded":
+                continue
+            if prev.get("status") == "listed" and (prev.get("actual_date") or prev.get("expected_date") or "") < recent_listed:
+                continue
+            if (prev.get("cik") or "").lstrip("0") in merged_ciks:
+                continue   # 同じ会社が別の ID（ティッカー／CIK）で入っている
+            merged.append(prev)
+            restored += 1
         if restored:
             print(f"  Restored {restored} companies from previous data")
     except Exception:
@@ -1679,7 +1689,28 @@ async def main():
             by_id = similar_us.lockup_days_by_id(Path(__file__).parent / "s1_analysis_cache.json")
             alt_priced = nasdaq["priced"]
             days_of = lambda tk: by_id.get(tk) or by_id.get(next((i.get("id") for i in merged if i.get("ticker") == tk), None))
-        await extras.update_lockups(httpx, NASDAQ_HEADERS, WORKER_URL, ADMIN_TOKEN, alt_priced, days_of)
+        cik_by_ticker = {(i.get("ticker") or "").upper(): i.get("cik") for i in merged if i.get("ticker") and i.get("cik")}
+
+        sec_tickers = {}
+
+        async def cik_of(tk):
+            """ロックアップの確かめ直し用：今の一覧 → SEC のティッカー対応表（company_tickers.json）"""
+            tk = tk.upper()
+            if cik_by_ticker.get(tk):
+                return cik_by_ticker[tk]
+            if not sec_tickers:
+                try:
+                    async with httpx.AsyncClient(timeout=60) as c:
+                        r = await c.get(f"{WORKER_URL}/api/admin/sec-fetch", headers=_worker_auth(),
+                                        params={"url": "https://www.sec.gov/files/company_tickers.json"})
+                        for row in (r.json() or {}).values():
+                            sec_tickers[str(row.get("ticker", "")).upper()] = str(row.get("cik_str"))
+                except Exception:
+                    sec_tickers["_failed"] = ""
+            return sec_tickers.get(tk) or sec_tickers.get(tk.rstrip("U"))
+
+        await extras.update_lockups(httpx, NASDAQ_HEADERS, WORKER_URL, ADMIN_TOKEN, alt_priced, days_of,
+                                    cik_of if nasdaq.get("_alt") else None)
     except Exception as e:
         print(f"  ! lockups failed: {type(e).__name__}: {str(e)[:200]}")
     await detect_and_notify(enriched)

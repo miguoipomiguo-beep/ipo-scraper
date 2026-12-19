@@ -24,6 +24,7 @@ MAX_DETAIL_PAGES = 40
 CAL_HEADERS = ["Company", "Symbol proposed", "Lead Managers", "Shares (Millions)", "Price Low", "Price High",
                "Est. $ Volume", "Expected to Trade"]
 L12_HEADERS = ["Company", "Symbol", "Industry", "Offer Date", "Shares (millions)", "Offer Price"]
+FILED_HEADERS = ["File Date", "Company", "Symbol", "Managers", "Shares(millions)", "PriceLow", "PriceHigh"]
 
 
 def _text(s: str) -> str:
@@ -129,6 +130,28 @@ def parse_last12(page: str, today: date):
     return out
 
 
+FILED_PRICED_DAYS = 45
+
+
+def parse_filed_priced(page: str, today: date):
+    """「最近の申請」のページで「Priced」とだけ書かれた行（日付は無い。KACQU のように他のページに出ないことがある）。
+    このページは数か月前の分まで並ぶので、申請日が FILED_PRICED_DAYS 日以内のものだけ（古い行は日付の無い銘柄を作ってしまう）"""
+    since = (today - timedelta(days=FILED_PRICED_DAYS)).isoformat()
+    heads, rows = _table(page)
+    if [h.replace(" ", "") for h in heads[:len(FILED_HEADERS)]] != [h.replace(" ", "") for h in FILED_HEADERS]:
+        raise ValueError(f"IPOScoop recently-filed layout changed: {heads[:8]}")
+    out = []
+    for c, link in rows:
+        if len(c) < 9 or c[8].strip().lower() != "priced" or c[0] < since:
+            continue
+        low, high = _num(c[5]), _num(c[6])
+        if not (low and low == high):
+            continue
+        out.append({"ticker": _ticker(c[2]), "company_name": _name(c[1]), "exchange": None,
+                    "offer_price": low, "_detail": link})
+    return out
+
+
 def parse_exchange(page: str):
     m = re.search(r"Exchange\s*</[^>]+>\s*(?:<[^>]+>\s*)*([A-Za-z][A-Za-z .]{1,40}?)\s*<", page)
     if not m:
@@ -152,11 +175,21 @@ async def fetch(httpx, today=None) -> dict:
             l12 = await client.get(f"{BASE}/last-12-months/")
             l12.raise_for_status()
             recent = parse_last12(l12.text, today)
+            await asyncio.sleep(1)
+            try:
+                fl = await client.get(f"{BASE}/ipos-recently-filed/")
+                fl.raise_for_status()
+                filed_priced = parse_filed_priced(fl.text, today)
+            except Exception as e:
+                print(f"  ::warning::IPOScoop recently-filed failed: {type(e).__name__}: {str(e)[:120]}")
+                filed_priced = []
         except Exception as e:
             print(f"  ::warning::IPOScoop failed: {type(e).__name__}: {str(e)[:150]}")
             return result
         # 公開価格が決まった分：カレンダー（当日）と直近12か月をティッカーでまとめる
         priced = {}
+        known = {it["ticker"] for it in recent + priced_now if it.get("ticker")}
+        recent = [it for it in filed_priced if it.get("ticker") and it["ticker"] not in known] + recent
         for it in recent + priced_now:
             key = it["ticker"] or it["company_name"]
             prev = priced.get(key)

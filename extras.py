@@ -104,7 +104,78 @@ def _alt_lockup_rows(alt_priced, lockup_days_of, now):
     return out
 
 
-async def update_lockups(httpx, headers, worker_url, admin_token, alt_priced=None, lockup_days_of=None):
+LOCKUP_WORD = re.compile(r"lock-?up", re.I)
+# 実際に変えたことを表す言い方（「できる」の決まり文句ではなく）
+LOCKUP_CHANGED = re.compile(
+    r"\b(waived|has waived|have waived|agreed to waive|waiver (?:of|from)|granted (?:a )?(?:waiver|release)|"
+    r"early release|released (?:from|early)|extended|extension of|amended|amendment (?:to|of)|terminated|"
+    r"will (?:now )?expire on|expiration (?:date )?(?:has been|was) (?:changed|moved|extended))\b", re.I)
+LOCKUP_BOILERPLATE = re.compile(r"\bmay\b|\bcould\b|\bmight\b|in (?:its|their) (?:sole )?discretion|without notice", re.I)
+RECHECK_FORMS = ("8-K", "6-K", "424B4", "S-1", "S-1/A", "F-1", "F-1/A")   # 424B3（再販）は定型文で誤検知が多いので外す
+IPO_DOC_DAYS = 10   # 上場日から10日以内の書類（上場時の目論見書など）は見ない
+
+
+def lockup_change_snippet(text: str):
+    """「lock-up」を含む文に、変えたことを表す言い方があればその文（「できる」の決まり文句は除く）"""
+    text = re.sub(r"&#\d+;|&[a-z]+;", " ", text)
+    for sent in re.split(r"(?<=[.;])\s+", re.sub(r"\s+", " ", text)):
+        if len(sent) > 1200 or not LOCKUP_WORD.search(sent):
+            continue
+        if LOCKUP_CHANGED.search(sent) and not LOCKUP_BOILERPLATE.search(sent):
+            return sent.strip()[:400]
+    return None
+
+
+async def sec_lockup_recheck(client, worker_url, admin_token, cache, now, cik_of):
+    """Nasdaq が使えないときの、解除が近い銘柄の確かめ直し（Nasdaq なら週1回 overview を読み直していた）。
+    前回の確認より後の SEC の書類（8-K・追加の目論見書など）に、ロックアップの免除・前倒し・延長らしい記述が
+    あれば印（sec_flag）を付けて警告を出す。日付は書き換えない（言い回しがさまざまで、読み違えると害が大きい）"""
+    auth = {"Authorization": f"Bearer {admin_token}"}
+    today = now.strftime("%Y-%m-%d")
+    soon = (now + timedelta(days=30)).strftime("%Y-%m-%d")
+    flagged = checked = 0
+    for did, v in cache.items():
+        if not (today <= (v.get("lockup_date") or "") <= soon) or not v.get("ticker"):
+            continue
+        cik = await cik_of(v["ticker"])
+        if not cik:
+            continue
+        try:
+            r = await client.get(f"{worker_url}/api/admin/sec-submissions", params={"cik": cik}, headers=auth)
+            f = r.json().get("filings", {}).get("recent", {})
+        except Exception:
+            continue
+        rows = [dict(zip(f.keys(), x)) for x in zip(*f.values())] if f else []
+        since = v.get("sec_checked") or v.get("checked") or v.get("priced_date") or ""
+        if v.get("priced_date"):
+            ipo_docs = (datetime.strptime(v["priced_date"], "%Y-%m-%d") + timedelta(days=IPO_DOC_DAYS)).strftime("%Y-%m-%d")
+            since = max(since, ipo_docs)
+        seen = set(v.get("sec_seen") or [])
+        for row in rows:
+            if row["form"] not in RECHECK_FORMS or row["filingDate"] <= since or row["accessionNumber"] in seen:
+                continue
+            url = (f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/"
+                   f"{row['accessionNumber'].replace('-', '')}/{row['primaryDocument']}")
+            try:
+                d = await client.get(f"{worker_url}/api/admin/sec-fetch", params={"url": url}, headers=auth)
+                text = re.sub(r"<[^>]+>", " ", d.text[:2_000_000]) if d.status_code == 200 else ""
+            except Exception:
+                continue
+            seen.add(row["accessionNumber"])
+            checked += 1
+            snip = lockup_change_snippet(text)
+            if snip:
+                v["sec_flag"] = {"form": row["form"], "date": row["filingDate"], "url": url, "text": snip}
+                flagged += 1
+                print(f"  ::warning::{v['ticker']} lockup ({v['lockup_date']}) may have changed — {row['form']} "
+                      f"{row['filingDate']} {url}")
+            await asyncio.sleep(0.5)
+        v["sec_seen"] = sorted(seen)[-50:]
+        v["sec_checked"] = today
+    print(f"  SEC recheck of lockups ending within 30 days: {checked} filings read, {flagged} possible changes")
+
+
+async def update_lockups(httpx, headers, worker_url, admin_token, alt_priced=None, lockup_days_of=None, cik_of=None):
     """alt_priced：Nasdaq のカレンダーが取れなかったときの代わりの上場済の一覧（calendar_alt）"""
     global _last_lockups
     print("\n=== Lockups ===")
@@ -167,6 +238,12 @@ async def update_lockups(httpx, headers, worker_url, admin_token, alt_priced=Non
         added = {k: v for k, v in alt.items() if (v["ticker"], v["priced_date"]) not in have}
         cache.update(added)
         print(f"  ::warning::Nasdaq calendar unavailable — {len(added)} lockup rows from IPOScoop + S-1 lockup days")
+    if not priced and worker_url and admin_token and cik_of:
+        try:
+            async with httpx.AsyncClient(timeout=60) as sc:
+                await sec_lockup_recheck(sc, worker_url, admin_token, cache, now, cik_of)
+        except Exception as e:
+            print(f"  ! SEC lockup recheck failed: {type(e).__name__}: {str(e)[:150]}")
     # 解除から60日を過ぎたものは暦から外す（キャッシュも軽く保つ）
     cutoff = (now - timedelta(days=60)).strftime("%Y-%m-%d")
     window = (now - timedelta(days=30 * LOCKUP_MONTHS + 31)).strftime("%Y-%m-%d")

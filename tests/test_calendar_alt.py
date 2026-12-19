@@ -56,6 +56,19 @@ class Last12(unittest.TestCase):
         self.assertEqual(rows[1]["company_name"], "Old Co")        # 括弧書きは外す
 
 
+class FiledPriced(unittest.TestCase):
+    PAGE = ("<table><tr><th>File Date</th><th>Company</th><th>Symbol</th><th>Managers</th><th>Shares(millions)</th>"
+            "<th>PriceLow</th><th>PriceHigh</th><th>Est $ Vol(millions)</th><th>ExpectedTo Trade</th></tr>"
+            "<tr><td>2026-12-15</td><td>Kartoon Studios Acquisition</td><td>KACQ U</td><td>x</td><td>11.50</td><td>$10.00</td>"
+            "<td>$10.00</td><td>$115.00</td><td>Priced</td><td>S/O</td></tr>"
+            "<tr><td>2026-06-01</td><td>Old Co</td><td>OLD</td><td>x</td><td>1</td><td>$5.00</td><td>$5.00</td><td>$5</td><td>Priced</td><td>S/O</td></tr>"
+            "<tr><td>2026-12-15</td><td>Not Yet</td><td>NYET</td><td>x</td><td>1</td><td>$5.00</td><td>$7.00</td><td>$5</td><td>TBA</td><td>S/O</td></tr></table>")
+
+    def test_recent_priced_only(self):
+        rows = C.parse_filed_priced(self.PAGE, date(2026, 12, 19))
+        self.assertEqual([(r["ticker"], r["offer_price"]) for r in rows], [("KACQU", 10.0)])
+
+
 class Exchange(unittest.TestCase):
     def test_detail_page(self):
         page = '<div><span>Exchange</span></div><div><span>NASDAQ</span></div><span>Shares (millions):</span>'
@@ -72,6 +85,18 @@ class LockupFallback(unittest.TestCase):
         self.assertEqual(list(rows), ["scoop:LIS:2026-12-16"])              # 日数が無い・SPAC は作らない
         r = rows["scoop:LIS:2026-12-16"]
         self.assertEqual((r["lockup_date"], r["quiet_period_date"]), ("2027-06-14", "2027-01-10"))
+
+
+class LockupRecheck(unittest.TestCase):
+    def test_change_words_near_lockup(self):
+        t = "On December 1, the representatives agreed to waive the lock-up restrictions for 2,000,000 shares held by the CEO."
+        self.assertIn("waive", extras.lockup_change_snippet(t))
+        self.assertIn("early release", extras.lockup_change_snippet("The Company announced an early release of the lock-up for employees."))
+        self.assertIsNone(extras.lockup_change_snippet("Our officers are subject to a 180-day lock-up period."))
+        boiler = ("Morgan Stanley may, in their sole discretion, release all or any portion of the shares subject to "
+                  "the lock-up agreements at any time.")
+        self.assertIsNone(extras.lockup_change_snippet(boiler))
+        self.assertIsNone(extras.lockup_change_snippet("Quarterly results released today."))
 
 
 if __name__ == "__main__":
