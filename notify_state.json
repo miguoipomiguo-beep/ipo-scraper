@@ -1,6 +1,9 @@
 {
  "day_before": {},
- "lockup": {},
+ "lockup": {
+  "DPC": "2026-12-22",
+  "DSC": "2026-12-22"
+ },
  "quiet": {},
  "ranges": {
   "TDHG": [

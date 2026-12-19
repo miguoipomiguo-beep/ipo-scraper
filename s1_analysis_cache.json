@@ -5489,10 +5489,20 @@
     "Dependence on the success of alnodesertib, its lead clinical candidate",
     "Substantial additional funding needed, which may not be available on acceptable terms"
    ],
+   "key_risks_de": [
+    "Das Unternehmen hat keine Umsätze und eine Historie erheblicher Nettoverluste",
+    "Abhängigkeit vom Erfolg von Alnodesertib, dem führenden klinischen Kandidaten",
+    "Erheblicher zusätzlicher Finanzierungsbedarf, der möglicherweise nicht zu akzeptablen Bedingungen verfügbar ist"
+   ],
    "key_risks_ja": [
     "収益がなく、多額の純損失を計上してきた実績がある",
     "主力臨床候補アルノデサーチブの成否への依存",
     "追加の多額の資金調達が必要で、望ましい条件で調達できない可能性"
+   ],
+   "key_risks_ko": [
+    "매출이 없고 지속적인 대규모 순손실 이력 보유",
+    "주력 임상 후보물질인 알노데살립의 성공 여부에 의존",
+    "상당한 추가 자금이 필요하며 합리적 조건으로 조달되지 않을 수 있음"
    ],
    "lockup_days": null,
    "net_income": -44868000,
@@ -5505,9 +5515,17 @@
     "Continue ongoing clinical development of alnodesertib, including Phase 2/3 trials",
     "Remaining proceeds for general corporate purposes and working capital"
    ],
+   "use_of_proceeds_de": [
+    "Fortgesetzte klinische Entwicklung von Alnodesertib, einschließlich Phase-2/3-Studien",
+    "Verbleibende Erlöse für allgemeine Unternehmenszwecke und Betriebskapital"
+   ],
    "use_of_proceeds_ja": [
     "アルノデサーチブの臨床開発の継続（第2/3相試験を含む）",
     "一般企業目的および運転資金に充当する残余資金"
+   ],
+   "use_of_proceeds_ko": [
+    "알노데살립의 2상/3상 임상시험을 포함한 지속적 임상 개발",
+    "일반 기업 목적 및 운전자금으로 잔여 수익금 사용"
    ],
    "v": 3
   },
@@ -13755,10 +13773,20 @@
     "Sponsor's sole beneficial owner is a PRC citizen, creating China-related risks",
     "Must complete initial business combination within 9 months or liquidate"
    ],
+   "key_risks_de": [
+    "Neu gegründete Blankoscheck-Gesellschaft ohne Betriebshistorie oder Umsätze",
+    "Der alleinige wirtschaftlich Berechtigte des Sponsors ist ein Staatsbürger der VR China, was China-bezogene Risiken scha",
+    "Der Unternehmenszusammenschluss muss innerhalb von 9 Monaten abgeschlossen werden, andernfalls erfolgt die Liquidation"
+   ],
    "key_risks_ja": [
     "設立直後のブランクチェック会社で運営実績・売上がない",
     "スポンサーの唯一の実質所有者が中国国籍で中国関連リスクがある",
     "9か月以内に事業統合を完了できない場合は清算が必要"
+   ],
+   "key_risks_ko": [
+    "운영 이력과 매출이 없는 신설 기업인수목적회사(SPAC)",
+    "스폰서의 단독 실질 소유주가 중국 국적자이므로 중국 관련 위험 존재",
+    "9개월 내에 기업결합을 완료하지 못하면 청산해야 함"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -13770,7 +13798,9 @@
     "D. Boral Capital"
    ],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
+   "use_of_proceeds_ko": [],
    "v": 3
   },
   "empty": false,
