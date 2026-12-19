@@ -1585,6 +1585,12 @@ async def main():
 
     sec = await fetch_sec_filings()
     nasdaq = await fetch_nasdaq_data()
+    if not any(nasdaq.values()):
+        # 2026-12-17〜 api.nasdaq.com がプログラムからのアクセスに返事をしない。上場予定・公開価格を IPOScoop から取る
+        print("::warning::NASDAQ IPO calendar returned nothing — using IPOScoop instead")
+        import calendar_alt
+        nasdaq = await calendar_alt.fetch(httpx)
+        nasdaq["_alt"] = True
 
     # NASDAQ Upcoming銘柄のCIK補完
     sec = await supplement_nasdaq_ciks(sec, nasdaq)
@@ -1667,7 +1673,13 @@ async def main():
 
     await update_worker(enriched)
     try:
-        await extras.update_lockups(httpx, NASDAQ_HEADERS, WORKER_URL, ADMIN_TOKEN)
+        alt_priced, days_of = None, None
+        if nasdaq.get("_alt"):
+            import similar_us
+            by_id = similar_us.lockup_days_by_id(Path(__file__).parent / "s1_analysis_cache.json")
+            alt_priced = nasdaq["priced"]
+            days_of = lambda tk: by_id.get(tk) or by_id.get(next((i.get("id") for i in merged if i.get("ticker") == tk), None))
+        await extras.update_lockups(httpx, NASDAQ_HEADERS, WORKER_URL, ADMIN_TOKEN, alt_priced, days_of)
     except Exception as e:
         print(f"  ! lockups failed: {type(e).__name__}: {str(e)[:200]}")
     await detect_and_notify(enriched)

@@ -81,7 +81,31 @@ def _is_spac(row):
 
 # ------------------------------------------------------------------ 1. lockups
 
-async def update_lockups(httpx, headers, worker_url, admin_token):
+QUIET_DAYS = 25   # クワイエット期間：上場から25日（Nasdaq が取れないときの計算用）
+
+
+def _alt_lockup_rows(alt_priced, lockup_days_of, now):
+    """Nasdaq が取れないときの代わり：IPOScoop の上場日 + S-1 分析のロックアップ日数。日数が分からなければ作らない"""
+    out = {}
+    for it in alt_priced or []:
+        tk, d = it.get("ticker"), it.get("actual_date")
+        days = lockup_days_of(tk)
+        if not (tk and d and days) or _is_spac({"companyName": it.get("company_name"), "proposedTickerSymbol": tk,
+                                                 "proposedSharePrice": str(it.get("offer_price") or "")}):
+            continue
+        d0 = datetime.strptime(d, "%Y-%m-%d")
+        did = f"scoop:{tk}:{d}"
+        out[did] = {"deal_id": did, "ticker": tk, "company_name": it.get("company_name"), "exchange": it.get("exchange"),
+                    "priced_date": d, "offer_price": it.get("offer_price"), "shares_offered": it.get("shares_offered"),
+                    "shares_outstanding": None, "lockup_days": days,
+                    "lockup_date": (d0 + timedelta(days=int(days))).strftime("%Y-%m-%d"),
+                    "quiet_period_date": (d0 + timedelta(days=QUIET_DAYS)).strftime("%Y-%m-%d"),
+                    "checked": now.strftime("%Y-%m-%d"), "source": "iposcoop+s1"}
+    return out
+
+
+async def update_lockups(httpx, headers, worker_url, admin_token, alt_priced=None, lockup_days_of=None):
+    """alt_priced：Nasdaq のカレンダーが取れなかったときの代わりの上場済の一覧（calendar_alt）"""
     global _last_lockups
     print("\n=== Lockups ===")
     cache = _load(LOCKUP_CACHE, {})
@@ -133,6 +157,16 @@ async def update_lockups(httpx, headers, worker_url, admin_token):
             }
             new += 1
             await asyncio.sleep(0.4)
+    if priced:
+        # Nasdaq が戻ったら、同じ銘柄の代わりの行（scoop:）は捨てる（同じ解除が2行にならないように）
+        nq = {(r.get("proposedTickerSymbol"), _mdy(r.get("pricedDate") or "")) for r in priced.values()}
+        cache = {k: v for k, v in cache.items() if not (k.startswith("scoop:") and (v.get("ticker"), v.get("priced_date")) in nq)}
+    elif alt_priced:
+        alt = _alt_lockup_rows(alt_priced, lockup_days_of or (lambda t: None), now)
+        have = {(v.get("ticker"), v.get("priced_date")) for k, v in cache.items() if not k.startswith("scoop:")}
+        added = {k: v for k, v in alt.items() if (v["ticker"], v["priced_date"]) not in have}
+        cache.update(added)
+        print(f"  ::warning::Nasdaq calendar unavailable — {len(added)} lockup rows from IPOScoop + S-1 lockup days")
     # 解除から60日を過ぎたものは暦から外す（キャッシュも軽く保つ）
     cutoff = (now - timedelta(days=60)).strftime("%Y-%m-%d")
     window = (now - timedelta(days=30 * LOCKUP_MONTHS + 31)).strftime("%Y-%m-%d")
