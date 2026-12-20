@@ -632,6 +632,11 @@
     "Failure to attract new customers or maintain returning customer base",
     "Brand value and reputation dependent on maintaining engaged community and avoiding negative publicity"
    ],
+   "key_risks_de": [
+    "Abhängigkeit von konjunkturanfälligen Konsumausgaben",
+    "Unfähigkeit, neue Kunden zu gewinnen oder den Stamm wiederkehrender Kunden zu halten",
+    "Markenwert und Reputation hängen vom Erhalt einer engagierten Community und der Vermeidung negativer Publizität ab"
+   ],
    "key_risks_ja": [
     "消費者の裁量的支出と景気後退への依存",
     "新規顧客の獲得と既存顧客の維持の失敗",
@@ -639,8 +644,8 @@
    ],
    "key_risks_ko": [
     "경기 침체에 취약한 소비재 지출에 대한 의존",
-    "신규 고객 확보 실패 또는 기존 고객 유지 실패",
-    "충성 고객 커뮤니티 유지 및 부정적 보도 회피에 따른 브랜드 가치와 평판"
+    "신규 고객 유치 또는 기존 고객 유지 실패",
+    "참여도 높은 커뮤니티 유지 및 부정적 보도 회피에 따른 브랜드 가치와 평판 의존"
    ],
    "lockup_days": null,
    "net_income": 12638000,
@@ -660,13 +665,17 @@
     "Partial repayment of term loans under the Credit Agreement (~$125.1 million)",
     "Approximately $9.5 million for other purposes as stated in the prospectus"
    ],
+   "use_of_proceeds_de": [
+    "Teilweise Rückzahlung von Terminkrediten gemäß Kreditvereinbarung (ca. 125,1 Mio. USD)",
+    "Ca. 9,5 Mio. USD für sonstige, im Prospekt genannte Zwecke"
+   ],
    "use_of_proceeds_ja": [
     "タームローン一部返済（約1億2,510万ドル）",
     "その他の用途に約950万ドル"
    ],
    "use_of_proceeds_ko": [
-    "신용 계약에 따른 기한부 대출 일부 상환(약 1억 2,510만 달러)",
-    "그 밖의 목적을 위한 약 950만 달러(투자설명서 기재 내용)"
+    "신용계약에 따른 기한부 대출 일부 상환(약 1억 2,510만 달러)",
+    "설명서에 기재된 기타 용도에 약 950만 달러"
    ],
    "v": 3
   },
@@ -6080,15 +6089,20 @@
     "Public shareholders may not vote on initial business combination",
     "Sponsor controls board appointment and substantial shareholder influence"
    ],
+   "key_risks_de": [
+    "Blank-Check-Gesellschaft ohne Geschäftshistorie und ohne Umsätze",
+    "Öffentliche Aktionäre können über die erste Unternehmenszusammenführung möglicherweise nicht abstimmen",
+    "Der Sponsor kontrolliert die Bestellung des Vorstands und hat erheblichen Einfluss auf Aktionäre"
+   ],
    "key_risks_ja": [
     "運営実績も収益もないブランクチェック会社である",
     "公開株主が business combination に投票できない可能性がある",
     "スポンサーが取締役任命を支配し株主投票に大きな影響力を持つ"
    ],
    "key_risks_ko": [
-    "운영 이력과 매출이 없는 블랭크 체크 회사",
-    "공개 주주는 최초 기업결합에 대해 투표하지 못할 수 있음",
-    "스폰서가 이사 선임을 통제하고 주주 영향력이 큼"
+    "운영 이력과 매출이 없는 특수목적회사(블랭크 체크 컴퍼니)",
+    "공모 주주는 최초 기업결합에 대해 투표하지 않을 수 있음",
+    "발기인이 이사 선임을 통제하고 주주 영향력이 상당함"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -6100,6 +6114,7 @@
     "Berenberg Capital Markets"
    ],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
    "use_of_proceeds_ko": [],
    "v": 3
@@ -6296,6 +6311,7 @@
    "interim_period": null,
    "interim_revenue": null,
    "key_risks": [],
+   "key_risks_de": [],
    "key_risks_ja": [],
    "key_risks_ko": [],
    "lockup_days": 180,
@@ -6309,12 +6325,16 @@
     "Expanding geographic reach of fiber-optic network",
     "Working capital and other general corporate purposes"
    ],
+   "use_of_proceeds_de": [
+    "Ausbau der geografischen Reichweite des Glasfasernetzes",
+    "Betriebskapital und sonstige allgemeine Unternehmenszwecke"
+   ],
    "use_of_proceeds_ja": [
     "光ファイバーネットワークの地理的範囲の拡大",
     "運転資金およびその他一般的な企業目的"
    ],
    "use_of_proceeds_ko": [
-    "광섬유 네트워크의 지리적 범위 확대",
+    "광케이블 네트워크의 지리적 확장",
     "운전자본 및 기타 일반 기업 목적"
    ],
    "v": 3
@@ -6363,15 +6383,20 @@
     "Operates in a heavily regulated industry with ongoing compliance costs and penalties",
     "Relies on ability to recruit and retain managers, doctors, and support staff"
    ],
+   "key_risks_de": [
+    "Erhebliche Abhängigkeit von der Stärke der Marke und Reputation",
+    "Tätigkeit in einer stark regulierten Branche mit laufenden Compliance-Kosten und Strafen",
+    "Abhängigkeit von der Fähigkeit, Manager, Ärzte und Support-Personal zu gewinnen und zu halten"
+   ],
    "key_risks_ja": [
     "ブランドと評判の強さに大きく依存している",
     "規制の厳しい業界で事業を行い、継続的なコンプライアンスコストと罰則リスクがある",
     "マネージャー、医師、サポートスタッフの採用と定着に依存している"
    ],
    "key_risks_ko": [
-    "브랜드 및 평판의 강도에 크게 의존",
-    "지속적인 규정 준수 비용과 벌금이 있는 고도로 규제된 산업에서 운영",
-    "관리자, 의사 및 지원 인력의 채용과 유지 능력에 의존"
+    "브랜드 강도와 평판에 크게 의존",
+    "지속적인 규제 준수 비용과 제재가 따르는 고도로 규제된 산업에서 운영",
+    "관리자, 의사 및 지원 인력의 채용 및 유지 능력에 의존"
    ],
    "lockup_days": 183,
    "net_income": null,
@@ -6385,6 +6410,11 @@
     "Marketing expenses",
     "Purchasing new medical machines and equipment"
    ],
+   "use_of_proceeds_de": [
+    "Eröffnung neuer ästhetisch-medizinischer Kliniken",
+    "Marketingaufwendungen",
+    "Anschaffung neuer medizinischer Geräte und Ausrüstung"
+   ],
    "use_of_proceeds_ja": [
     "新規美容医療クリニックの設立",
     "マーケティング費用",
@@ -6393,7 +6423,7 @@
    "use_of_proceeds_ko": [
     "신규 미용 의료 클리닉 설립",
     "마케팅 비용",
-    "신규 의료 기계 및 장비 구매"
+    "신규 의료 기기 및 장비 구매"
    ],
    "v": 3
   },
@@ -7438,15 +7468,20 @@
     "Public shareholders may not vote on initial business combination; founder shares vote",
     "Going concern doubt expressed by independent auditor"
    ],
+   "key_risks_de": [
+    "Blank-Check-Gesellschaft ohne Geschäftshistorie und ohne Umsätze",
+    "Öffentliche Aktionäre können über die erste Unternehmenszusammenführung möglicherweise nicht abstimmen; Gründeraktien st",
+    "Der unabhängige Abschlussprüfer äußert Zweifel an der Unternehmensfortführung"
+   ],
    "key_risks_ja": [
     "運営実績も収益もないブランクチェック会社である",
     "公開株主が企業結合に投票できない場合があり、創業者株も議決に参加する",
     "独立監査人が継続企業の前提に重大な疑義を示している"
    ],
    "key_risks_ko": [
-    "운영 이력과 매출이 없는 블랭크 체크 회사",
-    "공개 주주는 최초 기업결합에 대해 투표하지 못할 수 있음, 창립자 주식이 투표함",
-    "독립 감사인이 계속기업 의문을 제기함"
+    "운영 이력과 매출이 없는 특수목적회사(블랭크 체크 컴퍼니)",
+    "공모 주주는 최초 기업결합에 대해 투표하지 않을 수 있으며, 창립자 주식이 의결권 행사",
+    "독립 회계법인이 계속기업 의문을 표명"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -7458,6 +7493,7 @@
     "BTIG"
    ],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
    "use_of_proceeds_ko": [],
    "v": 3
@@ -8087,6 +8123,11 @@
     "Reliance on third parties such as artists, teams, promoters and venues",
     "Consumer willingness and ability to attend live events affecting revenue"
    ],
+   "key_risks_de": [
+    "Abhängigkeit von Angebot und Nachfrage bei Live-Veranstaltungen wie Sport und Konzerten",
+    "Abhängigkeit von Dritten wie Künstlern, Mannschaften, Veranstaltern und Veranstaltungsorten",
+    "Bereitschaft und Fähigkeit der Verbraucher, Live-Veranstaltungen zu besuchen, beeinflusst den Umsatz"
+   ],
    "key_risks_ja": [
     "スポーツやコンサートなどライブイベントの需給への依存",
     "アーティスト、球団、興行主、会場など第三者への依存",
@@ -8113,13 +8154,18 @@
     "International expansion and strategic acquisitions",
     "Sales and marketing, working capital and general corporate purposes"
    ],
+   "use_of_proceeds_de": [
+    "Kontinuierliche Entwicklung und Pflege der Plattform und verwandter Produkte",
+    "Internationale Expansion und strategische Akquisitionen",
+    "Vertrieb und Marketing, Betriebskapital und allgemeine Unternehmenszwecke"
+   ],
    "use_of_proceeds_ja": [
     "プラットフォームおよび関連製品・サービスの継続的な開発と保守",
     "海外展開および戦略的買収",
     "営業・マーケティング、運転資金および一般企業目的"
    ],
    "use_of_proceeds_ko": [
-    "플랫폼 및 관련 제품의 지속적인 개발과 유지 관리",
+    "플랫폼 및 관련 제품의 지속적 개발 및 유지보수",
     "해외 확장 및 전략적 인수",
     "영업 및 마케팅, 운전자본 및 일반 기업 목적"
    ],
@@ -8612,6 +8658,11 @@
     "Requires significant additional capital; substantial doubt about going concern",
     "No history of producing heavy mineral sands or rare earth elements"
    ],
+   "key_risks_de": [
+    "Verlusthistorie; möglicherweise keine Umsätze und keine Profitabilität",
+    "Erheblicher zusätzlicher Kapitalbedarf; erhebliche Zweifel an der Unternehmensfortführung",
+    "Keine Historie der Förderung von Schwermineralsanden oder Seltenerdelementen"
+   ],
    "key_risks_ja": [
     "損失の計上歴があり、収益化や黒字化が実現しない可能性",
     "追加資金が必要で、継続企業の前提に重大な疑義あり",
@@ -8619,8 +8670,8 @@
    ],
    "key_risks_ko": [
     "손실 이력; 매출을 창출하거나 수익성을 달성하지 못할 수 있음",
-    "상당한 추가 자본이 필요하며 계속기업 가정에 대한 중대한 의문 존재",
-    "중금속 모래 및 희토류 생산 이력 없음"
+    "상당한 추가 자본이 필요하며 계속기업 가정에 상당한 의문 존재",
+    "중광물 모래 또는 희토류 생산 이력 없음"
    ],
    "lockup_days": 180,
    "net_income": null,
@@ -8632,6 +8683,7 @@
     "Maxim Group LLC"
    ],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
    "use_of_proceeds_ko": [],
    "v": 3
@@ -9726,6 +9778,11 @@
     "Dependence on success of RTN-001 clinical development in uHTN",
     "Pre-revenue company with recurring operating losses"
    ],
+   "key_risks_de": [
+    "Neufassung der Finanzberichte für das Geschäftsjahr 2025 aufgrund eines Buchungsfehlers",
+    "Abhängigkeit vom Erfolg der klinischen Entwicklung von RTN-001 bei uHTN",
+    "Umsatzloses Unternehmen mit wiederkehrenden operativen Verlusten"
+   ],
    "key_risks_ja": [
     "2025年度財務諸表の会計誤りによる修正再表示",
     "RTN-001のuHTN向け臨床開発の成否への依存",
@@ -9733,8 +9790,8 @@
    ],
    "key_risks_ko": [
     "회계 오류로 인한 2025 회계연도 재무제표 재작성",
-    "uHTN에서 RTN-001 임상 개발 성공 여부에 대한 의존",
-    "매출이 없고 영업손실이 반복되는 기업"
+    "uHTN에서 RTN-001 임상 개발 성공에 대한 의존",
+    "매출이 없고 지속적인 영업손실을 보고하는 기업"
    ],
    "lockup_days": 180,
    "net_income": -6301000,
@@ -9752,6 +9809,11 @@
     "Complete Phase 2b clinical trial of RTN-001 in uHTN",
     "Prepare, support and advance planned Phase 3 trial of RTN-001",
     "Remaining proceeds for general corporate purposes"
+   ],
+   "use_of_proceeds_de": [
+    "Abschluss der klinischen Phase-2b-Studie mit RTN-001 bei uHTN",
+    "Vorbereitung, Unterstützung und Vorantreiben der geplanten Phase-3-Studie mit RTN-001",
+    "Restliche Erlöse für allgemeine Unternehmenszwecke"
    ],
    "use_of_proceeds_ja": [
     "uHTNを対象としたRTN-001のPhase 2b臨床試験の完了",
@@ -10813,13 +10875,18 @@
     "Cayman Islands holding company structure with operations via subsidiary",
     "Possible PRC government oversight over business conducted in Hong Kong"
    ],
+   "key_risks_de": [
+    "Geschäftstätigkeit in Hongkong unterliegt sich entwickelnden chinesischen Gesetzen und Vorschriften",
+    "Holdinggesellschaftsstruktur auf den Kaimaninseln, Geschäftstätigkeit über Tochtergesellschaft",
+    "Mögliche Aufsicht durch die chinesische Regierung über in Hongkong ausgeübte Geschäftstätigkeit"
+   ],
    "key_risks_ja": [
     "香港事業は変化し続ける中国の法規制の影響を受ける",
     "ケイマン諸島の持株会社構造で事業は子会社が担う",
     "香港での事業運営に中国政府の監督が及ぶ可能性"
    ],
    "key_risks_ko": [
-    "홍콩 내 사업은 변화하는 중국 법률 및 규정의 적용을 받음",
+    "홍콩 내 운영은 변화하는 중국 법률 및 규정의 적용을 받음",
     "케이맨 제도 지주회사 구조이며 자회사를 통해 운영",
     "홍콩에서 이루어지는 사업에 대한 중국 정부의 감독 가능성"
    ],
@@ -10833,6 +10900,10 @@
    "use_of_proceeds": [
     "Approximately 25% for R&D of new functional materials",
     "Remaining proceeds for general corporate purposes"
+   ],
+   "use_of_proceeds_de": [
+    "Ca. 25 % für Forschung und Entwicklung neuer Funktionsmaterialien",
+    "Restliche Erlöse für allgemeine Unternehmenszwecke"
    ],
    "use_of_proceeds_ja": [
     "調達資金の約25%を新機能材料のR&Dに充当",
@@ -11114,6 +11185,7 @@
    "interim_period": null,
    "interim_revenue": null,
    "key_risks": [],
+   "key_risks_de": [],
    "key_risks_ja": [],
    "key_risks_ko": [],
    "lockup_days": 180,
@@ -11128,6 +11200,10 @@
    "use_of_proceeds": [
     "Approximately 30% for software development",
     "Remaining proceeds for general corporate purposes"
+   ],
+   "use_of_proceeds_de": [
+    "Ca. 30 % für Softwareentwicklung",
+    "Restliche Erlöse für allgemeine Unternehmenszwecke"
    ],
    "use_of_proceeds_ja": [
     "ソフトウェア開発に約30%を充当",

@@ -7179,5 +7179,19 @@
     "products_services_de": "Als SPAC bietet Laris Growth Acquisition Corp. keine klassischen Produkte oder Dienstleistungen an, sondern strebt die Übernahme und Unterstützung wachstumsstarker Unternehmen verschiedener Branchen an.",
     "ko_src": "f2c609d05a58",
     "de_src": "f2c609d05a58"
+  },
+  "ASBH": {
+    "description": "American Savings Bank is a Honolulu-based commercial bank that has served Hawaii since 1925 and is a subsidiary of HEI. Its retail and commercial banking services span personal accounts, lending, and business financial solutions across the islands.",
+    "products_services": "Checking and savings accounts, home and consumer loans, business banking and commercial lending, online and mobile banking, and wealth management services.",
+    "industry": "Banking (commercial banking / financial services)",
+    "description_ja": "American Savings Bankはホノルルに本拠を置く商業銀行で、1925年からハワイで営業している。HEIの子会社。個人・法人向けの銀行業務を島全体で展開する。",
+    "products_services_ja": "当座預金・普通預金口座、住宅ローン・個人ローン、法人向け銀行業務・商業融資、オンライン・モバイルバンキング、資産運用サービス。",
+    "ja_src": "9e270e30e816",
+    "description_ko": "American Savings Bank는 1925년부터 하와이에 서비스를 제공해 온 호놀룰루 기반의 상업은행이며, HEI의 자회사이다. 이 은행의 개인 및 기업 금융 서비스는 하와이 전역에서 개인 계좌, 대출, 기업 금융 솔루션을 아우른다.",
+    "products_services_ko": "당좌예금 및 저축예금 계좌, 주택 및 소비자 대출, 기업 금융 및 상업 대출, 온라인 및 모바일 뱅킹, 자산관리 서비스.",
+    "description_de": "American Savings Bank ist eine in Honolulu ansässige Geschäftsbank, die seit 1925 auf Hawaii tätig ist und eine Tochtergesellschaft der HEI ist. Ihr Privat- und Firmenkundengeschäft umfasst persönliche Konten, Kreditvergabe und Finanzlösungen für Unternehmen auf den Inseln.",
+    "products_services_de": "Girokonten und Sparkonten, Immobilien- und Konsumentenkredite, Geschäftskundenbanking und gewerbliche Kreditvergabe, Online- und Mobile-Banking sowie Vermögensverwaltungsdienstleistungen.",
+    "ko_src": "9e270e30e816",
+    "de_src": "9e270e30e816"
   }
 }
