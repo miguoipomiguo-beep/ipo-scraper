@@ -2884,6 +2884,41 @@
    "0002143060"
   ]
  },
+ "0001185185-26-004748": {
+  "analyzed_at": "2026-12-23T19:00:24+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": "As of June 30, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Public shareholders may not vote on proposed business combination",
+    "Sponsor, officers and directors will vote in favor regardless of public shareholders",
+    "Limited time window of 12 months to complete initial business combination"
+   ],
+   "key_risks_ja": [
+    "公募株主が企業結合に投票できない可能性がある",
+    "スポンサー・役員は公募株主の投票に関係なく賛成票を投じる",
+    "初回企業結合を完了するための12か月という期限がある"
+   ],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "NIAA",
+  "pushed_to": [
+   "NIAA"
+  ]
+ },
  "0001185185-26-004843": {
   "analyzed_at": "2026-11-11T17:24:12+00:00",
   "data": {
