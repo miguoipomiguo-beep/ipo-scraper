@@ -2897,10 +2897,20 @@
     "Sponsor, officers and directors will vote in favor regardless of public shareholders",
     "Limited time window of 12 months to complete initial business combination"
    ],
+   "key_risks_de": [
+    "Öffentliche Aktionäre dürfen möglicherweise nicht über den vorgeschlagenen Unternehmenszusammenschluss abstimmen",
+    "Sponsor, Vorstandsmitglieder und Direktoren werden unabhängig von den öffentlichen Aktionären für den Zusammenschluss st",
+    "Begrenzter Zeitraum von 12 Monaten zum Abschluss des ersten Unternehmenszusammenschlusses"
+   ],
    "key_risks_ja": [
     "公募株主が企業結合に投票できない可能性がある",
     "スポンサー・役員は公募株主の投票に関係なく賛成票を投じる",
     "初回企業結合を完了するための12か月という期限がある"
+   ],
+   "key_risks_ko": [
+    "공개 주주는 제안된 기업결합에 대해 투표하지 못할 수 있음",
+    "스폰서, 임원 및 이사는 공개 주주와 관계없이 찬성 투표할 예정",
+    "최초 기업결합 완료까지 12개월의 제한된 기간"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -2910,7 +2920,9 @@
    "revenue_prior_year": null,
    "underwriters": [],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
+   "use_of_proceeds_ko": [],
    "v": 3
   },
   "empty": false,
