@@ -1,1 +1,15 @@
-{}
+{
+ "batch_id": "msgbatch_0121Dx9norfnoDqhGZBTyRLM",
+ "items": {
+  "s1-0001213900-26-132051": {
+   "accession": "0001213900-26-132051",
+   "hints": {
+    "currency": null,
+    "lockup_days": null,
+    "unit": "units"
+   },
+   "ipo_id": "AVAC"
+  }
+ },
+ "submitted_at": "2026-12-25T04:22:02+00:00"
+}

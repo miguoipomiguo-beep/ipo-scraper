@@ -7193,5 +7193,17 @@
     "products_services_de": "Girokonten und Sparkonten, Immobilien- und Konsumentenkredite, Geschäftskundenbanking und gewerbliche Kreditvergabe, Online- und Mobile-Banking sowie Vermögensverwaltungsdienstleistungen.",
     "ko_src": "9e270e30e816",
     "de_src": "9e270e30e816"
+  },
+  "AVAC": {
+    "description": "American Ventures Acquisition Corp. I is a blank check company incorporated in Florida on December 29, 2025, formed to effect a merger, share exchange, asset acquisition, or similar business combination with one or more businesses. It has not yet selected a target and intends to focus on industries complementing its management team's background, seeking targets with an aggregate enterprise value of $700 million or greater.",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "American Ventures Acquisition Corp. I は、2025年12月29日にフロリダ州で設立されたブランクチェック・カンパニー（SPAC）です。1社以上の事業体との合併、株式交換、資産取得などの企業結合を行うことを目的としています。現時点で買収対象は決定しておらず、経営陣の経歴と親和性の高い業界に注力する方針です。企業価値（aggregate enterprise value）が7億ドル以上の対象を探しています。",
+    "ja_src": "21a4720f3873",
+    "ads_checked": true,
+    "description_ko": "American Ventures Acquisition Corp. I는 2025년 12월 29일 플로리다주에 설립된 blank check 회사(SPAC)로, 하나 이상의 사업체와 합병, 주식교환, 자산인수 또는 이와 유사한 사업결합을 추진하기 위해 설립되었다. 아직 인수 대상을 선정하지 않았으며, 경영진의 배경과 상호 보완되는 산업에 초점을 맞출 계획이다. 기업가치(aggregate enterprise value) 7억 달러 이상의 대상을 찾고 있다.",
+    "description_de": "American Ventures Acquisition Corp. I ist eine Blankoscheck-Gesellschaft (SPAC), die am 29. Dezember 2025 in Florida gegründet wurde. Ziel ist es, eine Fusion, einen Anteilstausch, einen Vermögenserwerb oder eine ähnliche Unternehmenskombination mit einem oder mehreren Unternehmen durchzuführen. Ein Zielunternehmen wurde noch nicht ausgewählt. Das Unternehmen plant, sich auf Branchen zu konzentrieren, die zum Hintergrund seines Managementteams passen, und sucht Zielunternehmen mit einem Gesamtunternehmenswert (Enterprise Value) von mindestens 700 Mio. USD.",
+    "ko_src": "21a4720f3873",
+    "de_src": "21a4720f3873"
   }
 }
