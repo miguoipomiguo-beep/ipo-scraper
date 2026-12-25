@@ -1,6 +1,10 @@
 {
  "day_before": {},
- "lockup": {},
+ "lockup": {
+  "BSP": "2026-12-28",
+  "ITG": "2026-12-28",
+  "LIME": "2026-12-28"
+ },
  "quiet": {},
  "ranges": {
   "TDHG": [

@@ -10796,6 +10796,41 @@
    "LARSU"
   ]
  },
+ "0001213900-26-132051": {
+  "analyzed_at": "2026-12-25T18:39:01+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": "As of September 30, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Blank check company with no operating history and no revenues",
+    "Public stockholders may not vote on initial business combination; founder and private placement shares vote",
+    "Investment opportunity limited to redeeming shares for cash"
+   ],
+   "key_risks_ja": [
+    "運営実績も収益もないブランクチェック会社である",
+    "公開株主が企業結合に投票できない可能性があり、創業者株等が議決に参加する",
+    "投資判断の機会は株式の現金償還権の行使に限られる"
+   ],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "AVAC",
+  "pushed_to": [
+   "AVAC"
+  ]
+ },
  "0001477932-26-005904": {
   "analyzed_at": "2026-11-11T16:30:35+00:00",
   "data": {
