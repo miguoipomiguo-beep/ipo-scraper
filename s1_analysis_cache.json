@@ -10809,10 +10809,20 @@
     "Public stockholders may not vote on initial business combination; founder and private placement shares vote",
     "Investment opportunity limited to redeeming shares for cash"
    ],
+   "key_risks_de": [
+    "Blankoscheck-Gesellschaft ohne Geschäftshistorie und ohne Umsätze",
+    "Öffentliche Aktionäre dürfen über die erste Unternehmensverbindung möglicherweise nicht abstimmen; Gründer- und Privatpl",
+    "Anlagechance beschränkt sich auf die Rückgabe der Aktien gegen Barzahlung"
+   ],
    "key_risks_ja": [
     "運営実績も収益もないブランクチェック会社である",
     "公開株主が企業結合に投票できない可能性があり、創業者株等が議決に参加する",
     "投資判断の機会は株式の現金償還権の行使に限られる"
+   ],
+   "key_risks_ko": [
+    "운영 이력과 매출이 없는 블랭크 체크 회사",
+    "공모 주주는 최초 사업결합에 투표하지 않을 수 있음; 창립자 및 사모 배정 주식이 투표함",
+    "투자 기회는 주식을 현금으로 상환하는 것으로 제한됨"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -10822,7 +10832,9 @@
    "revenue_prior_year": null,
    "underwriters": [],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
+   "use_of_proceeds_ko": [],
    "v": 3
   },
   "empty": false,
