@@ -9,7 +9,7 @@
   "offer_price": 25.0,
   "priced_date": "2026-07-01",
   "quiet_period_date": "2026-08-10",
-  "sec_checked": "2026-12-26",
+  "sec_checked": "2026-12-27",
   "sec_seen": [],
   "shares_offered": 6956522.0,
   "shares_outstanding": 64025936.0,
@@ -53,6 +53,12 @@
   "offer_price": 15.0,
   "priced_date": "2026-07-30",
   "quiet_period_date": "2026-09-08",
+  "sec_checked": "2026-12-27",
+  "sec_seen": [
+   "0001628280-26-076228",
+   "0001628280-26-077078",
+   "0001628280-26-077447"
+  ],
   "shares_offered": 14062500.0,
   "shares_outstanding": 59076208.0,
   "ticker": "REF"
@@ -137,7 +143,7 @@
   "offer_price": 15.0,
   "priced_date": "2026-07-24",
   "quiet_period_date": "2026-09-02",
-  "sec_checked": "2026-12-26",
+  "sec_checked": "2026-12-27",
   "sec_seen": [],
   "shares_offered": 8580000.0,
   "shares_outstanding": 17577386.0,
@@ -293,7 +299,7 @@
   "offer_price": 29.0,
   "priced_date": "2026-07-01",
   "quiet_period_date": "2026-08-10",
-  "sec_checked": "2026-12-26",
+  "sec_checked": "2026-12-27",
   "sec_seen": [],
   "shares_offered": 57971015.0,
   "shares_outstanding": 324978625.0,
@@ -396,20 +402,6 @@
   "shares_offered": 9481123.0,
   "shares_outstanding": 25269996.0,
   "ticker": "CNXU"
- },
- "1341730-116804": {
-  "checked": "2026-11-28",
-  "company_name": "SILVER BOW MINING CORP.",
-  "deal_id": "1341730-116804",
-  "exchange": "NYSE MKT",
-  "lockup_date": "2026-10-27",
-  "lockup_days": 180.0,
-  "offer_price": 11.5,
-  "priced_date": "2026-04-30",
-  "quiet_period_date": "2026-06-09",
-  "shares_offered": 5200000.0,
-  "shares_outstanding": 29518500.0,
-  "ticker": "SBMT"
  },
  "1344257-114782": {
   "checked": "2026-11-28",
@@ -549,7 +541,7 @@
   "offer_price": 15.0,
   "priced_date": "2026-07-16",
   "quiet_period_date": "2026-08-25",
-  "sec_checked": "2026-12-26",
+  "sec_checked": "2026-12-27",
   "sec_seen": [],
   "shares_offered": 10000000.0,
   "shares_outstanding": 149095234.0,
@@ -905,7 +897,7 @@
   "offer_price": 16.0,
   "priced_date": "2026-07-01",
   "quiet_period_date": "2026-08-10",
-  "sec_checked": "2026-12-26",
+  "sec_checked": "2026-12-27",
   "sec_seen": [],
   "shares_offered": 19512196.0,
   "shares_outstanding": 45517704.0,
@@ -921,7 +913,7 @@
   "offer_price": 10.0,
   "priced_date": "2026-07-13",
   "quiet_period_date": "2026-08-24",
-  "sec_checked": "2026-12-26",
+  "sec_checked": "2026-12-27",
   "sec_seen": [],
   "shares_offered": 7500000.0,
   "shares_outstanding": 9098529.0,
@@ -965,7 +957,7 @@
   "offer_price": 21.0,
   "priced_date": "2026-07-16",
   "quiet_period_date": "2026-08-25",
-  "sec_checked": "2026-12-26",
+  "sec_checked": "2026-12-27",
   "sec_seen": [],
   "shares_offered": 50000000.0,
   "shares_outstanding": 155020702.0,
@@ -981,7 +973,7 @@
   "offer_price": 149.0,
   "priced_date": "2026-07-10",
   "quiet_period_date": "2026-08-19",
-  "sec_checked": "2026-12-26",
+  "sec_checked": "2026-12-27",
   "sec_seen": [
    "0001193125-26-500255"
   ],
@@ -999,7 +991,7 @@
   "offer_price": 5.0,
   "priced_date": "2026-07-29",
   "quiet_period_date": "2026-09-07",
-  "sec_checked": "2026-12-26",
+  "sec_checked": "2026-12-27",
   "sec_seen": [
    "0001493152-26-055154",
    "0001493152-26-055156",
@@ -1019,6 +1011,10 @@
   "offer_price": 23.0,
   "priced_date": "2026-07-30",
   "quiet_period_date": "2026-09-08",
+  "sec_checked": "2026-12-27",
+  "sec_seen": [
+   "0001193125-26-482921"
+  ],
   "shares_offered": 43478261.0,
   "shares_outstanding": 317638900.0,
   "ticker": "JMKE"
@@ -1260,20 +1256,6 @@
   "shares_offered": 5500000.0,
   "shares_outstanding": 30245752.0,
   "ticker": "FCBM"
- },
- "893175-117602": {
-  "checked": "2026-11-28",
-  "company_name": "Avalyn Pharma Inc.",
-  "deal_id": "893175-117602",
-  "exchange": "NASDAQ Global Select",
-  "lockup_date": "2026-10-27",
-  "lockup_days": 180.0,
-  "offer_price": 18.0,
-  "priced_date": "2026-04-30",
-  "quiet_period_date": "2026-06-09",
-  "shares_offered": 16666667.0,
-  "shares_outstanding": 41812047.0,
-  "ticker": "AVLN"
  },
  "962579-117536": {
   "checked": "2026-11-28",

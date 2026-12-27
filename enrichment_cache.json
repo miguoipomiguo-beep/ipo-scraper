@@ -7205,5 +7205,29 @@
     "description_de": "American Ventures Acquisition Corp. I ist eine Blankoscheck-Gesellschaft (SPAC), die am 29. Dezember 2025 in Florida gegründet wurde. Ziel ist es, eine Fusion, einen Anteilstausch, einen Vermögenserwerb oder eine ähnliche Unternehmenskombination mit einem oder mehreren Unternehmen durchzuführen. Ein Zielunternehmen wurde noch nicht ausgewählt. Das Unternehmen plant, sich auf Branchen zu konzentrieren, die zum Hintergrund seines Managementteams passen, und sucht Zielunternehmen mit einem Gesamtunternehmenswert (Enterprise Value) von mindestens 700 Mio. USD.",
     "ko_src": "21a4720f3873",
     "de_src": "21a4720f3873"
+  },
+  "PAXG": {
+    "description": "Pine Tree Acquisition Corp. is a blank check company incorporated as a Cayman Islands exempted company, formed to effect a merger, amalgamation, share exchange, asset acquisition, share purchase, reorganization or similar business combination with one or more businesses or entities. It is conducting an initial public offering of 10,000,000 units at $10.00 per unit, each consisting of one Class A ordinary share and one right to receive three-fourths of a Class A ordinary share upon completion of an initial business combination.",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Pine Tree Acquisition Corp.は、ケイマン諸島の免除会社として設立されたブランク・チェック・カンパニー（SPAC）である。1つ以上の事業または事業体との合併、アマルゲーション、株式交換、資産取得、株式取得、再編その他これに類する企業結合を行うことを目的とする。1ユニット10.00ドルで10,000,000ユニットの新規株式公開を実施中。各ユニットはClass A普通株式1株と、初期の企業結合完了時にClass A普通株式0.75株を受け取る権利1つで構成される。",
+    "ja_src": "635f8a8d6fc4",
+    "ads_checked": true,
+    "description_ko": "Pine Tree Acquisition Corp.는 Cayman Islands 면제 법인으로 설립된 기업인소개 목적회사(SPAC)이다. 하나 이상의 사업체 또는 법인과 합병, 통합, 주식교환, 자산 인수, 주식 매수, 구조조정 또는 이와 유사한 사업 결합을 추진하기 위해 설립되었다. 이번에 단위당 $10.00에 10,000,000 단위를 공모하며, 각 단위는 Class A 보통주 1주와 최초 사업결합 완료 시 Class A 보통주 0.75주를 받을 수 있는 권리 1개로 구성된다.",
+    "description_de": "Pine Tree Acquisition Corp. ist eine Blankoscheck-Gesellschaft (Special Purpose Acquisition Company), die als auf den Kaimaninseln eingetragene Gesellschaft (Cayman Islands exempted company) gegründet wurde. Ziel ist eine Fusion, Verschmelzung, Anteilstausch, Vermögenserwerb, Anteilskauf, Umstrukturierung oder ähnliche Unternehmenszusammenführung mit einem oder mehreren Unternehmen oder Gesellschaften. Das Unternehmen plant einen Börsengang (IPO) von 10.000.000 Units zu je 10,00 USD. Jede Unit besteht aus einer Class-A-Stammaktie (Class A ordinary share) und einem Recht auf Erhalt von drei Vierteln einer Class-A-Stammaktie nach Abschluss einer initialen Unternehmenszusammenführung.",
+    "ko_src": "635f8a8d6fc4",
+    "de_src": "635f8a8d6fc4"
+  },
+  "0002127714": {
+    "description": "ZA Acquisition Corp. I is a newly formed blank check company with no operating history and no revenues, organized to effect a business combination with a target business. It has not yet selected a particular industry or target business.",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "ZA Acquisition Corp. Iは新設されたブランク・チェック・カンパニーで、営業実績および売上はない。対象企業との企業結合を行うために設立された。特定の業界や対象事業はまだ選定していない。",
+    "ja_src": "00898da75efe",
+    "ads_checked": true,
+    "description_ko": "ZA Acquisition Corp. I는 영업 이력과 매출이 없는 신설 기업인수목적회사(SPAC)이다. 대상 사업체와의 사업결합을 추진하기 위해 설립되었다. 아직 특정 산업이나 대상 사업체를 선정하지 않았다.",
+    "description_de": "ZA Acquisition Corp. I ist eine neu gegründete Blankoscheck-Gesellschaft ohne Geschäftshistorie und ohne Umsätze. Sie wurde gegründet, um eine Unternehmenszusammenführung mit einem Zielunternehmen durchzuführen. Eine bestimmte Branche oder ein konkretes Zielunternehmen wurde noch nicht ausgewählt.",
+    "ko_src": "00898da75efe",
+    "de_src": "00898da75efe"
   }
 }
