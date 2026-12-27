@@ -1,15 +1,1 @@
-{
- "batch_id": "msgbatch_017pKB6YEXJv1Vc3AYRNaPt5",
- "items": {
-  "s1-0001213900-26-130190": {
-   "accession": "0001213900-26-130190",
-   "hints": {
-    "currency": null,
-    "lockup_days": 180,
-    "unit": "units"
-   },
-   "ipo_id": "0002127714"
-  }
- },
- "submitted_at": "2026-12-27T04:02:40+00:00"
-}
+{}

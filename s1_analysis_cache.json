@@ -10746,6 +10746,43 @@
    "0002144445"
   ]
  },
+ "0001213900-26-130190": {
+  "analyzed_at": "2026-12-27T18:07:23+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": "September 30, 2026",
+   "interim_revenue": null,
+   "key_risks": [
+    "Blank check company with no operations and no revenues",
+    "Not conducted under Rule 419, so investors lack its protections",
+    "Business combination target not yet selected or identified"
+   ],
+   "key_risks_ja": [
+    "営業実績・収益がない白紙小切手会社である",
+    "Rule 419に準拠しない募集のため投資家保護が限定される",
+    "買収対象企業が未選定で特定されていない"
+   ],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "D. Boral Capital"
+   ],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0002127714",
+  "pushed_to": [
+   "0002127714"
+  ]
+ },
  "0001213900-26-130236": {
   "analyzed_at": "2026-12-18T03:46:29+00:00",
   "data": {
