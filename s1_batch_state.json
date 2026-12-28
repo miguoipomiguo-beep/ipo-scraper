@@ -1,1 +1,33 @@
-{}
+{
+ "batch_id": "msgbatch_01KkscrDAcEaVkPabRCpv2qF",
+ "items": {
+  "s1-0001213900-26-132739": {
+   "accession": "0001213900-26-132739",
+   "hints": {
+    "currency": null,
+    "lockup_days": 180,
+    "unit": "units"
+   },
+   "ipo_id": "0002083345"
+  },
+  "s1-0001493152-26-058415": {
+   "accession": "0001493152-26-058415",
+   "hints": {
+    "currency": null,
+    "lockup_days": 180,
+    "unit": "units"
+   },
+   "ipo_id": "0002086584"
+  },
+  "s1-0001683168-26-009788": {
+   "accession": "0001683168-26-009788",
+   "hints": {
+    "currency": null,
+    "lockup_days": null,
+    "unit": "units"
+   },
+   "ipo_id": "0002057930"
+  }
+ },
+ "submitted_at": "2026-12-28T22:20:15+00:00"
+}
