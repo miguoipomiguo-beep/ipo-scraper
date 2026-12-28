@@ -10759,10 +10759,20 @@
     "Not conducted under Rule 419, so investors lack its protections",
     "Business combination target not yet selected or identified"
    ],
+   "key_risks_de": [
+    "Blankoscheck-Gesellschaft ohne Geschäftsbetrieb und ohne Umsatz",
+    "Keine Anwendung von Rule 419, daher fehlen Anlegerschutzmechanismen",
+    "Zielunternehmen für den Unternehmenszusammenschluss noch nicht ausgewählt oder identifiziert"
+   ],
    "key_risks_ja": [
     "営業実績・収益がない白紙小切手会社である",
     "Rule 419に準拠しない募集のため投資家保護が限定される",
     "買収対象企業が未選定で特定されていない"
+   ],
+   "key_risks_ko": [
+    "운영 및 매출이 없는 블랭크체크 회사",
+    "Rule 419 미적용으로 투자자 보호 장치 부재",
+    "합병 대상 기업이 아직 선정 또는 식별되지 않음"
    ],
    "lockup_days": 180,
    "net_income": null,
@@ -10774,7 +10784,9 @@
     "D. Boral Capital"
    ],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
+   "use_of_proceeds_ko": [],
    "v": 3
   },
   "empty": false,
