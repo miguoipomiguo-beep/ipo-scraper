@@ -7244,5 +7244,21 @@
     "products_services_de": "edgeCore™ Digital Twin Platform (Software für digitale Zwillinge und operative Intelligenz mit KI-gestützter Orchestrierung, What-if-Analysen, Data Mesh und Zero-Trust-Sicherheitsfunktionen), Wartungs- und Supportleistungen sowie Systems-Engineering- und Unternehmensberatungsleistungen.",
     "ko_src": "97c4a89159e1",
     "de_src": "97c4a89159e1"
+  },
+  "0002080335": {
+    "description": "TY AM Group (Holdings) Ltd is a Cayman Islands holding company whose Hong Kong-based operating subsidiary, TY Property HK Limited, provides property consultancy services that help Hong Kong-based developers market and sell Japanese residential property units to non-resident buyers in Greater China and Southeast Asia. Its services include marketing campaigns, buyer sourcing, exhibition support, and transaction negotiation assistance, provided under fixed-fee arrangements.",
+    "products_services": "Property consultancy services: customized marketing and sales support for residential property units in Japan, including marketing campaign design and execution, buyer sourcing and referrals, exhibition support, and transaction negotiation assistance.",
+    "industry": "Real estate services (property consultancy / sales and marketing support for Japanese residential real estate)",
+    "proposed_price_low": 4.0,
+    "description_ja": "TY AM Group (Holdings) Ltd は、ケイマン諸島の持株会社です。香港の運営子会社 TY Property HK Limited は、香港の開発業者が大中華圏および東南アジアの非居住者購入者に日本の住宅物件を販売するのを支援する不動産コンサルティング業務を提供しています。業務にはマーケティングキャンペーン、購入者の開拓、展示会支援、取引交渉支援が含まれ、固定報酬契約で提供されます。",
+    "products_services_ja": "不動産コンサルティング業務：日本の住宅物件に関するカスタマイズされたマーケティングおよび販売支援。マーケティングキャンペーンの企画・実施、購入者の開拓および紹介、展示会支援、取引交渉支援を含む。",
+    "ja_src": "7518efb47416",
+    "ads_checked": true,
+    "description_ko": "TY AM Group (Holdings) Ltd는 케이맨 제도에 설립된 지주회사이며, 홍콩 소재 운영 자회사인 TY Property HK Limited는 홍콩 개발업체가 일본 주거용 부동산을 중화권 및 동남아시아의 비거주자 구매자에게 마케팅하고 판매하도록 돕는 부동산 컨설팅 서비스를 제공한다. 서비스에는 마케팅 캠페인, 구매자 발굴, 전시회 지원, 거래 협상 지원이 포함되며, 정액 수수료 방식으로 제공된다.",
+    "products_services_ko": "부동산 컨설팅 서비스: 일본 주거용 부동산에 대한 맞춤형 마케팅 및 판매 지원으로, 마케팅 캠페인 기획 및 실행, 구매자 발굴 및 소개, 전시회 지원, 거래 협상 지원을 포함한다.",
+    "description_de": "Die TY AM Group (Holdings) Ltd ist eine Holdinggesellschaft mit Sitz auf den Cayman-Inseln. Ihre operative Tochtergesellschaft mit Sitz in Hongkong, TY Property HK Limited, erbringt Immobilienberatungsdienstleistungen. Sie unterstützt in Hongkong ansässige Entwickler beim Marketing und Verkauf von Wohnimmobilien in Japan an nicht ansässige Käufer in Greater China und Südostasien. Zu den Leistungen gehören Marketingkampagnen, die Gewinnung von Käufern, Unterstützung bei Messen und Hilfe bei Transaktionsverhandlungen, die gegen feste Honorare erbracht werden.",
+    "products_services_de": "Immobilienberatungsdienstleistungen: maßgeschneiderte Marketing- und Vertriebsunterstützung für Wohnimmobilien in Japan, einschließlich Konzeption und Umsetzung von Marketingkampagnen, Gewinnung und Vermittlung von Käufern, Unterstützung bei Messen sowie Hilfe bei Transaktionsverhandlungen.",
+    "ko_src": "7518efb47416",
+    "de_src": "7518efb47416"
   }
 }
