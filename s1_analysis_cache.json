@@ -10892,6 +10892,49 @@
    "AVAC"
   ]
  },
+ "0001213900-26-132739": {
+  "analyzed_at": "2026-12-29T05:47:18+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Revenue concentrated among a small number of key customers",
+    "Substantially all revenue derives from Optimal Enterprise AI solution",
+    "May not achieve or sustain profitability in the future"
+   ],
+   "key_risks_ja": [
+    "少数の主要顧客への売上集中",
+    "売上の大半がOptimal Enterprise AIに依存",
+    "将来的に黒字化できない可能性"
+   ],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 900766,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [
+    "Expanding sales and marketing efforts into international markets",
+    "Strategic acquisitions and investments",
+    "Technology integration and intellectual property development and acquisition"
+   ],
+   "use_of_proceeds_ja": [
+    "国際市場への営業・マーケティング強化",
+    "戦略的買収および投資",
+    "技術統合と知的財産の開発・取得"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0002083345",
+  "pushed_to": [
+   "0002083345"
+  ]
+ },
  "0001477932-26-005904": {
   "analyzed_at": "2026-11-11T16:30:35+00:00",
   "data": {
@@ -13011,6 +13054,51 @@
    "AEIB"
   ]
  },
+ "0001493152-26-058415": {
+  "analyzed_at": "2026-12-29T05:47:18+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Early-stage company with a limited operating history",
+    "Substantial dependence on a single technology platform",
+    "Limited number of customers represent substantial sales and receivables"
+   ],
+   "key_risks_ja": [
+    "初期段階で営業実績が限られている",
+    "単一の技術プラットフォームへの依存度が高い",
+    "少数の顧客が売上と売掛金の大部分を占める"
+   ],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [
+    "Laidlaw & Company (UK) Ltd."
+   ],
+   "use_of_proceeds": [
+    "Transfer principal listing to a United States stock exchange",
+    "Continue strengthening business and operations",
+    "General corporate purposes"
+   ],
+   "use_of_proceeds_ja": [
+    "米国証券取引所への主要上場先の移転",
+    "事業および業務基盤の継続強化",
+    "一般的な企業目的"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0002086584",
+  "pushed_to": [
+   "0002086584"
+  ]
+ },
  "0001575872-26-000437": {
   "analyzed_at": "2026-11-11T17:24:12+00:00",
   "data": {
@@ -14110,6 +14198,31 @@
   "pushed_to": [
    "0002057930"
   ]
+ },
+ "0001683168-26-009788": {
+  "analyzed_at": "2026-12-29T05:47:18+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [],
+   "key_risks_ja": [],
+   "lockup_days": null,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": null,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [],
+   "use_of_proceeds_ja": [],
+   "v": 3
+  },
+  "empty": true,
+  "ipo_id": "0002057930",
+  "pushed_to": []
  },
  "0001829126-26-002248": {
   "analyzed_at": "2026-11-11T16:30:35+00:00",
