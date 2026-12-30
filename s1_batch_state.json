@@ -1,15 +1,1 @@
-{
- "batch_id": "msgbatch_01WvGwaeqXnf767NmdAbF58Z",
- "items": {
-  "s1-0001929980-26-000681": {
-   "accession": "0001929980-26-000681",
-   "hints": {
-    "currency": null,
-    "lockup_days": null,
-    "unit": "units"
-   },
-   "ipo_id": "AHJK"
-  }
- },
- "submitted_at": "2026-12-30T04:43:12+00:00"
-}
+{}
