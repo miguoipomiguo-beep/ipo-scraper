@@ -10911,7 +10911,7 @@
     "将来的に黒字化できない可能性"
    ],
    "key_risks_ko": [
-    "소수의 주요 고객에 대한 매출 집중",
+    "소수 핵심 고객에 매출이 집중됨",
     "매출 대부분이 Optimal Enterprise AI 솔루션에서 발생",
     "향후 수익성을 달성하거나 유지하지 못할 수 있음"
    ],
@@ -10943,6 +10943,49 @@
   "ipo_id": "0002083345",
   "pushed_to": [
    "0002083345"
+  ]
+ },
+ "0001213900-26-133396": {
+  "analyzed_at": "2026-12-30T04:43:05+00:00",
+  "data": {
+   "currency": "USD",
+   "fiscal_year": null,
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Adverse macroeconomic and regulatory conditions in Japan may harm business results",
+    "Reliance on a strong brand to grow the real estate consultancy business",
+    "Real estate consultancy business in Hong Kong is extremely competitive"
+   ],
+   "key_risks_ja": [
+    "日本のマクロ経済及び規制環境の悪化が事業業績に悪影響を及ぼす可能性",
+    "強固なブランドへの依存により、不動産コンサルティング事業の成長が妨げられる可能性",
+    "香港の不動産コンサルティング事業は極めて競争が激しい"
+   ],
+   "lockup_days": 180,
+   "net_income": null,
+   "net_income_prior_year": null,
+   "net_proceeds": 25000000,
+   "revenue": null,
+   "revenue_prior_year": null,
+   "underwriters": [],
+   "use_of_proceeds": [
+    "Expanding service offerings",
+    "Broadening market reach",
+    "Recruiting talents and pursuing selective strategic investments"
+   ],
+   "use_of_proceeds_ja": [
+    "サービス提供の拡充",
+    "市場リーチの拡大",
+    "人材採用及び戦略的投資の検討"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "0002080335",
+  "pushed_to": [
+   "0002080335"
   ]
  },
  "0001477932-26-005904": {
@@ -13083,9 +13126,9 @@
     "少数の顧客が売上と売掛金の大部分を占める"
    ],
    "key_risks_ko": [
-    "영업 이력이 제한된 초기 단계 기업",
-    "단일 기술 플랫폼에 대한 상당한 의존",
-    "소수의 고객이 상당한 매출 및 매출채권을 차지"
+    "운영 이력이 짧은 초기 단계 기업",
+    "단일 기술 플랫폼에 대한 높은 의존도",
+    "소수 고객이 매출 및 미수금의 상당 부분을 차지"
    ],
    "lockup_days": 180,
    "net_income": null,
@@ -13107,7 +13150,7 @@
     "一般的な企業目的"
    ],
    "use_of_proceeds_ko": [
-    "주 상장 거래소를 미국 증권거래소로 이전",
+    "주 상장을 미국 증권거래소로 이전",
     "사업 및 운영 역량 강화 지속",
     "일반 기업 운영 목적"
    ],
