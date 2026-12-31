@@ -10552,6 +10552,51 @@
   "ipo_id": "EUEV",
   "pushed_to": []
  },
+ "0001213900-26-123456": {
+  "analyzed_at": "2026-12-31T19:48:35+00:00",
+  "data": {
+   "currency": "SGD",
+   "fiscal_year": "FY2026 (year ended March 31, 2026)",
+   "interim_net_income": null,
+   "interim_period": null,
+   "interim_revenue": null,
+   "key_risks": [
+    "Holding company dependent on dividends from Singapore operating subsidiaries",
+    "Risks tied to operating in Singapore advertising market",
+    "Limited operating history and financial results can be volatile"
+   ],
+   "key_risks_ja": [
+    "シンガポール子会社からの配当に依存する持株会社構造",
+    "シンガポールの広告市場に関連するリスク",
+    "営業履歴が限られ業績が変動しやすい"
+   ],
+   "lockup_days": 180,
+   "net_income": 2930370,
+   "net_income_prior_year": -215293,
+   "net_proceeds": 22000000,
+   "revenue": 4634587,
+   "revenue_prior_year": 2267156,
+   "underwriters": [
+    "Kingswood Capital Partners"
+   ],
+   "use_of_proceeds": [
+    "Expansion of screen network in Singapore",
+    "Software purchase",
+    "Joint ventures, mergers and acquisitions"
+   ],
+   "use_of_proceeds_ja": [
+    "シンガポールでのスクリーンネットワーク拡大",
+    "ソフトウェア購入",
+    "合弁事業・M&A（合併・買収）への充当"
+   ],
+   "v": 3
+  },
+  "empty": false,
+  "ipo_id": "FMSN",
+  "pushed_to": [
+   "FMSN"
+  ]
+ },
  "0001213900-26-123776": {
   "analyzed_at": "2026-11-26T06:26:32+00:00",
   "data": {
