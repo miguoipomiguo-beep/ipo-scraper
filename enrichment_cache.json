@@ -7260,5 +7260,33 @@
     "products_services_de": "Immobilienberatungsdienstleistungen: maßgeschneiderte Marketing- und Vertriebsunterstützung für Wohnimmobilien in Japan, einschließlich Konzeption und Umsetzung von Marketingkampagnen, Gewinnung und Vermittlung von Käufern, Unterstützung bei Messen sowie Hilfe bei Transaktionsverhandlungen.",
     "ko_src": "7518efb47416",
     "de_src": "7518efb47416"
+  },
+  "AICP": {
+    "description": "Compute AI Acquisition Corp. is a special purpose acquisition company (blank-check company) registering Class A ordinary shares, warrants, and rights in connection with its planned IPO and an eventual initial business combination. The excerpt does not describe any products or services the company will offer.",
+    "industry": "Special purpose acquisition company (blank-check company); the target industry for its business combination is not stated in the excerpt.",
+    "proposed_price_low": 10.0,
+    "proposed_price_high": 10.0,
+    "description_ja": "Compute AI Acquisition Corp.は、新規株式公開（IPO）および将来の初期事業統合に関連して、Class A普通株式、ワラント、権利を登録する特別目的買収会社（SPAC、いわゆるブランク・チェック・カンパニー）。",
+    "ja_src": "ed5786ec40aa",
+    "ads_checked": true,
+    "description_ko": "Compute AI Acquisition Corp.는 기업인수목적회사(SPAC)이다. 향후 진행될 IPO 및 최종적인 초기 사업결합(business combination)과 관련하여 Class A 보통주, 워런트, 권리를 등록하고 있다. 본 발췌문은 회사가 제공할 제품이나 서비스에 대해서는 설명하지 않는다.",
+    "description_de": "Compute AI Acquisition Corp. ist eine Special Purpose Acquisition Company (Blankoscheck-Gesellschaft), die im Zusammenhang mit ihrem geplanten Börsengang und einem späteren Unternehmenszusammenschluss (Initial Business Combination) Class-A-Stammaktien, Optionsscheine und Bezugsrechte registriert. Der Auszug beschreibt keine Produkte oder Dienstleistungen, die das Unternehmen anbieten wird.",
+    "ko_src": "ed5786ec40aa",
+    "de_src": "ed5786ec40aa"
+  },
+  "FMSN": {
+    "description": "Focus Media Network Ltd is a Singapore-based Digital Out-Of-Home (DOOH) media company, founded in 2005, that operates a network of over 800 digital screens across more than 500 commercial building locations in Singapore. The company sells advertising across its screens through traditional guaranteed placements and programmatic digital out-of-home (pDOOH) channels integrated with third-party supply side platforms.",
+    "products_services": "Digital and static out-of-home advertising, including large-format LED screens, wall murals and pillar wraps, linkway stickers, boom gate advertisements, lift stickers, screen wraps, hot desk stickers, roadshow activations, and programmatic DOOH advertising inventory.",
+    "industry": "Out-of-home (OOH) advertising / digital media",
+    "description_ja": "Focus Media Network Ltdは、2005年設立のシンガポール拠点のデジタル屋外広告（DOOH）メディア企業。シンガポールの500以上の商業ビル拠点に、800面以上のデジタルスクリーンのネットワークを運営。保証型広告枠と、サードパーティのサプライサイドプラットフォームと連携したプログラマティック・デジタル屋外広告（pDOOH）チャネルの両方で広告枠を販売。",
+    "products_services_ja": "大型LEDスクリーン、ウォールマーラル、柱巻き広告、リンクウェイ用ステッカー、ブームゲート広告、エレベーター用ステッカー、スクリーンラップ、ホットデスク用ステッカー、ロードショーなどの展開、プログラマティックDOOH広告枠を含む、デジタルおよび静的な屋外広告。",
+    "ja_src": "9d2137dd5b57",
+    "ads_checked": true,
+    "description_ko": "Focus Media Network Ltd는 2005년에 설립된 싱가포르 기반의 DOOH(디지털 옥외광고) 미디어 회사이다. 싱가포르 내 500여 개 상업용 건물 위치에 800개 이상의 디지털 스크린 네트워크를 운영한다. 이 회사는 기존의 보장형 광고 배치와 제3자 공급측 플랫폼(SSP)과 연동된 프로그래매틱 디지털 옥외광고(pDOOH) 채널을 통해 스크린 광고를 판매한다.",
+    "products_services_ko": "디지털 및 정적 옥외광고. 대형 LED 스크린, 벽면 벽화 및 기둥 래핑, 링크웨이 스티커, 차단기(boom gate) 광고, 엘리베이터 스티커, 스크린 래핑, 핫데스크 스티커, 로드쇼 액티베이션, 프로그래매틱 DOOH 광고 인벤토리를 포함한다.",
+    "description_de": "Focus Media Network Ltd ist ein in Singapur ansässiges Unternehmen für digitale Außenwerbung (Digital Out-Of-Home, DOOH), das 2005 gegründet wurde. Es betreibt ein Netzwerk von über 800 digitalen Bildschirmen an mehr als 500 gewerblich genutzten Gebäudestandorten in Singapur. Das Unternehmen verkauft Werbung über seine Bildschirme sowohl über klassische garantierte Belegungen als auch über programmatische digitale Außenwerbung (pDOOH), die mit Supply-Side-Plattformen Dritter integriert ist.",
+    "products_services_de": "Digitale und statische Außenwerbung, einschließlich großformatiger LED-Bildschirme, Wandmurals und Säulenverkleidungen, Aufkleber an Verbindungswegen, Schrankenwerbung, Aufzugsaufkleber, Bildschirmverkleidungen, Aufkleber für Hot Desks, Roadshow-Aktivierungen sowie programmatisches DOOH-Werbeinventar.",
+    "ko_src": "9d2137dd5b57",
+    "de_src": "9d2137dd5b57"
   }
 }

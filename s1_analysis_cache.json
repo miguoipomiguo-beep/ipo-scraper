@@ -10905,6 +10905,11 @@
     "Substantially all revenue derives from Optimal Enterprise AI solution",
     "May not achieve or sustain profitability in the future"
    ],
+   "key_risks_de": [
+    "Umsatz konzentriert sich auf wenige wichtige Kunden",
+    "Im Wesentlichen der gesamte Umsatz stammt aus der Lösung Optimal Enterprise AI",
+    "Profitabilität wird möglicherweise nicht erreicht oder dauerhaft gehalten"
+   ],
    "key_risks_ja": [
     "少数の主要顧客への売上集中",
     "売上の大半がOptimal Enterprise AIに依存",
@@ -10912,7 +10917,7 @@
    ],
    "key_risks_ko": [
     "소수의 주요 고객에 매출이 집중됨",
-    "매출 대부분이 Optimal Enterprise AI 솔루션에서 발생",
+    "실질적으로 전체 매출이 Optimal Enterprise AI 솔루션에서 발생",
     "향후 수익성을 달성하거나 유지하지 못할 수 있음"
    ],
    "lockup_days": 180,
@@ -10927,13 +10932,18 @@
     "Strategic acquisitions and investments",
     "Technology integration and intellectual property development and acquisition"
    ],
+   "use_of_proceeds_de": [
+    "Ausweitung von Vertrieb und Marketing auf internationalen Märkten",
+    "Strategische Akquisitionen und Investitionen",
+    "Technologieintegration sowie Entwicklung und Erwerb von geistigem Eigentum"
+   ],
    "use_of_proceeds_ja": [
     "国際市場への営業・マーケティング強化",
     "戦略的買収および投資",
     "技術統合と知的財産の開発・取得"
    ],
    "use_of_proceeds_ko": [
-    "해외 시장으로의 영업 및 마케팅 확대",
+    "국제 시장으로 영업 및 마케팅 확대",
     "전략적 인수 및 투자",
     "기술 통합 및 지식재산권 개발·취득"
    ],
@@ -10958,14 +10968,19 @@
     "Reliance on a strong brand to grow the real estate consultancy business",
     "Real estate consultancy business in Hong Kong is extremely competitive"
    ],
+   "key_risks_de": [
+    "Ungünstige makroökonomische und regulatorische Bedingungen in Japan könnten Geschäftsergebnisse belasten",
+    "Wachstum des Immobilienberatungsgeschäfts hängt stark von einer starken Marke ab",
+    "Das Immobilienberatungsgeschäft in Hongkong ist äußerst wettbewerbsintensiv"
+   ],
    "key_risks_ja": [
     "日本のマクロ経済及び規制環境の悪化が事業業績に悪影響を及ぼす可能性",
     "強固なブランドへの依存により、不動産コンサルティング事業の成長が妨げられる可能性",
     "香港の不動産コンサルティング事業は極めて競争が激しい"
    ],
    "key_risks_ko": [
-    "일본의 거시경제 및 규제 여건 악화가 사업 실적에 영향을 줄 수 있음",
-    "부동산 컨설팅 사업 성장을 위해 강력한 브랜드에 의존",
+    "일본의 거시경제 및 규제 환경 악화가 사업 실적에 악영향 가능",
+    "부동산 컨설팅 사업 성장을 강력한 브랜드에 의존",
     "홍콩의 부동산 컨설팅 사업은 경쟁이 매우 치열함"
    ],
    "lockup_days": 180,
@@ -10980,6 +10995,11 @@
     "Broadening market reach",
     "Recruiting talents and pursuing selective strategic investments"
    ],
+   "use_of_proceeds_de": [
+    "Erweiterung des Dienstleistungsangebots",
+    "Ausweitung der Marktreichweite",
+    "Gewinnung von Talenten und selektive strategische Investitionen"
+   ],
    "use_of_proceeds_ja": [
     "サービス提供の拡充",
     "市場リーチの拡大",
@@ -10988,7 +11008,7 @@
    "use_of_proceeds_ko": [
     "서비스 제공 범위 확대",
     "시장 도달 범위 확장",
-    "인재 채용 및 선별적 전략적 투자 추진"
+    "인재 채용 및 선별적 전략 투자 추진"
    ],
    "v": 3
   },
@@ -13130,6 +13150,11 @@
     "Substantial dependence on a single technology platform",
     "Limited number of customers represent substantial sales and receivables"
    ],
+   "key_risks_de": [
+    "Frühphasenunternehmen mit begrenzter Betriebshistorie",
+    "Erhebliche Abhängigkeit von einer einzigen Technologieplattform",
+    "Wenige Kunden machen einen erheblichen Teil der Umsätze und Forderungen aus"
+   ],
    "key_risks_ja": [
     "初期段階で営業実績が限られている",
     "単一の技術プラットフォームへの依存度が高い",
@@ -13138,7 +13163,7 @@
    "key_risks_ko": [
     "운영 이력이 제한된 초기 단계 기업",
     "단일 기술 플랫폼에 대한 상당한 의존",
-    "소수 고객이 매출 및 매출채권의 상당 부분을 차지"
+    "소수 고객이 매출 및 채권의 상당 부분을 차지"
    ],
    "lockup_days": 180,
    "net_income": null,
@@ -13154,15 +13179,20 @@
     "Continue strengthening business and operations",
     "General corporate purposes"
    ],
+   "use_of_proceeds_de": [
+    "Verlagerung der Hauptnotierung an eine US-amerikanische Wertpapierbörse",
+    "Fortsetzung der Stärkung von Geschäft und Betrieb",
+    "Allgemeine Unternehmenszwecke"
+   ],
    "use_of_proceeds_ja": [
     "米国証券取引所への主要上場先の移転",
     "事業および業務基盤の継続強化",
     "一般的な企業目的"
    ],
    "use_of_proceeds_ko": [
-    "주된 상장 거래소를 미국 증권거래소로 이전",
+    "주요 상장을 미국 증권거래소로 이전",
     "사업 및 운영 역량 지속 강화",
-    "일반 기업 운영 목적"
+    "일반 기업 목적"
    ],
    "v": 3
   },
@@ -14883,10 +14913,20 @@
     "Sole beneficial owner of sponsor is a PRC citizen, creating China-related risks",
     "Not conducted under Rule 419, so investors lack its protections"
    ],
+   "key_risks_de": [
+    "Neu gegründete Blankoscheck-Gesellschaft ohne Betriebshistorie oder Umsätze",
+    "Alleiniger wirtschaftlicher Eigentümer des Sponsors ist ein Staatsbürger der VR China, was China-bezogene Risiken schaff",
+    "Nicht nach Rule 419 durchgeführt, sodass Anleger deren Schutzmechanismen nicht genießen"
+   ],
    "key_risks_ja": [
     "運営実績も収益もない新設の blank check 会社",
     "スポンサーの唯一の実質的所有者は中国籍で中国関連リスクがある",
     "Rule 419に準拠しないため投資家保護が限定される"
+   ],
+   "key_risks_ko": [
+    "운영 이력과 매출이 없는 신설 특수목적회사(블랭크 체크)",
+    "스폰서의 단독 실질 소유자가 중국 국적자이어서 중국 관련 위험 존재",
+    "Rule 419에 따르지 않아 투자자가 그 보호 장치를 누리지 못함"
    ],
    "lockup_days": null,
    "net_income": null,
@@ -14898,7 +14938,9 @@
     "D. Boral Capital"
    ],
    "use_of_proceeds": [],
+   "use_of_proceeds_de": [],
    "use_of_proceeds_ja": [],
+   "use_of_proceeds_ko": [],
    "v": 3
   },
   "empty": false,

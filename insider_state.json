@@ -646,6 +646,7 @@
   "2153598": [
    "0001193125-26-422957"
   ],
+  "2158099": [],
   "2160342": [],
   "2160422": [],
   "95572": [
@@ -1199,6 +1200,13 @@
    "name": "Frazier Life Sciences Acquisition Corp. II",
    "ticker": "FLSC",
    "until": "2027-11-18"
+  },
+  "2158099": {
+   "initialized": true,
+   "ipo_id": "AICP",
+   "name": "Compute AI Acquisition Corp.",
+   "ticker": "AICP",
+   "until": "2028-02-04"
   },
   "2160342": {
    "initialized": true,

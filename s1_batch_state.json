@@ -1,1 +1,15 @@
-{}
+{
+ "batch_id": "msgbatch_01Fw3npkgFAH4xm2oLAM1QnS",
+ "items": {
+  "s1-0001213900-26-123456": {
+   "accession": "0001213900-26-123456",
+   "hints": {
+    "currency": "SGD",
+    "lockup_days": null,
+    "unit": "units"
+   },
+   "ipo_id": "FMSN"
+  }
+ },
+ "submitted_at": "2026-12-31T04:57:20+00:00"
+}
