@@ -10565,10 +10565,20 @@
     "Risks tied to operating in Singapore advertising market",
     "Limited operating history and financial results can be volatile"
    ],
+   "key_risks_de": [
+    "Holdinggesellschaft ist von Dividenden operativer Tochtergesellschaften in Singapur abhängig",
+    "Risiken aus der Tätigkeit im Werbemarkt Singapur",
+    "Begrenzte Betriebshistorie; Finanzergebnisse können stark schwanken"
+   ],
    "key_risks_ja": [
     "シンガポール子会社からの配当に依存する持株会社構造",
     "シンガポールの広告市場に関連するリスク",
     "営業履歴が限られ業績が変動しやすい"
+   ],
+   "key_risks_ko": [
+    "지주회사는 싱가포르 운영 자회사의 배당에 의존",
+    "싱가포르 광고 시장 운영 관련 위험",
+    "제한된 영업 이력과 재무 실적의 변동성 가능"
    ],
    "lockup_days": 180,
    "net_income": 2930370,
@@ -10584,10 +10594,20 @@
     "Software purchase",
     "Joint ventures, mergers and acquisitions"
    ],
+   "use_of_proceeds_de": [
+    "Ausbau des Bildschirmnetzwerks in Singapur",
+    "Kauf von Software",
+    "Joint Ventures, Fusionen und Übernahmen"
+   ],
    "use_of_proceeds_ja": [
     "シンガポールでのスクリーンネットワーク拡大",
     "ソフトウェア購入",
     "合弁事業・M&A（合併・買収）への充当"
+   ],
+   "use_of_proceeds_ko": [
+    "싱가포르 스크린 네트워크 확장",
+    "소프트웨어 구매",
+    "합작투자, 합병 및 인수"
    ],
    "v": 3
   },
