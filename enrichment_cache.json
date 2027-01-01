@@ -7288,5 +7288,20 @@
     "products_services_de": "Digitale und statische Außenwerbung, einschließlich großformatiger LED-Bildschirme, Wandmurals und Säulenverkleidungen, Aufkleber an Verbindungswegen, Schrankenwerbung, Aufzugsaufkleber, Bildschirmverkleidungen, Aufkleber für Hot Desks, Roadshow-Aktivierungen sowie programmatisches DOOH-Werbeinventar.",
     "ko_src": "9d2137dd5b57",
     "de_src": "9d2137dd5b57"
+  },
+  "ELOS": {
+    "description": "EdgeTI is a technology company that develops and sells edgeCore™, a digital twin and operational intelligence software platform that unifies siloed systems and data into one secure environment for defense, government, and enterprise customers. The company also provides maintenance, support, systems engineering, and business consulting services, with a current focus on defense opportunities in the United States and Australia.",
+    "products_services": "edgeCore™ Digital Twin Platform (digital twin and operational intelligence software with AI-driven orchestration, what-if analysis, data mesh, and zero trust security features), plus maintenance and support services and systems engineering and business consulting services.",
+    "industry": "Enterprise software / digital twin and operational intelligence technology, serving defense, government, maritime, aviation, critical infrastructure, and other asset-intensive industries",
+    "description_ja": "EdgeTIはedgeCore™を開発・販売する技術企業。edgeCore™は、サイロ化されたシステムやデータを安全な単一環境に統合するデジタルツイン・オペレーショナル・インテリジェンスのソフトウェアプラットフォームで、防衛、政府、企業顧客向け。保守・サポート、システムエンジニアリング、ビジネスコンサルティングも提供し、現在は米国およびオーストラリアの防衛分野の案件に注力。",
+    "products_services_ja": "edgeCore™ デジタルツイン・プラットフォーム（AI駆動のオーケストレーション、what-if分析、データメッシュ、ゼロトラストセキュリティ機能を備えたデジタルツイン・オペレーショナル・インテリジェンスのソフトウェア）、保守・サポートサービス、システムエンジニアリングおよびビジネスコンサルティングサービス。",
+    "ja_src": "97c4a89159e1",
+    "ads_checked": true,
+    "description_ko": "EdgeTI는 edgeCore™를 개발하고 판매하는 기술 기업이다. edgeCore™는 분리되어 있던 시스템과 데이터를 하나의 안전한 환경으로 통합하는 디지털 트윈 및 운영 인텔리전스 소프트웨어 플랫폼이며, 국방, 정부 및 기업 고객을 대상으로 한다. 회사는 또한 유지보수 및 지원, 시스템 엔지니어링, 비즈니스 컨설팅 서비스를 제공하며, 현재 미국과 호주의 국방 분야 기회에 집중하고 있다.",
+    "products_services_ko": "edgeCore™ 디지털 트윈 플랫폼(AI 기반 오케스트레이션, 가정 분석(what-if analysis), 데이터 메시, 제로 트러스트 보안 기능을 갖춘 디지털 트윈 및 운영 인텔리전스 소프트웨어), 유지보수 및 지원 서비스, 시스템 엔지니어링 및 비즈니스 컨설팅 서비스.",
+    "description_de": "EdgeTI ist ein Technologieunternehmen, das edgeCore™ entwickelt und vertreibt, eine Software-Plattform für digitale Zwillinge und operative Intelligenz, die isolierte Systeme und Daten in einer sicheren Umgebung zusammenführt. Kunden sind Verteidigungsbehörden, öffentliche Verwaltungen und Unternehmen. Das Unternehmen bietet außerdem Wartung, Support, Systems Engineering und Unternehmensberatung an, mit aktuellem Schwerpunkt auf Verteidigungsaufträgen in den USA und Australien.",
+    "products_services_de": "edgeCore™ Digital Twin Platform (Software für digitale Zwillinge und operative Intelligenz mit KI-gestützter Orchestrierung, What-if-Analysen, Data Mesh und Zero-Trust-Sicherheitsfunktionen), Wartungs- und Supportleistungen sowie Systems-Engineering- und Unternehmensberatungsleistungen.",
+    "ko_src": "97c4a89159e1",
+    "de_src": "97c4a89159e1"
   }
 }
